@@ -1,9 +1,9 @@
 1. Each contributor (this set of activity could occur pre-official 2.0 kickoff and in parallel with work on 1.2.1)
-1.1 Review current content of trackers
-1.1.1 Add new entries for issues you want to raise that are not currently present
-1.1.2 Identify issues that you think should be in scope for consideration for 2.0
-1.1.3 Assert your prioritization of issues based on importance
-1.1.4 Contribute initial thoughts on issues into trackers
+ 1 Review current content of trackers
+1 Add new entries for issues you want to raise that are not currently present
+1 Identify issues that you think should be in scope for consideration for 2.0
+1 Assert your prioritization of issues based on importance
+1 Contribute initial thoughts on issues into trackers
 1. SC as a whole (this set of activity would be post-official 2.0 kickoff and the basis of the formal 2.0 work)
 1. Select work product editors
 1. Review set of issues suggested as in scope for 2.0
