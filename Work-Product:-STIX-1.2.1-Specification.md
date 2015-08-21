@@ -40,8 +40,7 @@ The second best way to provide feedback at a user/implementer level on STIX, TAX
 
 ## Resources
 OASIS CTI Wiki: https://wiki.oasis-open.org/cti/
-TAXII portion of the wiki: https://wiki.oasis-open.org/cti/taxii
+STIX portion of the wiki: https://wiki.oasis-open.org/cti/stix
 
 ## Related Work and Related Reading
 This is a list of related work, in no particular order. If you see something missing, please let us know and we'll add it.
-
