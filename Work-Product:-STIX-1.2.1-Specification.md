@@ -29,7 +29,7 @@ The set of documents making up the multi-part STIX 1.2.1 specification are:
 Estimated future timeline
 * It is estimated that all existing documents should be completely migrated to OASIS drafts sometime Aug 28 – Sep 4
 * Once the drafts are completed they will be posted to the STIXProject/specifications repository and the SC members will have 1 week to review before recommending them to the TC for consideration as a Committee Specification Public Review Draft. The short review window is due to the fact that the 1.2.1 version of the specs should have no substantive structural or semantic changes from the 1.2 version.
-** **At this point in the process, the STIX SC plans to initiate formal kickoff of the STIX 2.0 work product**
+  * **At this point in the process, the STIX SC plans to initiate formal kickoff of the STIX 2.0 work product**
 * Once at the TC level, it is expected that it will be rapidly issued as a Committee Specification Public Review Draft with the requisite minimal public comment window of 30 days.
 * Once the public comment period is ended and all comments disposed of (due to the defined scope of the 1.2.1 release it is expected that any changes due to comments will be non-material in nature) the TC will move as quickly as possible to call for a TC Special Majority Vote to approve the documents as a Committee Specification.
 
