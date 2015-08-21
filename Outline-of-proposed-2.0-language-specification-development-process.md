@@ -1,8 +1,10 @@
 1. Each contributor (**this set of activity could occur pre-official 2.0 kickoff and in parallel with work on 1.2.1**)
   1. Review current content of trackers [STIXProject/schemas](https://github.com/STIXProject/schemas/issues) [STIXProject/specifications](https://github.com/STIXProject/specifications/issues) (NOTE: the language specification relevant issues will likely eventually be merged into the STIXProject/specification tracker)
     1. Add new entries for issues you want to raise that are not currently present
-    1. Identify issues that you think should be in scope for consideration for 2.0 (NOTE: This does not mean assigning a STIX 2.0 label to the issue within the tracker. That will need to be done at the SC level as described below) (we will need to work on a technical mechanism for supporting centralized coordination of this but for now feel free to capture it yourself in whatever form is most convenient)
-    1. Assert your prioritization of issues based on importance (we will need to work on a technical mechanism for supporting centralized coordination of this but for now feel free to capture it yourself in whatever form is most convenient)
+    1. Identify issues that you think should be in scope for consideration for 2.0 (NOTE: This does not mean assigning a STIX 2.0 label to the issue within the tracker. That will need to be done at the SC level as described below) 
+      *We will need to work on a technical mechanism for supporting centralized coordination of this but for now feel free to capture it yourself in whatever form is most convenient
+    1. Assert your prioritization of issues based on importance
+      *We will need to work on a technical mechanism for supporting centralized coordination of this but for now feel free to capture it yourself in whatever form is most convenient
     1. Contribute initial thoughts on issues into trackers
 2. SC as a whole (**this set of activity would be post-official 2.0 kickoff and the basis of the formal 2.0 work**)
   2. Select work product editors
