@@ -1,3 +1,12 @@
+
+1. Performed by the SC as a whole (this set of activity could occur pre-official 2.0 kickoff and in parallel with work on 1.2.1)
+  1. Codify relevant use cases for STIX (these will be captured on the STIX wikis)
+    1. Identify potential use cases
+    1. Codify rough initial outline for each use case
+    1. Evaluate and coordinate use case discussion at the TC level
+    1. Identify initial consensus scoping of use cases
+    1. Iteratively discuss and refine use cases while codifying their evolutionary detail
+    1. Confirm consensus scoping of use cases
 1. Each contributor (**this set of activity could occur pre-official 2.0 kickoff and in parallel with work on 1.2.1**)
   1. Review current content of trackers [STIXProject/schemas](https://github.com/STIXProject/schemas/issues) [STIXProject/specifications](https://github.com/STIXProject/specifications/issues) (NOTE: the language specification relevant issues will likely eventually be merged into the STIXProject/specification tracker)
     1. Add new entries for issues you want to raise that are not currently present
