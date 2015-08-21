@@ -10,28 +10,33 @@ Current Status
 The STIX Subcommittee (SC) is currently in the process of migrating and transforming the content of the pre-OASIS STIX v1.2 specification documents over into the OASIS specification document templates to form STIX v1.2.1.
 The set of documents making up the multi-part STIX 1.2.1 specification are:
 
-requesting and evaluating proposals for TAXII 2. The current list of proposals under evaluation is here:
+* STIX Version 1.2.1 Part 1: Overview. [URI]
+* STIX Version 1.2.1 Part 2: Common. [URI]
+* STIX Version 1.2.1 Part 3: Core. [URI]
+* STIX Version 1.2.1 Part 4: Indicator. [URI]
+* STIX Version 1.2.1 Part 5: TTP. [URI]
+* STIX Version 1.2.1 Part 6: Incident. [URI]
+* STIX Version 1.2.1 Part 7: Threat Actor. [URI]
+* STIX Version 1.2.1 Part 8: Campaign. [URI]
+* STIX Version 1.2.1 Part 9: Course of Action. [URI]
+* STIX Version 1.2.1 Part 10: Exploit Target. [URI]
+* STIX Version 1.2.1 Part 11: Report. [URI]
+* STIX Version 1.2.1 Part 12: Extensions. [URI]
+* STIX Version 1.2.1 Part 13: Data Marking. [URI]
+* STIX Version 1.2.1 Part 14: Vocabularies. [URI]
+* STIX Version 1.2.1 Part 15: UML Model. [URI]
 
-Channel-Based Proposal
-Concept Overview: https://github.com/TAXIIProject/TAXII-Specifications/wiki/TAXII-2.0-Concept-Overview
-Requirements: https://github.com/TAXIIProject/TAXII-Specifications/wiki/TAXII-2.0-Requirements
-Use Cases: https://github.com/TAXIIProject/TAXII-Specifications/wiki/TAXII-2.0-Use-Cases
-There are currently no other proposals being evaluated. If you have one, please let us know!
-TAXII 2 Phases
+Estimated future timeline
+* It is estimated that all existing documents should be completely migrated to OASIS drafts sometime Aug 28 – Sep 4
+* Once the drafts are completed they will be posted to the STIXProject/specifications repository and the SC members will have 1 week to review before recommending them to the TC for consideration as a Committee Specification Public Review Draft. The short review window is due to the fact that the 1.2.1 version of the specs should have no substantive structural or semantic changes from the 1.2 version.
+** **At this point in the process, the STIX SC plans to initiate formal kickoff of the STIX 2.0 work product**
+* Once at the TC level, it is expected that it will be rapidly issued as a Committee Specification Public Review Draft with the requisite minimal public comment window of 30 days.
+* Once the public comment period is ended and all comments disposed of (due to the defined scope of the 1.2.1 release it is expected that any changes due to comments will be non-material in nature) the TC will move as quickly as possible to call for a TC Special Majority Vote to approve the documents as a Committee Specification.
 
-This is a rough ordering of very high level work items for the TAXII SC. This list is intended to provide some context as to things that have been discussed and things that have yet to be discussed.
-
-Request for proposals - In Process
-Proposal evaluation - In Process
-Proposal selection
-Protocol Selection
-Format Selection
-Draft specification completion
-Specification completion
 Feedback
-The best way to provide feedback on TAXII, STIX, or CybOX is to join the OASIS CTI TC.
+The best way to provide feedback on STIX, TAXII, or CybOX is to join the OASIS CTI TC.
 
-The second best way to provide feedback on TAXII, STIX, or CybOX is to send an email to cti-users@lists.oasis-open.org.
+The second best way to provide feedback at a user/implementer level on STIX, TAXII, or CybOX is to send an email to cti-users@lists.oasis-open.org.
 
 Resources
 OASIS CTI Wiki: https://wiki.oasis-open.org/cti/
@@ -41,17 +46,5 @@ This is a list of related work, in no particular order. If you see something mis
 
 Related Work
 
-AbuseHelper: http://abusehelper.be/
-WOMBAT: http://www.wombat-project.eu/
-N6: http://n6.cert.pl/
+
 Related Reading
-
-These readings cover a variety of topics, from messaging to threat sharing to standards processes and more. They represent resources that have informed the thinking of the OASIS CTI TAXII SC.
-
-TAXII 1.0/1.1 Pain Points: https://github.com/TAXIIProject/TAXII-Specifications/wiki/TAXII-1.1-1.0-Pain-Points
-Controlled Data Sharing for Collaborative Predictive Blacklisting: http://arxiv.org/pdf/1502.05337.pdf
-iMatix AMQP rant: http://www.imatix.com/articles:whats-wrong-with-amqp/
-Clarifying AMQP: http://kellabyte.com/2012/10/20/clarifying-amqp/
-Problems and Criticisms of CORBA: https://en.wikipedia.org/wiki/Common_Object_Request_Broker_Architecture#Problems_and_criticism
-Java Message Service (JMS): https://en.wikipedia.org/wiki/Java_Message_Service
-Network Based Security Systems: https://www.sans.org/reading-room/whitepapers/detection/network-based-security-systems-search-stix-taxii-based-indicators-compromise-36147
