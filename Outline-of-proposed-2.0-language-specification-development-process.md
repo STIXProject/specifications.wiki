@@ -1,5 +1,5 @@
 
-1. Performed by the SC as a whole (this set of activity could occur pre-official 2.0 kickoff and in parallel with work on 1.2.1)
+1. Performed by the SC as a whole and its various members (this set of activity could occur pre-official 2.0 kickoff and in parallel with work on 1.2.1)
   1. Codify relevant use cases for STIX (these will be captured on the STIX wikis)
     1. Identify potential use cases
     1. Codify rough initial outline for each use case
