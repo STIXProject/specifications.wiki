@@ -4,21 +4,21 @@
     1. Identify issues that you think should be in scope for consideration for 2.0
     1. Assert your prioritization of issues based on importance
     1. Contribute initial thoughts on issues into trackers
-  2. SC as a whole (**this set of activity would be post-official 2.0 kickoff and the basis of the formal 2.0 work**)
-    2. Select work product editors
-    2. Review set of issues suggested as in scope for 2.0
-      1. Identify consensus scoping of issues for consideration
-      1. Identify and eliminate unnecessary duplication between issues (merge/consolidate where appropriate)
-      1. Identify cross-dependencies and impacts between in-scope issues
-      1. Identify use cases relevant to the issue
-      1. Identify consensus prioritization of in-scope issues based on importance
-      1. Prioritize in-scope issues based on dependence (which issues should be resolved before others as their resolution impacts the others) and importance
-    1. Based on priority, focus on 1-3 issues at a time discussing on list, iterating on potential refinements/changes and capturing specifics into trackers
-      1. For proposed refinements/changes identify use case justification as well as use cases negatively affected
-      1. As each issue settles, assert initial consensus and move on to other issues
-        1. As later issues settle towards consensus their discussion and proposed refinements/changes may effect previously settled issues and may require they be revisited.
-        1. One potential consensus may be to remove the issue from 2.0 scope consideration
-    1. Once all in-scope issues have settled
-      1. STIX 2.0 specification work product editors capture totality of refinements/changes into specification documents
-      1. All SC members review STIX 2.0 specification documents containing totality of proposed refinements/changes and offer comments
-      1. STIX 2.0 specification work product editors discuss and iterate on comments until documents settle
+2. SC as a whole (**this set of activity would be post-official 2.0 kickoff and the basis of the formal 2.0 work**)
+  2. Select work product editors
+  2. Review set of issues suggested as in scope for 2.0
+    1. Identify consensus scoping of issues for consideration
+    1. Identify and eliminate unnecessary duplication between issues (merge/consolidate where appropriate)
+    1. Identify cross-dependencies and impacts between in-scope issues
+    1. Identify use cases relevant to the issue
+    1. Identify consensus prioritization of in-scope issues based on importance
+    1. Prioritize in-scope issues based on dependence (which issues should be resolved before others as their resolution impacts the others) and importance
+  1. Based on priority, focus on 1-3 issues at a time discussing on list, iterating on potential refinements/changes and capturing specifics into trackers
+    1. For proposed refinements/changes identify use case justification as well as use cases negatively affected
+    1. As each issue settles, assert initial consensus and move on to other issues
+      1. As later issues settle towards consensus their discussion and proposed refinements/changes may effect previously settled issues and may require they be revisited.
+      1. One potential consensus may be to remove the issue from 2.0 scope consideration
+  1. Once all in-scope issues have settled
+    1. STIX 2.0 specification work product editors capture totality of refinements/changes into specification documents
+    1. All SC members review STIX 2.0 specification documents containing totality of proposed refinements/changes and offer comments
+    1. STIX 2.0 specification work product editors discuss and iterate on comments until documents settle
