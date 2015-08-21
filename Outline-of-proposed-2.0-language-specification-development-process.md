@@ -10,7 +10,7 @@
     1. Identify consensus scoping of issues for consideration
     1. Identify and eliminate unnecessary duplication between issues (merge/consolidate where appropriate)
     1. Identify cross-dependencies and impacts between in-scope issues
-    1. Identify use cases relevant to the issue
+    1. Identify use cases relevant to each issue
     1. Identify consensus prioritization of in-scope issues based on importance
     1. Prioritize in-scope issues based on dependence (which issues should be resolved before others as their resolution impacts the others) and importance
   1. Based on priority, focus on 1-3 issues at a time discussing on list, iterating on potential refinements/changes and capturing specifics into trackers
