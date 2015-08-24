@@ -1,4 +1,9 @@
 
+Use cases identified for STIX include:
+
+1. [Analyzing Cyber Threats](https://github.com/STIXProject/specifications/wiki/Use-Case:-Analyzing-Cyber-Threats)
+2. [Specifying Indicator Patterns for Cyber Threats]()
+
 
 
 
