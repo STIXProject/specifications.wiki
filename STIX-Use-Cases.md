@@ -3,6 +3,7 @@
 
 
 To propose a new use case please:
+
 1. create a new wiki page
 2. title the page "Use Case"" followed by your use case title
 3. copy and paste the following outline into the new page
