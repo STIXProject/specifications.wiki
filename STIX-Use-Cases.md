@@ -4,6 +4,7 @@
 1. [Analyzing Cyber Threats](https://github.com/STIXProject/specifications/wiki/Use-Case:-Analyzing-Cyber-Threats)
 2. [Specifying Indicator Patterns for Cyber Threats](https://github.com/STIXProject/specifications/wiki/Use-Case:-Specifying-Indicator-Patterns-for-Cyber-Threats)
 3. [Managing Cyber Threat Response Activities](https://github.com/STIXProject/specifications/wiki/Use-Case:-Managing-Cyber-Threat-Response-Activities)
+  1. [Cyber Threat Prevention](https://github.com/STIXProject/specifications/wiki/Use-Case:-Cyber-Threat-Prevention)
 4. [Share Cyber Threat Information](https://github.com/STIXProject/specifications/wiki/Use-Case:-Share-Cyber-Threat-Information)
 
 
