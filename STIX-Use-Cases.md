@@ -8,6 +8,9 @@ Use cases identified for STIX include:
 
 
 
+*****************
+
+
 
 To propose a new use case please:
 
