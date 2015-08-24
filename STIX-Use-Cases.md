@@ -6,8 +6,8 @@ To propose a new use case please copy and paste the following outline to the bot
 
 **Description**: Use case objective and flow description
 
-**Roles/Goals**:
-* Role: Role description
+**Stakeholders/Goals**:
+* Stakeholder: Stakeholder description
  * Goal: Goal description
 
 
