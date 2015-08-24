@@ -12,7 +12,7 @@
 
 
 
-# To propose a new use case please:
+## To propose a new use case please:
 
 1. create a new wiki page
 2. title the page "Use Case"" followed by your use case title
