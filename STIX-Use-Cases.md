@@ -1,5 +1,5 @@
 
-Use cases identified for STIX include:
+# Use cases identified for STIX include:
 
 1. [Analyzing Cyber Threats](https://github.com/STIXProject/specifications/wiki/Use-Case:-Analyzing-Cyber-Threats)
 2. [Specifying Indicator Patterns for Cyber Threats](https://github.com/STIXProject/specifications/wiki/Use-Case:-Specifying-Indicator-Patterns-for-Cyber-Threats)
@@ -12,7 +12,7 @@ Use cases identified for STIX include:
 
 
 
-To propose a new use case please:
+# To propose a new use case please:
 
 1. create a new wiki page
 2. title the page "Use Case"" followed by your use case title
