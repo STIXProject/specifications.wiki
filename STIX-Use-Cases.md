@@ -12,7 +12,6 @@ To propose a new use case please copy and paste the following outline to the bot
 * Stakeholder: Stakeholder description (replace with your content)
  * Goal: Goal description (replace with your content)
 
-
 **Preconditions:**
 
 1. Precondition description (replace with your content)
