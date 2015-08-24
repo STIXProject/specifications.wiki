@@ -1,4 +1,13 @@
-To propose a new use case please copy and paste the following outline to the bottom of this page and fill in the appropriate content.
+
+
+
+
+To propose a new use case please:
+1. create a new wiki page
+2. title the page "Use Case"" followed by your use case title
+3. copy and paste the following outline into the new page
+4. fill in the appropriate content
+5. edit this page and add your new use case to the list as a link to your new use case page
 
 *****************
 
@@ -26,57 +35,7 @@ To propose a new use case please copy and paste the following outline to the bot
 
 1. Scenario description (replace with your content)
 
-*****************
 
-### Analyzing Cyber Threats
-
-**Abstraction Level (High, Medium or Low)**: High
-
-**Related Use Cases**: 
-
-**Description**: A cyber threat analyst reviews structured and unstructured information regarding cyber threat activity from a variety of manual or automated input sources. The analyst seeks to understand the nature of relevant threats, identify them, and fully characterize them such that all of the relevant knowledge of the threat can be fully expressed and evolved over time. This relevant knowledge includes threat-related actions, behaviors, capabilities, intents, attributed actors, etc. From this understanding and characterization the analyst may then specify relevant threat indicator patterns, suggest courses of action for threat response activities, and/or share the information with other trusted parties. For example, in the case of a potential phishing attack, a cyber threat analyst may analyze and evaluate a suspected phishing email, analyze any email attachments and links to determine if they are malicious, determine if the email was sent to others, assess commonality of who/what is being targeted in the phishing attack, determine whether malicious attachments were opened or links followed, and keep a record of all analysis performed.
-
-**Stakeholders/Goals**:
-* Stakeholder: Stakeholder description (replace with your content)
- * Goal: Goal description (replace with your content)
-
-**Preconditions:**
-
-1. Precondition description (replace with your content)
-
-**Dependencies:**
-
-1. Dependency description (replace with your content)
-
-**Main Success Scenario**:
-
-1. Scenario description (replace with your content)
-
-*****************
-
-### Specifying Indicator Patterns for Cyber Threats
-
-**Abstraction Level (High, Medium or Low)**: High
-
-**Related Use Cases**: 
-
-**Description**: A cyber threat analyst specifies measurable patterns representing the observable characteristics of specific cyber threats along with their threat context and relevant metadata for interpreting, handling, and applying the pattern and its matching results. This may be done manually or with the assistance of automated tooling and structured instantial threat information. For example, in the case of a confirmed phishing attack, a cyber threat analyst may harvest the relevant set of observables (e.g., to or from addresses, actual source, subject, embedded URLs, type of attachments, specific attachment, etc.) from the performed analysis of the phishing email, identify the relevant TTPs exhibited in the phishing attack, perform kill chain correlation of the attack, assign appropriate confidence for the indicator, determine appropriate handling guidance, generate any relevant automated rule patterns for the indicator (e.g. Snort, YARA, OVAL, etc.), assign any suggested courses of action, and package it all up as a coherent record for sharing and future reference.
-
-**Stakeholders/Goals**:
-* Stakeholder: Stakeholder description (replace with your content)
- * Goal: Goal description (replace with your content)
-
-**Preconditions:**
-
-1. Precondition description (replace with your content)
-
-**Dependencies:**
-
-1. Dependency description (replace with your content)
-
-**Main Success Scenario**:
-
-1. Scenario description (replace with your content)
 
 *****************
 
