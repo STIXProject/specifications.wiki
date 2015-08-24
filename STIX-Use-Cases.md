@@ -4,7 +4,7 @@ To propose a new use case please copy and paste the following outline to the bot
 
 ### Use case title (replace with your title)
 
-**Abstraction Level (High, Medium or Low): High (replace with your value)
+**Abstraction Level (High, Medium or Low)**: High (replace with your value)
 
 **Description**: Use case objective and flow description (replace with your content)
 
