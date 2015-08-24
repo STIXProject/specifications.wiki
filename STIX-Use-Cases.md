@@ -2,7 +2,9 @@
 Use cases identified for STIX include:
 
 1. [Analyzing Cyber Threats](https://github.com/STIXProject/specifications/wiki/Use-Case:-Analyzing-Cyber-Threats)
-2. [Specifying Indicator Patterns for Cyber Threats]()
+2. [Specifying Indicator Patterns for Cyber Threats](https://github.com/STIXProject/specifications/wiki/Use-Case:-Specifying-Indicator-Patterns-for-Cyber-Threats)
+3. [Managing Cyber Threat Response Activities](https://github.com/STIXProject/specifications/wiki/Use-Case:-Managing-Cyber-Threat-Response-Activities)
+4. 
 
 
 
