@@ -8,6 +8,7 @@
   1. [Cyber Threat Prevention](https://github.com/STIXProject/specifications/wiki/Use-Case:-Cyber-Threat-Prevention)
   2. [Cyber Threat Detection](https://github.com/STIXProject/specifications/wiki/Use-Case:-Cyber-Threat-Detection)
   3. [Incident Response](https://github.com/STIXProject/specifications/wiki/Incident-Response)
+    1. [Cyber Incident Breach Reporting](https://github.com/STIXProject/specifications/wiki/Use-Case:-Cyber-Incident-Breach-Reporting)
 4. [Share Cyber Threat Information](https://github.com/STIXProject/specifications/wiki/Use-Case:-Share-Cyber-Threat-Information)
 
 
