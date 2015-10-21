@@ -1,1 +1,0 @@
-Problem: Currently limited visibility to CTI analyst of how often a threat has been sighted.
