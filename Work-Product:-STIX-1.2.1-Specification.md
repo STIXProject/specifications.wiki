@@ -6,6 +6,9 @@ If you'd like to contribute to the conversation, please join the OASIS CTI TC.
 ## Co-Chairs
 Sean Barnum (sbarnum@mitre.org) and Aharon Chernin (achernin@soltra.com) are the co-chairs of the STIX Subcommittee.
 
+## Current Status (as of 10/22/15)
+The STIX Subcommittee (SC) has reviewed and approved the final draft of the v1.2.1 specification and uploaded it to the CTI TC for consideration. A motion was made and seconded at the 10/22/15 CTI TC meeting to progress the STIX v1.2.1 specifications as Committee Specification drafts for public review. Voting on this motion is occurring via electronic means. 
+
 ## Current Status (as of 8/21/15)
 The STIX Subcommittee (SC) is currently in the process of migrating and transforming the content of the pre-OASIS STIX v1.2 specification documents over into the OASIS specification document templates to form STIX v1.2.1.
 The set of documents making up the multi-part STIX 1.2.1 specification are:
