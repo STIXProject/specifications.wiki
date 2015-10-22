@@ -1,4 +1,1 @@
-All 2.0 use cases will be listed here.
-
-1. Sightings
-2. Relationships
+All 2.0 use cases will be listed here as an index of links to the fleshed out [use cases in the use-cases repository](https://github.com/STIXProject/use-cases/wiki) once those use cases are identified, fleshed out and scoped for 2.0.
