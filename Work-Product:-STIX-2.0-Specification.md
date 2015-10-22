@@ -6,7 +6,8 @@ If you'd like to contribute to the conversation, please join the OASIS CTI TC.
 ## Co-Chairs
 Sean Barnum (sbarnum@mitre.org) and Aharon Chernin (achernin@soltra.com) are the co-chairs of the STIX Subcommittee.
 
-## Current Status
+## Current Status (as of 10/22/15)
+The STIX v2.0 work product effort was officially kicked off during the STIX SC meeting held 10/21/15
 
 ## Estimated future timeline
 
