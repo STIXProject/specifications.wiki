@@ -15,6 +15,7 @@ Issues of low strategic relevance or active interest.
 [Dynamic link for Tier1 issues in tracker](https://github.com/STIXProject/schemas/issues?utf8=✓&q=is%3Aopen+is%3Aissue+label%3ATier1)
 
 ## Tier2
-
+[Dynamic link for Tier2 issues in tracker](https://github.com/STIXProject/schemas/issues?utf8=✓&q=is%3Aopen+is%3Aissue+label%3ATier2)
 
 ## Tier3
+[Dynamic link for Tier3 issues in tracker](https://github.com/STIXProject/schemas/issues?utf8=✓&q=is%3Aopen+is%3Aissue+label%3ATier3)
