@@ -84,7 +84,9 @@ In this approach, each "object" structure has an `@markings` field that referenc
         "@markings": ["us-cert:TLP:RED"]
       },
       "pattern": {
-        "substructure": "here"
+        "substructure": {
+          "@value": "here"
+        }
       },
       "producer": {
         "name": {
@@ -162,3 +164,91 @@ This approach is somewhat less obvious than putting the markings directly on the
 
 #### XML
 
+(note: this is simplified XML for the purposes of the example)
+
+##### Element-based approach
+
+This approach is similar to (or identical to, really) the "value indirection" approach in JSON.
+
+```
+<STIX_Package>
+  <Marking id="us-cert:TLP-GREEN">TLP:GREEN</Marking>
+  <Marking id="us-cert:TLP-RED">TLP:RED</Marking>
+  <Indicator>
+    <Title>
+      <Value>Indicator Title</Value>
+    </Title>
+    <Description>
+      <Value>Indicator Description</Value>
+      <Markings>
+        <Marking id="us-cert:TLP-RED">
+      </Markings>
+    </Description>
+    <Pattern>
+      <Substructure>
+        <Value>Here</Value>
+      </Substructure>
+    </Pattern>
+    <Producer>
+      <Name>
+        <Value>Name</Value>
+      </Name>
+      <Address>
+        <Value>Address</Value>
+      </Address>
+      <Markings>
+        <Marking id="us-cert:TLP-RED">
+      </Markings>
+    </Producer>
+  </Indicator>
+</STIX_Package>
+```
+
+As with the corresponding JSON-based method, this approach is very obvious (low cognitive load, it's very clear how things are marked) but has a lot of overhead. For producers and consumers that just want to work with the data, it will have a high burden.
+
+**Advantages**
+* Obvious how things are marked
+* Easily support inheritance of markings (you can say markings inherit until you encounter another markings specification)
+* Easy to apply markings while you parse the document (since they're just data on the field, rather than being applied from an external location)
+* Easily allows for a list of markings via standard XML structures
+
+**Disadvantages**
+* Content and markings are intermingled, so there's a massive amount of indirection for value fields (i.e. strings, numbers, booleans) that now require a `Value` to support the `Markings`.
+* Not able to implement markings on extensions, except at the highest level (i.e. like an adapter)
+* Not supportable as an extension: the structure would change if you try to implement this approach in an extension to STIX.
+
+##### Attribute-Based Approach
+
+This approach leverages XML attributes (the `list` capability in particular) to support the same capabilities as the element-based approach but without as much indirection.
+
+```
+<STIX_Package>
+  <Marking id="us-cert:TLP-GREEN">TLP:GREEN</Marking>
+  <Marking id="us-cert:TLP-RED">TLP:RED</Marking>
+  <Indicator markings="us-cert:TLP-GREEN">
+    <Title>Indicator Title</Title>
+    <Description markings="us-cert:TLP-RED>Indicator Description</Description>
+    <Pattern>
+      <Substructure>Here</Substructure>
+    </Pattern>
+    <Producer markings="us-cert:TLP-RED>
+      <Name>Name</Name>
+      <Address>Address</Address>
+    </Producer>
+  </Indicator>
+</STIX_Package>
+```
+
+This approach greatly reduces the amount of indirection by leveraging XML attribute lists to refer to markings.
+
+**Advantages**
+* Obvious how things are marked
+* Easily support inheritance of markings (you can say markings inherit until you encounter another markings specification)
+* Easy to apply markings while you parse the document (since they're just data on the field, rather than being applied from an external location)
+* Easily allows for a list of markings via standard XML structures
+* Almost no indirection
+* Works as an extension
+
+**Disadvantages**
+* Not able to implement markings on extensions, except at the highest level (i.e. like an adapter)
+* Requires that consumers (including their software libraries) be able to implement [XML List](http://www.w3schools.com/schema/el_list.asp) types.
