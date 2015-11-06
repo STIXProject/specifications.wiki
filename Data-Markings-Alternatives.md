@@ -10,6 +10,8 @@ These solutions explore alternatives to meet the "advanced" use case identified 
 
 For the most part, the indicator is TLP:GREEN. One field, however, is TLP:RED. For the exchange, imagine that Organization A wants to share the full indicator with Organization B. Organization B then wants to be able to share that indicator with Organization C, but because the Producer is RED that field should be removed.
 
+*Note: All examples are simplified for the purposes of the example*
+
 ### Options
 
 #### Option 1: Markings reference content
@@ -164,13 +166,13 @@ This approach is somewhat less obvious than putting the markings directly on the
 
 #### XML
 
-(note: this is simplified XML for the purposes of the example)
+*Note: these are simplified XML for the purposes of the example*
 
 ##### Element-based approach
 
 This approach is similar to (or identical to, really) the "value indirection" approach in JSON.
 
-```
+```xml
 <STIX_Package>
   <Marking id="us-cert:TLP-GREEN">TLP:GREEN</Marking>
   <Marking id="us-cert:TLP-RED">TLP:RED</Marking>
@@ -221,7 +223,7 @@ As with the corresponding JSON-based method, this approach is very obvious (low 
 
 This approach leverages XML attributes (the `list` capability in particular) to support the same capabilities as the element-based approach but without as much indirection.
 
-```
+```xml
 <STIX_Package>
   <Marking id="us-cert:TLP-GREEN">TLP:GREEN</Marking>
   <Marking id="us-cert:TLP-RED">TLP:RED</Marking>
@@ -252,3 +254,52 @@ This approach greatly reduces the amount of indirection by leveraging XML attrib
 **Disadvantages**
 * Not able to implement markings on extensions, except at the highest level (i.e. like an adapter)
 * Requires that consumers (including their software libraries) be able to implement [XML List](http://www.w3schools.com/schema/el_list.asp) types.
+* Does not allow for markings to be directly embedded (must be referenced)
+
+### Option 3: Marking only top-level objects, send multiple versions
+
+In this approach, either just the package or just objects in the package will be marked. E.g.:
+
+**Package Marking**  
+* Package (TLP:GREEN)
+  * Indicator
+    * Title
+  * Indicator
+    * Title
+    * Description
+  * TTP
+
+**Object Marking**  
+* Package
+  * Indicator (TLP:GREEN)
+    * Title
+  * Indicator (TLP:RED)
+    * Title
+    * Description
+  * TTP (TLP:GREEN)
+
+The advantages of this base capability are strong:
+
+* Very easy to describe and interpret markings, because they only appear in distinct locations
+* Very easy to manage at a system level for the same reason.
+
+Unfortunately, it does not support the advanced use case. To do so, you could issue multiple versions of the package or object. For example, imagine the indicator above where some fields are green and others are red:
+
+**Indicator 1**
+* Indicator (TLP:GREEN)
+  * Title
+  * Pattern
+    
+* Indicator (TLP:RED)
+  * Title
+  * Description
+  * Pattern
+  * Producer
+
+That way the green and red versions can be sent and shared separately. There are a few challenges, however:
+
+1. Consumer systems receiving both versions would need to understand that they describe the same thing. One way to do this would be a relationship of "EQUIVALENT TO" that the versions could use to relate to each other, but still consumer tools would need to understand that relationship.
+2. Data gets over-classified: the entire indicator is not TLP:RED in the example above, yet it's marked that way. In some organizations, policy may prohibit this and, if nothing else, it's confusing. (Relationship above, if specific to markings, may help with this?)
+3. If you have 2 different types of markings on the object (or package) you issue two packages. What if you have a lot of different types of markings (TLP:RED + Vendor A proprietary + Vendor B proprietary)? You need to issue many, many versions of the object to include the various combinations (TLP:RED + Vendor A; TLP:RED + Vendor B, TLP:RED + Vendor A + Vendor B; TLP:GREEN, TLP:GREEN + Vendor A, etc. etc.)
+
+On the other hand, this approach is conducive to an extension: core STIX does not define the above behavior, but sharing communities that require it are able to define it for themselves easily using existing STIX constructs.
