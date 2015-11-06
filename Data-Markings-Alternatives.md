@@ -82,8 +82,8 @@ In this approach, each "object" structure has an `@markings` field that referenc
       "description": {
         "@value": "Indicator Description",
         "@markings": ["us-cert:TLP:RED"]
-      }
-      "pattern: {
+      },
+      "pattern": {
         "substructure": "here"
       },
       "producer": {
@@ -98,6 +98,7 @@ In this approach, each "object" structure has an `@markings` field that referenc
     }
   ]
 }
+```
 
 This approach is very obvious (low cognitive load, it's very clear how things are marked) but has a lot of overhead. For producers and consumers that just want to work with the data, it will have a high burden.
 
@@ -129,7 +130,7 @@ In this approach, each key has an associated `key.markings` element with referen
       },
       "description": "Indicator Description",
       "description.markings": ["us-cert:TLP:RED"],
-      "pattern: {
+      "pattern": {
         "substructure": "here"
       },
       "producer": {
@@ -145,6 +146,7 @@ In this approach, each key has an associated `key.markings` element with referen
   ],
   "indicators.markings": [["us-cert:TLP-GREEN"]]
 }
+```
 
 This approach is somewhat less obvious than putting the markings directly on the objects. In particular, for JSON arrays you need to match up items in the array with items in the associated markings array. It could be somewhat mitigated by a hybrid approach where only primitive types require the "field.markings" approach, but that's inconsistent and still fairly indirect when you have primitives in arrays.
 
