@@ -234,7 +234,7 @@ This approach leverages XML attributes (the `list` capability in particular) to 
   <Marking id="us-cert:TLP-RED">TLP:RED</Marking>
   <Indicator markings="us-cert:TLP-GREEN">
     <Title>Indicator Title</Title>
-    <Description markings="us-cert:TLP-RED>Indicator Description</Description>
+    <Description markings="us-cert:TLP-RED">Indicator Description</Description>
     <Pattern>
       <Substructure>Here</Substructure>
     </Pattern>
