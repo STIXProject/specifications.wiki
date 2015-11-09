@@ -256,50 +256,75 @@ This approach greatly reduces the amount of indirection by leveraging XML attrib
 * Requires that consumers (including their software libraries) be able to implement [XML List](http://www.w3schools.com/schema/el_list.asp) types.
 * Does not allow for markings to be directly embedded (must be referenced)
 
-### Option 3: Marking only top-level objects, send multiple versions
+### Option 3: Marking only top-level packages, send multiple versions
 
-In this approach, either just the package or just objects in the package will be marked. E.g.:
+In this approach, just the package (or, similarly, just top-level objects) are marked. Multiple packages are sent at different TLP levels.
 
 **Package Marking**  
-* Package (TLP:GREEN)
-  * Indicator
-    * Title
-  * Indicator
-    * Title
-    * Description
-  * TTP
+```json
+{
+  "markings": [{"tlp": "GREEN"}],
+  "indicators": [
+    {
+      "@id": "example.com:1234",
+      "title": "Indicator Title",
+      "pattern": {"substructure": "here"}
+    }
+  ]
+}
 
 **Object Marking**  
-* Package
-  * Indicator (TLP:GREEN)
-    * Title
-  * Indicator (TLP:RED)
-    * Title
-    * Description
-  * TTP (TLP:GREEN)
+```json
+{
+  "indicators": [
+    {
+      "@id": "example.com:1234",
+      "markings": [{"tlp": "GREEN"}],
+      "title": "Indicator Title",
+      "pattern": {"substructure": "here"}
+    }
+  ]
+}
+
+*For the object marking approach, you could either define the markings once in the package and reuse them via references, or just redefine them in each object.*
 
 The advantages of this base capability are strong:
 
 * Very easy to describe and interpret markings, because they only appear in distinct locations
 * Very easy to manage at a system level for the same reason.
 
-Unfortunately, it does not support the advanced use case. To do so, you could issue multiple versions of the package or object. For example, imagine the indicator above where some fields are green and others are red:
+To support multiple markings in a single package (or construct) you would issue multiple versions of the package (or, again, the construct if you do it at that level). For example, for the TLP:RED content in the above packages you would issue a second package:
 
-**Indicator 1**
-* Indicator (TLP:GREEN)
-  * Title
-  * Pattern
-    
-* Indicator (TLP:RED)
-  * Title
-  * Description
-  * Pattern
-  * Producer
+**Package Marking**  
+```json
+{
+  "markings": [{"tlp": "RED"}],
+  "indicators": [
+    {
+      "@id": "example.com:1234",
+      "title": "Indicator Title",
+      "description": "Indicator Description",
+      "pattern": {"substructure": "here"},
+      "producer": {
+        "name": "Name",
+        "address": "Address"
+      }
+    }
+  ]
+}
 
-That way the green and red versions can be sent and shared separately. There are a few challenges, however:
+Note that at this point we've sent the indicator twice: once a TLP:GREEN version with a subset of the fields, and once as a TLP:RED version with all of the fields.
 
-1. Consumer systems receiving both versions would need to understand that they describe the same thing. One way to do this would be a relationship of "EQUIVALENT TO" that the versions could use to relate to each other, but still consumer tools would need to understand that relationship.
-2. Data gets over-classified: the entire indicator is not TLP:RED in the example above, yet it's marked that way. In some organizations, policy may prohibit this and, if nothing else, it's confusing. (Relationship above, if specific to markings, may help with this?)
+There are a few open questions:
+
+1. Consumer systems receiving both versions would need to understand that they describe the same thing. One way to do this would be a relationship of "EQUIVALENT TO" that the versions could use to relate to each other, but still consumer tools would need to understand that relationship. On the other hand, the constructs could also simply use the same ID (as in the example above).
+2. Data gets marked as over-classified: the entire indicator is not TLP:RED in the example above, yet it's marked that way. In some organizations, policy may prohibit this and, if nothing else, it's confusing.
 3. If you have 2 different types of markings on the object (or package) you issue two packages. What if you have a lot of different types of markings (TLP:RED + Vendor A proprietary + Vendor B proprietary)? You need to issue many, many versions of the object to include the various combinations (TLP:RED + Vendor A; TLP:RED + Vendor B, TLP:RED + Vendor A + Vendor B; TLP:GREEN, TLP:GREEN + Vendor A, etc. etc.)
 
 On the other hand, this approach is conducive to an extension: core STIX does not define the above behavior, but sharing communities that require it are able to define it for themselves easily using existing STIX constructs.
+
+### Action Items
+
+1. Eliminate Option 1 if the community desires, as we tried it in STIX 1.x and it has challenges.
+2. Identify the preferred approaches for Option 2, likely across JSON and XML.
+3. Answer the open questions in Option 3 and, ideally, provide some workflows so we can see how it would work for the simple and more complicated cases.
