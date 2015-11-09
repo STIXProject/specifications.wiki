@@ -326,6 +326,29 @@ To support multiple markings in a single package (or construct) you would issue 
 }
 ```
 
+Or something like:
+```JSON
+{
+    "type": "indicator",
+    "marking": {
+        "tlp": "white || green || amber || red",
+	"extra": "true || false",
+        "share": "public || limited || no",
+        "jurisdiction": [
+            "EU",
+            "Safe Harbour"
+        ],
+        "anonymize": "true || false",
+        "details": "some really long detailed text with extra context",
+        "handling": {
+            "encrypt-at-rest": "true || false",
+            "encrypt-in-transit": "true || false"
+	}
+    }
+}
+```
+
+
 Note that at this point we've sent the indicator twice: once a TLP:GREEN version with a subset of the fields, and once as a TLP:RED version with all of the fields.
 
 #### Open Questions
@@ -335,6 +358,32 @@ Note that at this point we've sent the indicator twice: once a TLP:GREEN version
 3. If you have 2 different types of markings on the object (or package) you issue two packages. What if you have a lot of different types of markings (TLP:RED + Vendor A proprietary + Vendor B proprietary)? You need to issue many, many versions of the object to include the various combinations (TLP:RED + Vendor A; TLP:RED + Vendor B, TLP:RED + Vendor A + Vendor B; TLP:GREEN, TLP:GREEN + Vendor A, etc. etc.)
 
 On the other hand, this approach is conducive to an extension: core STIX does not define the above behavior, but sharing communities that require it are able to define it for themselves easily using existing STIX constructs.
+
+
+### Option 4: Marking only top-level packages, send multiple versions
+
+In this approach, all top level objects can contain their own markings.
+
+```JSON
+{
+    "type": "indicator",
+    "marking": {
+        "tlp": "white || green || amber || red",
+	"extra": "true || false",
+        "share": "public || limited || no",
+        "jurisdiction": [
+            "EU",
+            "Safe Harbour"
+        ],
+        "anonymize": "true || false",
+        "details": "some really long detailed text with extra context",
+        "handling": {
+            "encrypt-at-rest": "true || false",
+            "encrypt-in-transit": "true || false"
+	}
+    }
+}
+```
 
 ### Action Items
 
