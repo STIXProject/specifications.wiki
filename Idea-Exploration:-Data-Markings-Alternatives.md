@@ -56,6 +56,11 @@ While this approach makes a lot of sense in theory, in practice it's very diffic
 * Running arbitrary XPaths from shared content can introduce security issues.
 * The "pointer" approach requires that the language support XPath-type queries. In XML you obviously have XPath, in JSON you have [JSONPath](http://goessner.net/articles/JsonPath/), but what else?
 
+#### Open Questions
+
+1. Does anyone want to defend this option over Option 2 or 3, or can we eliminate it?
+2. If we go with JSON, is JSONPath mature enough?
+
 ### Option 2: Content references markings
 
 This is a more traditional marking approach: each markable construct contains a reference to one or more markings that should be applied to it. For the basic use case, markable constructs might only be top-level objects (or even individual packages). For the advanced use case explored here, markable constructs include all data points (perhaps excluding structural data).
@@ -256,6 +261,12 @@ This approach greatly reduces the amount of indirection by leveraging XML attrib
 * Requires that consumers (including their software libraries) be able to implement [XML List](http://www.w3schools.com/schema/el_list.asp) types.
 * Does not allow for markings to be directly embedded (must be referenced)
 
+#### Open Questions
+
+1. Do the advantages/disadvantages matter here depending on whether we do JSON or XML? Is one preferred?
+2. If we go with an extension approach, which is the preferred "sub-option"?
+3. If we go with a core approach, is that different?
+
 ### Option 3: Marking only top-level packages, send multiple versions
 
 In this approach, just the package (or, similarly, just top-level objects) are marked. Multiple packages are sent at different TLP levels.
@@ -317,7 +328,7 @@ To support multiple markings in a single package (or construct) you would issue 
 
 Note that at this point we've sent the indicator twice: once a TLP:GREEN version with a subset of the fields, and once as a TLP:RED version with all of the fields.
 
-There are a few open questions:
+#### Open Questions
 
 1. Consumer systems receiving both versions would need to understand that they describe the same thing. One way to do this would be a relationship of "EQUIVALENT TO" that the versions could use to relate to each other, but still consumer tools would need to understand that relationship. On the other hand, the constructs could also simply use the same ID (as in the example above).
 2. Data gets marked as over-classified: the entire indicator is not TLP:RED in the example above, yet it's marked that way. In some organizations, policy may prohibit this and, if nothing else, it's confusing.
@@ -327,6 +338,7 @@ On the other hand, this approach is conducive to an extension: core STIX does no
 
 ### Action Items
 
-1. Eliminate Option 1 if the community desires, as we tried it in STIX 1.x and it has challenges.
-2. Identify the preferred approaches for Option 2, likely across JSON and XML.
-3. Answer the open questions in Option 3 and, ideally, provide some workflows so we can see how it would work for the simple and more complicated cases.
+1. Determine if we need to support field-level markings as a core part of STIX (CybOX/TAXII) or whether we can do object-level (or package-level) and then have an extension to do field-level.
+2. Eliminate Option 1 if the community desires, as we tried it in STIX 1.x and it has challenges.
+3. Identify the preferred approaches for Option 2, likely across JSON and XML.
+4. Answer the open questions in Option 3 and, ideally, provide some workflows so we can see how it would work for the simple and more complicated cases.
