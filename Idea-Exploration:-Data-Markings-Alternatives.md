@@ -285,6 +285,7 @@ In this approach, just the package (or, similarly, just top-level objects) are m
     }
   ]
 }
+```
 
 *For the object marking approach, you could either define the markings once in the package and reuse them via references, or just redefine them in each object.*
 
@@ -312,6 +313,7 @@ To support multiple markings in a single package (or construct) you would issue 
     }
   ]
 }
+```
 
 Note that at this point we've sent the indicator twice: once a TLP:GREEN version with a subset of the fields, and once as a TLP:RED version with all of the fields.
 
