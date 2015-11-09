@@ -238,7 +238,7 @@ This approach leverages XML attributes (the `list` capability in particular) to 
     <Pattern>
       <Substructure>Here</Substructure>
     </Pattern>
-    <Producer markings="us-cert:TLP-RED>
+    <Producer markings="us-cert:TLP-RED">
       <Name>Name</Name>
       <Address>Address</Address>
     </Producer>
