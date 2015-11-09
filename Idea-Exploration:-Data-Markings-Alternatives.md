@@ -8,7 +8,7 @@ These solutions explore alternatives to meet the "advanced" use case identified 
   * Pattern: TLP:GREEN
   * Producer: TLP:RED
 
-For the most part, the indicator is TLP:GREEN. One field, however, is TLP:RED. For the exchange, imagine that Organization A wants to share the full indicator with Organization B. Organization B then wants to be able to share that indicator with Organization C, but because the Producer is RED that field should be removed.
+For the most part, the indicator is TLP:GREEN. Two fields, however, are TLP:RED. For the exchange, imagine that Organization A wants to share the full indicator with Organization B. Organization B then wants to be able to share that indicator with Organization C, but because the Producer and Description are RED those fields should be removed.
 
 *Note: All examples are simplified for the purposes of the example*
 
