@@ -389,10 +389,14 @@ In this approach, all top level objects can contain their own markings.
 
 In this approach, all top level objects can contain their own markings. An option on the marking structure would indicate whether you're marking the entire object or whether you have field-level markings.
 
+In this example, the first indicator is marked with "block" markings as TLP:RED, the second is marked via XPaths as TLP:GREEN + TLP:RED description and producer.
+
 ```XML
 <STIX_Package>
   <Indicator>
-    <Marking id="us-cert:TLP-RED" top_level="true">TLP:RED</Marking>
+    <Marking id="us-cert:TLP-RED" block="true">
+      <Marking_Structure>TLP:RED</Marking_Structure>  
+    </Marking>
     <Title>
       <Value>Indicator Title</Value>
     </Title>
