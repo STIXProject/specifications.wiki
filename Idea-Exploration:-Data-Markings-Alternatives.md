@@ -348,12 +348,15 @@ In this approach, all top level objects can contain their own markings.
 
 ### Option 5: Choice of object-level or XPath
 
-In this approach, all top level objects can contain their own markings. An option on the marking structure would indicate whether you're marking the entire object or whether you have field-level markings.
+In this approach, all top level objects can contain their own markings. You can either use the `Marking` element, which marks the entire construct, or the `Controlled_Marking` element, which behaves as STIX 1.2 markings.
 
-In this example, the first indicator is marked with "block" markings as TLP:RED, the second is marked via XPaths as TLP:GREEN + TLP:RED description and producer.
+* If the `Marking` element is used, the markings are applied to the entire construct and `Controlled_Structure` is prohibited. Markings are inherited by children unless overridden locally (i.e. package markings apply to all indicators in the package, unless the indicator contains a `Marking` element that overrides it.
+* If the `Controlled_Marking` element is used, it will behave the same as STIX 1.2 markings.
 
-* If the `Marking` element is used, the markings are applied to the entire construct and `Controlled_Structure` is prohibited.
-* If the `Controlled_Marking` element is used, it will be have the same as STIX 1.2 markings.
+The conformance section for the data markings spec would specify three conformance levels:
+* Level 0: No support for markings
+* Level 1: Able to handle `Marking` element, but not `Controlled_Marking`
+* Level 2: Able to handle both `Marking` and `Controlled_Marking`
 
 **XML**  
 ```XML
