@@ -248,7 +248,7 @@ This approach leverages XML attributes (the `list` capability in particular) to 
 
 This approach greatly reduces the amount of indirection by leveraging XML attribute lists to refer to markings.
 
-**Advantages**
+**Advantages**  
 * Obvious how things are marked
 * Easily support inheritance of markings (you can say markings inherit until you encounter another markings specification)
 * Easy to apply markings while you parse the document (since they're just data on the field, rather than being applied from an external location)
@@ -256,7 +256,7 @@ This approach greatly reduces the amount of indirection by leveraging XML attrib
 * Almost no indirection
 * Works as an extension
 
-**Disadvantages**
+**Disadvantages**  
 * Not able to implement markings on extensions, except at the highest level (i.e. like an adapter)
 * Requires that consumers (including their software libraries) be able to implement [XML List](http://www.w3schools.com/schema/el_list.asp) types.
 * Does not allow for markings to be directly embedded (must be referenced)
@@ -271,7 +271,6 @@ This approach greatly reduces the amount of indirection by leveraging XML attrib
 
 In this approach, just the package (or, similarly, just top-level objects) are marked. Multiple packages are sent at different TLP levels.
 
-**Package Marking**  
 ```json
 {
   "markings": [{"tlp": "GREEN"}],
@@ -284,20 +283,6 @@ In this approach, just the package (or, similarly, just top-level objects) are m
   ]
 }
 
-**Object Marking**  
-```json
-{
-  "indicators": [
-    {
-      "@id": "example.com:1234",
-      "markings": [{"tlp": "GREEN"}],
-      "title": "Indicator Title",
-      "pattern": {"substructure": "here"}
-    }
-  ]
-}
-```
-
 *For the object marking approach, you could either define the markings once in the package and reuse them via references, or just redefine them in each object.*
 
 The advantages of this base capability are strong:
@@ -305,9 +290,8 @@ The advantages of this base capability are strong:
 * Very easy to describe and interpret markings, because they only appear in distinct locations
 * Very easy to manage at a system level for the same reason.
 
-To support multiple markings in a single package (or construct) you would issue multiple versions of the package (or, again, the construct if you do it at that level). For example, for the TLP:RED content in the above packages you would issue a second package:
-
-**Package Marking**  
+To support multiple markings in a single package you would issue multiple versions of the package (or, again, the construct if you do it at that level). For example, for the TLP:RED content in the above packages you would issue a second package:
+ 
 ```json
 {
   "markings": [{"tlp": "RED"}],
@@ -325,29 +309,6 @@ To support multiple markings in a single package (or construct) you would issue 
   ]
 }
 ```
-
-Or something like:
-```JSON
-{
-    "type": "indicator",
-    "marking": {
-        "tlp": "white || green || amber || red",
-	"extra": "true || false",
-        "share": "public || limited || no",
-        "jurisdiction": [
-            "EU",
-            "Safe Harbour"
-        ],
-        "anonymize": "true || false",
-        "details": "some really long detailed text with extra context",
-        "handling": {
-            "encrypt-at-rest": "true || false",
-            "encrypt-in-transit": "true || false"
-	}
-    }
-}
-```
-
 
 Note that at this point we've sent the indicator twice: once a TLP:GREEN version with a subset of the fields, and once as a TLP:RED version with all of the fields.
 
@@ -391,12 +352,16 @@ In this approach, all top level objects can contain their own markings. An optio
 
 In this example, the first indicator is marked with "block" markings as TLP:RED, the second is marked via XPaths as TLP:GREEN + TLP:RED description and producer.
 
+* If the `Marking` element is used, the markings are applied to the entire construct and `Controlled_Structure` is prohibited.
+* If the `Controlled_Marking` element is used, it will be have the same as STIX 1.2 markings.
+
+**XML**  
 ```XML
 <STIX_Package>
+  <Marking_Structure id="us-cert:TLP-RED">TLP:RED</Marking_Structure>
+  <Marking_Structure id="us-cert:TLP-GREEN">GREEN</Marking_Structure>
   <Indicator>
-    <Marking id="us-cert:TLP-RED" block="true">
-      <Marking_Structure>TLP:RED</Marking_Structure>  
-    </Marking>
+    <Marking idref="us-cert:TLP-RED" />
     <Title>
       <Value>Indicator Title</Value>
     </Title>
@@ -418,15 +383,13 @@ In this example, the first indicator is marked with "block" markings as TLP:RED,
     </Producer>
   </Indicator>
   <Indicator>
-    <Marking>
+    <Controlled_Marking marking-idref="us-cert:TLP-GREEN">
       <Controlled_Structure>.</Controlled_Structure>
-      <Marking_Structure>TLP:GREEN</Marking_Structure>
-    </Marking>
-    <Marking>
+    </Controlled_Marking>
+    <Controlled_Marking marking-idref="us-cert:TLP-RED">
       <Controlled_Structure>./Producer</Controlled_Structure>
       <Controlled_Structure>./Description</Controlled_Structure>
-      <Marking_Structure>TLP:RED</Marking_Structure>
-    </Marking>
+    </Controlled_Marking>
     <Title>
       <Value>Indicator Title</Value>
     </Title>
@@ -448,6 +411,72 @@ In this example, the first indicator is marked with "block" markings as TLP:RED,
     </Producer>
   </Indicator>
 </STIX_Package>
+```
+
+```json
+{
+  "markings": [
+    {"@id": "us-cert:TLP-GREEN", "tlp": "GREEN"},
+    {"@id": "us-cert:TLP-RED", "tlp": "RED"}
+  ],
+  "indicators": [
+    {
+      "@id": "example.com:indicator-1234",
+      "markings": ["us-cert:TLP-GREEN"],
+      "title": {
+        "@value": "Some title"
+      },
+      "description": {
+        "@value": "Indicator Description",
+      },
+      "pattern": {
+        "substructure": {
+          "@value": "here"
+        }
+      },
+      "producer": {
+        "name": {
+          "@value": "Name"
+        },
+        "address": {
+          "@value": "Address"
+        }
+      }
+    },
+    {
+      "@id": "example.com:indicator-4321",
+      "controlled_marking": [
+        {
+          "marking_ref": "us-cert:TLP-GREEN",
+          "controlled_structures": ["$['indicators'][1]]
+        },
+        {
+          "marking_ref": "us-cert:TLP-RED",
+          "controlled_structures": ["$['indicators'][1].description", "$['indicators'][1].producer"]
+        }
+      ],
+      "title": {
+        "@value": "Some title"
+      },
+      "description": {
+        "@value": "Indicator Description",
+      },
+      "pattern": {
+        "substructure": {
+          "@value": "here"
+        }
+      },
+      "producer": {
+        "name": {
+          "@value": "Name"
+        },
+        "address": {
+          "@value": "Address"
+        }
+      }
+    }
+  ]
+}
 ```
 
 **Advantages**  
