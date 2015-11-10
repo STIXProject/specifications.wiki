@@ -350,7 +350,7 @@ In this approach, all top level objects can contain their own markings.
 
 In this approach, all top level objects can contain their own markings. You can either use the `Marking` element, which marks the entire construct, or the `Controlled_Marking` element, which behaves as STIX 1.2 markings.
 
-* If the `Marking` element is used, the markings are applied to the entire construct and `Controlled_Structure` is prohibited. Markings are inherited by children unless overridden locally (i.e. package markings apply to all indicators in the package, unless the indicator contains a `Marking` element that overrides it.
+* If the `Marking` element is used, the markings are applied to the entire construct and `Controlled_Structure` is prohibited. Markings are inherited by children unless overridden locally (i.e. package markings apply to all indicators in the package, unless the indicator contains a `Marking` element of the same type that overrides it. Additionally, controlled structures in other elements (e.g. the package) may not target fields within the construct. In other words, if you use or see a `Marking` element on a construct you don't need to worry about a `Controlled_Marking` somewhere overriding it.
 * If the `Controlled_Marking` element is used, it will behave the same as STIX 1.2 markings.
 
 The conformance section for the data markings spec would specify three conformance levels:
