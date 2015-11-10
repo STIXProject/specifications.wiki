@@ -385,6 +385,76 @@ In this approach, all top level objects can contain their own markings.
 }
 ```
 
+### Option 5: Choice of object-level or XPath
+
+In this approach, all top level objects can contain their own markings. An option on the marking structure would indicate whether you're marking the entire object or whether you have field-level markings.
+
+```XML
+<STIX_Package>
+  <Indicator>
+    <Marking id="us-cert:TLP-RED" top_level="true">TLP:RED</Marking>
+    <Title>
+      <Value>Indicator Title</Value>
+    </Title>
+    <Description>
+      <Value>Indicator Description</Value>
+    </Description>
+    <Pattern>
+      <Substructure>
+        <Value>Here</Value>
+      </Substructure>
+    </Pattern>
+    <Producer>
+      <Name>
+        <Value>Name</Value>
+      </Name>
+      <Address>
+        <Value>Address</Value>
+      </Address>
+    </Producer>
+  </Indicator>
+  <Indicator>
+    <Marking>
+      <Controlled_Structure>.</Controlled_Structure>
+      <Marking_Structure>TLP:GREEN</Marking_Structure>
+    </Marking>
+    <Marking>
+      <Controlled_Structure>./Producer</Controlled_Structure>
+      <Controlled_Structure>./Description</Controlled_Structure>
+      <Marking_Structure>TLP:RED</Marking_Structure>
+    </Marking>
+    <Title>
+      <Value>Indicator Title</Value>
+    </Title>
+    <Description>
+      <Value>Indicator Description</Value>
+    </Description>
+    <Pattern>
+      <Substructure>
+        <Value>Here</Value>
+      </Substructure>
+    </Pattern>
+    <Producer>
+      <Name>
+        <Value>Name</Value>
+      </Name>
+      <Address>
+        <Value>Address</Value>
+      </Address>
+    </Producer>
+  </Indicator>
+</STIX_Package>
+```
+
+**Advantages**  
+* Simple things are simple (just use top-level markings)
+* More complicated use case is doable
+
+**Disadvantages**  
+* Not an improvement of XPath approach for field-level markings
+
+
+
 ### Action Items
 
 1. Determine if we need to support field-level markings as a core part of STIX (CybOX/TAXII) or whether we can do object-level (or package-level) and then have an extension to do field-level.
