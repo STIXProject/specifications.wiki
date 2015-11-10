@@ -413,6 +413,7 @@ In this example, the first indicator is marked with "block" markings as TLP:RED,
 </STIX_Package>
 ```
 
+**JSON**  
 ```json
 {
   "markings": [
@@ -448,7 +449,7 @@ In this example, the first indicator is marked with "block" markings as TLP:RED,
       "controlled_marking": [
         {
           "marking_ref": "us-cert:TLP-GREEN",
-          "controlled_structures": ["$['indicators'][1]]
+          "controlled_structures": ["$['indicators'][1]"]
         },
         {
           "marking_ref": "us-cert:TLP-RED",
