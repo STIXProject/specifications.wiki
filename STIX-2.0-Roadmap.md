@@ -8,30 +8,18 @@
 
 ## Top Ten Roadmap
 Based on the above high-level roadmap the following specific issue roadmap outlines the first ten issues (in suggested order) we will tackle as an SC. These top ten issues all fall within the top two bullets of the high-level roadmap above.
-Issues listed as sub-bullets should be considered and resolved as part of the consideration of their parent numbered issue.
-
-The criteria for selecting and ordering this list from the broader list of open issues are: 
-* aims at simplification
-* cross-cutting impact
-* architectural significance
-* community interest/priority
-* discussion progress to-date
-
 
 ## Roadmap
 
 1 [Abstract Sightings into an independent construct rather than embedded within Indicator (#306)](https://github.com/STIXProject/schemas/issues/306)
+
 This will involve reaching consensus on exactly what a sighting is, what set of sightings use cases should be supported ([#198](https://github.com/STIXProject/schemas/issues/198)), and specific sightings structural details ([#240](https://github.com/STIXProject/schemas/issues/240), [#359](https://github.com/STIXProject/schemas/issues/359))
-  * [#198](https://github.com/STIXProject/schemas/issues/198)
 
 2 [Consider modifying the mechanism by which Data Markings are applied (#231)](https://github.com/STIXProject/schemas/issues/231)
 
 3 [Extend core construct from a single base type (#148)](https://github.com/STIXProject/schemas/issues/148)
-  * [Remove the @id/@idref attribute from some constructs (#336)](https://github.com/STIXProject/schemas/issues/336)
-  * [Add Comments field to all top-level objects (#356)](https://github.com/STIXProject/schemas/issues/356)
-  * [Add keywords field to all top-level objects (#357)](https://github.com/STIXProject/schemas/issues/357)
-  * [Add Alternative_IDs to all top-level objects (#358)](https://github.com/STIXProject/schemas/issues/358)
-  * [Make Observable structure align with other components (#160)](https://github.com/STIXProject/schemas/issues/160)
+
+This will involve deciding on what set of properties all "IDable" constructs should share ([#356](https://github.com/STIXProject/schemas/issues/356), [#357](https://github.com/STIXProject/schemas/issues/357),[#358](https://github.com/STIXProject/schemas/issues/358)), deciding on which constructs should be "IDable" constructs ([#336](https://github.com/STIXProject/schemas/issues/336), [#160](https://github.com/STIXProject/schemas/issues/160)), and working out specific implementation details for each one. Resolving this issue is likely to significantly reduce the duplication complexity of core properties (like id, idref, timestamp, etc.) across the model.
 
 4 [Abstract relationships as top-level constructs rather than embedded within other constructs (#291)](https://github.com/STIXProject/schemas/issues/291)
 
