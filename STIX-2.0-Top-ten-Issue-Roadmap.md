@@ -7,7 +7,8 @@ The criteria for selecting and ordering this list from the broader list of open 
 * aims at simplification
 * cross-cutting impact
 * architectural significance
-* community interest/priority.
+* community interest/priority
+* discussion progress to-date
 
 
 ## Roadmap
