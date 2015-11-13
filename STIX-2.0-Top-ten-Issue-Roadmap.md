@@ -2,6 +2,7 @@
 
 ### The following roadmap outlines the first ten issues (in suggested order) we will tackle as an SC.
 Issues listed as sub-bullets should be considered and resolved as part of the consideration of their parent numbered issue.
+
 The criteria for selecting and ordering this list from the broader list of open issues are: 
 * aims at simplification
 * cross-cutting impact
