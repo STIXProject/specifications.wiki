@@ -18,7 +18,7 @@ This will involve reaching consensus on exactly what a sighting is, what set of 
 
 This will involve deciding on the data marking requirements that will be supported and identifying data marking application approaches that strike the appropriate balance between simplicity and capability. Resolving this issues is likely to significantly reduce the complexity of implementation and usage of data markings.
 
-### 3 [Extend core construct from a single base type (#148)](https://github.com/STIXProject/schemas/issues/148)
+### 3 [Extend core constructs from a single base type (#148)](https://github.com/STIXProject/schemas/issues/148)
 
 This will involve deciding on what set of properties all "IDable" constructs should share ([#356](https://github.com/STIXProject/schemas/issues/356), [#357](https://github.com/STIXProject/schemas/issues/357),[#358](https://github.com/STIXProject/schemas/issues/358)), deciding on which constructs should be "IDable" constructs ([#336](https://github.com/STIXProject/schemas/issues/336), [#160](https://github.com/STIXProject/schemas/issues/160)), and working out specific implementation details for each one. Resolving this issue is likely to significantly reduce the duplication complexity of core properties (like id, idref, timestamp, etc.) across the model.
 
