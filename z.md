@@ -9,6 +9,8 @@ The criteria for selecting and ordering this list from the broader list of open 
 * community interest/priority.
 
 
+## Top-ten Issue Roadmap for STIX 2.0
+
 1 [Abstract Sightings into an independent construct rather than embedded within Indicator (#306)](https://github.com/STIXProject/schemas/issues/306)
   * [Add capability to capture more granular sightings counts (#240)](https://github.com/STIXProject/schemas/issues/240)
   * [Have a Start_Time and End_Time on Sighting rather than single event time (#359)](https://github.com/STIXProject/schemas/issues/359)
