@@ -1,6 +1,13 @@
+# High-level roadmap for STIX 2.0
+* First we will tackle cross-cutting major issues focused on simplification
+* Then we will spot fix complexity in major objects
+* Then we will abstract out and add top-level objects were appropriate
+* Then add high-priority requested capabilities
+* Then address more localized or minor issues/improvements including vocabulary cleanup
 
 
-### The following roadmap outlines the first ten issues (in suggested order) we will tackle as an SC.
+## Top Ten Roadmap
+Based on the above high-level roadmap the following specific issue roadmap outlines the first ten issues (in suggested order) we will tackle as an SC. These top ten issues all fall within the top two bullets of the high-level roadmap above.
 Issues listed as sub-bullets should be considered and resolved as part of the consideration of their parent numbered issue.
 
 The criteria for selecting and ordering this list from the broader list of open issues are: 
@@ -14,9 +21,8 @@ The criteria for selecting and ordering this list from the broader list of open 
 ## Roadmap
 
 1 [Abstract Sightings into an independent construct rather than embedded within Indicator (#306)](https://github.com/STIXProject/schemas/issues/306)
-  * [Add capability to capture more granular sightings counts (#240)](https://github.com/STIXProject/schemas/issues/240)
-  * [Have a Start_Time and End_Time on Sighting rather than single event time (#359)](https://github.com/STIXProject/schemas/issues/359)
-  * [Normalize indicator/observable sightings, use cases behind sightings, etc. (#198)](https://github.com/STIXProject/schemas/issues/198)
+This will involve reaching consensus on exactly what a sighting is, what set of sightings use cases should be supported ([#198](https://github.com/STIXProject/schemas/issues/198)), and specific sightings structural details ([#240](https://github.com/STIXProject/schemas/issues/240), [#359](https://github.com/STIXProject/schemas/issues/359))
+  * [#198](https://github.com/STIXProject/schemas/issues/198)
 
 2 [Consider modifying the mechanism by which Data Markings are applied (#231)](https://github.com/STIXProject/schemas/issues/231)
 
@@ -35,8 +41,8 @@ The criteria for selecting and ordering this list from the broader list of open 
 
 7 [Remove either embedded or referenced relationships (#201)](https://github.com/STIXProject/schemas/issues/201)
 
-8 [Consolidate different forms of indicator/observable composition (#200)](https://github.com/STIXProject/schemas/issues/200)
+8 [Simplify structure for Controlled Vocabularies (#380)](https://github.com/STIXProject/schemas/issues/380)
 
-9 [Clarify semantics of different types of TTPs as expressed in the TTP construct (#360)](https://github.com/STIXProject/schemas/issues/360)
+9 [Consolidate different forms of indicator/observable composition (#200)](https://github.com/STIXProject/schemas/issues/200)
 
-10 [Simplify structure for Controlled Vocabularies (#380)](https://github.com/STIXProject/schemas/issues/380)
+10 [Clarify semantics of different types of TTPs as expressed in the TTP construct (#360)](https://github.com/STIXProject/schemas/issues/360)
