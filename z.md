@@ -2,6 +2,7 @@
 1 [Abstract Sightings into an independent construct rather than embedded within Indicator (#306)](https://github.com/STIXProject/schemas/issues/306)
   * [Add capability to capture more granular sightings counts (#240)](https://github.com/STIXProject/schemas/issues/240)
   * [Have a Start_Time and End_Time on Sighting rather than single event time (#359)](https://github.com/STIXProject/schemas/issues/359)
+
 2 [Consider modifying the mechanism by which Data Markings are applied (#231)](https://github.com/STIXProject/schemas/issues/231)
 3 [Extend core construct from a single base type (#148)](https://github.com/STIXProject/schemas/issues/148)
   * [Remove the @id/@idref attribute from some constructs (#336)](https://github.com/STIXProject/schemas/issues/336)
