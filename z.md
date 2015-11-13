@@ -1,4 +1,14 @@
 
+
+### The following roadmap outlines the first ten issues (in suggested order) we will tackle as an SC.
+Issues listed as sub-bullets should be considered and resolved as part of the consideration of their parent numbered issue.
+The criteria for selecting and ordering this list from the broader list of open issues are: 
+* aims at simplification
+* cross-cutting impact
+* architectural significance
+* community interest/priority.
+
+
 1 [Abstract Sightings into an independent construct rather than embedded within Indicator (#306)](https://github.com/STIXProject/schemas/issues/306)
   * [Add capability to capture more granular sightings counts (#240)](https://github.com/STIXProject/schemas/issues/240)
   * [Have a Start_Time and End_Time on Sighting rather than single event time (#359)](https://github.com/STIXProject/schemas/issues/359)
