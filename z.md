@@ -1,17 +1,19 @@
 
-* [Abstract relationships as top-level constructs rather than embedded within other constructs (#291)](https://github.com/STIXProject/schemas/issues/291)
+* [Abstract Sightings into an independent construct rather than embedded within Indicator (#306)](https://github.com/STIXProject/schemas/issues/306)
+  * [Add capability to capture more granular sightings counts (#240)](https://github.com/STIXProject/schemas/issues/240)
+  * [Have a Start_Time and End_Time on Sighting rather than single event time (#359)](https://github.com/STIXProject/schemas/issues/359)
 * [Extend core construct from a single base type (#148)](https://github.com/STIXProject/schemas/issues/148)
+  * [Remove the @id/@idref attribute from some constructs (#336)](https://github.com/STIXProject/schemas/issues/336)
+  * [Add Comments field to all top-level objects (#356)](https://github.com/STIXProject/schemas/issues/356)
+  * [Add keywords field to all top-level objects (#357)](https://github.com/STIXProject/schemas/issues/357)
+  * [Add Alternative_IDs to all top-level objects (#358)](https://github.com/STIXProject/schemas/issues/358)
+* [Abstract relationships as top-level constructs rather than embedded within other constructs (#291)](https://github.com/STIXProject/schemas/issues/291)
 * [Make Observable structure align with other components (#160)](https://github.com/STIXProject/schemas/issues/160)
 * [Normalize indicator/observable sightings, use cases behind sightings, etc. (#198)](https://github.com/STIXProject/schemas/issues/198)
 * [Consolidate different forms of indicator/observable composition (#200)](https://github.com/STIXProject/schemas/issues/200)
 * [Remove either embedded or referenced relationships (#201)](https://github.com/STIXProject/schemas/issues/201)
 * [Make IDs required (#221)](https://github.com/STIXProject/schemas/issues/221)
 * [Consider modifying the mechanism by which Data Markings are applied (#231)](https://github.com/STIXProject/schemas/issues/231)
-* [Abstract Sightings into an independent construct rather than embedded within Indicator (#306)](https://github.com/STIXProject/schemas/issues/306)
-  * [Add capability to capture more granular sightings counts (#240)](https://github.com/STIXProject/schemas/issues/240)
+* [Clarify semantics of different types of TTPs as expressed in the TTP construct (#360)](https://github.com/STIXProject/schemas/issues/360)
 * [Redefine ID format to a non-QName form (#301)](https://github.com/STIXProject/schemas/issues/301)
-
-
-CVs
-Abstract Victim
-* [Abstract Source to top-level construct rather than embedded only within other constructs (#233)](https://github.com/STIXProject/schemas/issues/233)
+* [Simplify structure for Controlled Vocabularies (#380)](https://github.com/STIXProject/schemas/issues/380)
