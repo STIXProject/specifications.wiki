@@ -1,7 +1,7 @@
 # High-level roadmap for STIX 2.0
 * First we will tackle cross-cutting major issues focused on simplification
 * Then we will spot fix complexity in major objects
-* Then we will abstract out and add top-level objects were appropriate
+* Then we will abstract out and add top-level objects where appropriate
 * Then add high-priority requested capabilities
 * Then address more localized or minor issues/improvements including vocabulary cleanup
 
