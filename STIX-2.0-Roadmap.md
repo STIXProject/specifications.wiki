@@ -14,6 +14,10 @@ Based on the above high-level roadmap the following specific issue roadmap outli
 
 This will involve reaching consensus on exactly what a sighting is, what set of sightings use cases should be supported ([#198](https://github.com/STIXProject/schemas/issues/198)), and specific sightings structural details ([#240](https://github.com/STIXProject/schemas/issues/240), [#359](https://github.com/STIXProject/schemas/issues/359)). Resolving this issue is likely to significantly reduce the complexity of implementation and operation of indicator sightings use cases.
 
+*Time estimates:*
+* Discussion: 1 week (remaining)
+* Modeling: 1 week 
+
 ### 2 [Consider modifying the mechanism by which Data Markings are applied (#231)](https://github.com/STIXProject/schemas/issues/231)
 
 This will involve deciding on the data marking requirements that will be supported and identifying data marking application approaches that strike the appropriate balance between simplicity and capability. Resolving this issues is likely to significantly reduce the complexity of implementation and usage of data markings.
