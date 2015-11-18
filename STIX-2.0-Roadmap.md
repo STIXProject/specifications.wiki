@@ -9,6 +9,8 @@
 ## Top Ten Roadmap
 Based on the above high-level roadmap the following specific issue roadmap outlines the first ten issues (in suggested order) we will tackle as an SC. These top ten issues all fall within the top two bullets of the high-level roadmap above.
 
+*All time estimates below are dependent on the SC focusing on 1-2 issues at a time as ordered below and not sidetracking discussions to other topics.*
+
 
 ### 1 [Abstract Sightings into an independent construct rather than embedded within Indicator (#306)](https://github.com/STIXProject/schemas/issues/306)
 
@@ -17,14 +19,25 @@ This will involve reaching consensus on exactly what a sighting is, what set of 
 *Time estimates:*
 * Discussion: 1 week (remaining)
 * Modeling: 1 week 
+* Target date: Nov 30, 2015
 
 ### 2 [Consider modifying the mechanism by which Data Markings are applied (#231)](https://github.com/STIXProject/schemas/issues/231)
 
 This will involve deciding on the data marking requirements that will be supported and identifying data marking application approaches that strike the appropriate balance between simplicity and capability. Resolving this issues is likely to significantly reduce the complexity of implementation and usage of data markings.
 
+*Time estimates:*
+* Discussion: < 1 week (remaining)
+* Modeling: 1 week 
+* Target date: Nov 30, 2015
+
 ### 3 [Extend core constructs from a single base type (#148)](https://github.com/STIXProject/schemas/issues/148)
 
 This will involve deciding on what set of properties all "IDable" constructs should share ([#356](https://github.com/STIXProject/schemas/issues/356), [#357](https://github.com/STIXProject/schemas/issues/357),[#358](https://github.com/STIXProject/schemas/issues/358)), deciding on which constructs should be "IDable" constructs ([#336](https://github.com/STIXProject/schemas/issues/336), [#160](https://github.com/STIXProject/schemas/issues/160)), and working out specific implementation details for each one. Resolving this issue is likely to significantly reduce the duplication complexity of core properties (like id, idref, timestamp, etc.) across the model.
+
+*Time estimates:*
+* Discussion: 1 week (remaining)
+* Modeling: < 1 week 
+* Target date: Dec 9, 2015
 
 ### 4 [Abstract relationships as top-level constructs rather than embedded within other constructs (#291)](https://github.com/STIXProject/schemas/issues/291)
 
