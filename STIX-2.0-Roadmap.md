@@ -9,7 +9,7 @@
 ## Top Ten Roadmap
 Based on the above high-level roadmap the following specific issue roadmap outlines the first ten issues (in suggested order) we will tackle as an SC. These top ten issues all fall within the top two bullets of the high-level roadmap above.
 
-*All time estimates below are dependent on the SC focusing on 1-2 issues at a time as ordered below and not sidetracking discussions to other topics.*
+**All time estimates below are dependent on the SC focusing on 1-2 issues at a time as ordered below and not sidetracking discussions to other topics.**
 
 
 ### 1 [Abstract Sightings into an independent construct rather than embedded within Indicator (#306)](https://github.com/STIXProject/schemas/issues/306)
