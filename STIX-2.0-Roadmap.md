@@ -20,7 +20,7 @@ This will involve reaching consensus on exactly what a sighting is, what set of 
 *Time estimates:*
 * Discussion: 1 week (remaining)
 * Modeling: 1 week 
-* Target date: Nov 30, 2015
+* Target date: TBD
 
 ### 2 [Consider modifying the mechanism by which Data Markings are applied (#231)](https://github.com/STIXProject/schemas/issues/231)
 
@@ -29,7 +29,7 @@ This will involve deciding on the data marking requirements that will be support
 *Time estimates:*
 * Discussion: < 1 week (remaining)
 * Modeling: 1 week 
-* Target date: Nov 30, 2015
+* Target date: TBD
 
 ### 3 [Extend core constructs from a single base type (#148)](https://github.com/STIXProject/schemas/issues/148)
 
@@ -38,7 +38,7 @@ This will involve deciding on what set of properties all "IDable" constructs sho
 *Time estimates:*
 * Discussion: 1 week
 * Modeling: < 1 week 
-* Target date: Dec 9, 2015
+* Target date: TBD
 
 ### 4 [Abstract relationships as top-level constructs rather than embedded within other constructs (#291)](https://github.com/STIXProject/schemas/issues/291)
 
@@ -47,7 +47,7 @@ This will involve deciding on the appropriate semantic approach for relationship
 *Time estimates:*
 * Discussion: 2 weeks
 * Modeling:  1 week 
-* Target date: Dec 18, 2015
+* Target date: TBD
 
 ### 5 [Make IDs required (#221)](https://github.com/STIXProject/schemas/issues/221)
 
@@ -56,7 +56,7 @@ This will involve deciding on whether IDs should be required on all STIX IDable 
 *Time estimates:*
 * Discussion: < 1 week
 * Modeling:  < 1 week 
-* Target date: Dec 18, 2015
+* Target date: TBD
 
 ### 6 [Redefine ID format to a non-QName form (#301)](https://github.com/STIXProject/schemas/issues/301)
 
@@ -65,7 +65,7 @@ This will involve deciding on the requirements to support for IDs, identificatio
 *Time estimates:*
 * Discussion: 1 week
 * Modeling:  < 1 week 
-* Target date: Jan 4, 2016
+* Target date: TBD
 
 ### 7 [Remove either embedded or referenced relationships (#201)](https://github.com/STIXProject/schemas/issues/201)
 
@@ -74,7 +74,7 @@ This will involve identification of the use cases and capabilities for each appr
 *Time estimates:*
 * Discussion: 2 week
 * Modeling:   1 week 
-* Target date: Jan 15, 2016
+* Target date: TBD
 
 ### 8 [Simplify structure for Controlled Vocabularies (#380)](https://github.com/STIXProject/schemas/issues/380)
 
@@ -83,7 +83,7 @@ This will involve deciding on the requirements to support for controlled vocabul
 *Time estimates:*
 * Discussion: < 1 week
 * Modeling:  < 1 week 
-* Target date: Jan 13, 2016
+* Target date: TBD
 
 ### 9 [Consolidate different forms of indicator/observable composition (#200)](https://github.com/STIXProject/schemas/issues/200)
 
@@ -92,7 +92,7 @@ This will involve identification and consideration of the use cases and requirem
 *Time estimates:*
 * Discussion: 1 week
 * Modeling:   1 week 
-* Target date: Jan 22, 2016
+* Target date: TBD
 
 ### 10 [Clarify semantics of different types of TTPs as expressed in the TTP construct (#360)](https://github.com/STIXProject/schemas/issues/360)
 
@@ -101,4 +101,4 @@ This will involve restructuring the data model to more clearly delineate the sem
 *Time estimates:*
 * Discussion: < 1 week
 * Modeling:  < 1 week 
-* Target date: Jan 22, 2016
+* Target date: TBD
