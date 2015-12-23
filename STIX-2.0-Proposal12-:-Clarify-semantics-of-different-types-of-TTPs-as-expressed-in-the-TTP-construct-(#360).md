@@ -5,6 +5,8 @@ There is currently a lack of semantic clarity with regards to Attack Pattern, Ma
 
 ## Proposed
 
+Break out each specific type of TTP (e.g. Infrastructure) into its own class each of which are specializations of TTPType.
+
 ### Actions
 
 * Modify AttackPatternType to be a specialization of TTPType.
