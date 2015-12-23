@@ -11,6 +11,8 @@ This brings with it several limitations:
 
 ## Proposed
 
+Create new relationship types derived from AssertionType which is in turn derived from IDableConstructType and then remove all relationship-based properties from inside of IDable constructs.
+
 * Create a new AssertionType class within stixCommon that is a specialization of the [IDableConstructType class](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal1-:--Extend-core-constructs-from-a-single-base-class-(%23148)) and currently has a single property "Confidence" of ConfidenceType [0..1].
 * Create a new "relationship" package/namespace within the STIX model.
 * Create a new abstract RelationshipBaseType class within the "relationship" package that is a specialization of AssertionType and has the following properties:
