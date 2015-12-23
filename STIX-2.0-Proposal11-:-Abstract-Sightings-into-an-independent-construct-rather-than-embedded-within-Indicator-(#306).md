@@ -38,6 +38,8 @@ Those arguing for the tighter definition feel that enabling the assertions of su
 
 ## Proposed
 
+Break Sighting out from Indicator. Create new Sighting construct derived from AssertionType which is in turn derived from IDableConstructType and remove the Sighting structure from Indicator.
+
 ### Actions
 
 * Remove the Sighting structure from IndicatorType
