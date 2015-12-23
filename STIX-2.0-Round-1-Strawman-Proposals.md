@@ -1,9 +1,9 @@
 This set of independent but integrated proposals are a contribution by STIX SC experts rather than any sort of authoritative contribution from the co-chairs.
 
-The STIX 2.0 Round 1 Strawman proposals include 18 proposals covering 22 tracker issues including:
+**The STIX 2.0 Round 1 Strawman proposals include 18 proposals covering 22 tracker issues including:**
 
-* 6 Top Ten Roadmap issues (#306, #148, #291, #221, #201, #360)
-* 16 other issues
+* **6 Top Ten Roadmap issues (#306, #148, #291, #221, #201, #360)**
+* **16 other issues**
 
 All proposed changes across the entire set of proposals currently exist in a STIX 2.0 Round 1 Strawman model derived from the STIX 1.2.1 model with deltas attributable to the issues covered in the proposals.
 
