@@ -5,6 +5,8 @@ The Observable "top-level" construct is unique in that it is based directly on a
 
 ## Proposed
 
+Have Observables implemented as a STIX-native type derived from IDableConstructType.
+
 * Create new "observable" package/namespace
 * Create new cyboxObservationType class in "observable" package/namespace as specialization of both IDableConstructType and CYBOX:cybox_core:ObservableType. Once CybOX is refactored to utilize IDableConstructType as a common basis for its IDable constructs the specialization relationship between IDableConstructType and cyboxObservationType can be removed as the IDableConstructType properties will then derive from CYBOX:cybox_core:ObservableType.
 
