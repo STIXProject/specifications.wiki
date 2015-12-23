@@ -29,11 +29,11 @@ The orange classes in the below model diagram are the "top level" objects and as
 
 This change would make no difference at the serialization level other than it may require some special serialization binding rules for explicit serializations such as XML Schema to enable loose coupling.
 
-### JSON Schema Serialization snippets
+### JSON Serialization example snippets
 
 N/A
 
-### JSON Serialization example snippets
+### JSON Schema Serialization snippets
 
 N/A
 
