@@ -60,7 +60,7 @@ Example #1: simple incident with associated victim and associated victim targeti
         "id": "example:rel-0ec67774-3dc1-4886-85ee-e3f8288f9d85",
         "type": "related-victim",
         "timestamp": {"value": "2015-08-04T21:28:00.000348-07:00"},
-        "relationship_nature": {"value": "Related Victim"},
+        "relationship_nature": {"value": "Involved Victim"},
         "from": "example:inc-6ea30b3a-dce5-44a9-9257-9f245168f0ed",
         "to": "example:victim-b438717c-eb0c-451c-8948-b83fffcd9f21"
     }
@@ -69,7 +69,7 @@ Example #1: simple incident with associated victim and associated victim targeti
         "id": "example-rel-71418e00-08a1-46fe-82e1-ad95f81f769e",
         "type": "related-ttp",
         "timestamp": {"value": "2015-08-04T21:29:00.000103-07:00"},
-        "relationship_nature": {"value": "Related TTP"},
+        "relationship_nature": {"value": "Victim Targeting"},
         "from": "example:inc-6ea30b3a-dce5-44a9-9257-9f245168f0ed",
         "to": "example:ttp-22251550-f5f9-4359-8b02-bcc3179b52dd"
     }
