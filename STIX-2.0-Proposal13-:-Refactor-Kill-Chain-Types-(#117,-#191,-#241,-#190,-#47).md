@@ -12,6 +12,8 @@ The current implementation in STIX 1.2.1 for specifying kill chains and referenc
 
 ## Proposed
 
+Completely refactor how kill chains and kill chain phases are defined and used by making KillChainType and KillChainPhaseType IDable constructs and defining independent specialized relationship types for specifying kill chains or referencing kill chain phases.
+
 ### Actions
 
 * Make KillChainType a specialization of TTPType
