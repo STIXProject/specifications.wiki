@@ -14,7 +14,7 @@ The JSON example snippets provided in the proposals are intended to be illustrat
 
 It is our intent to provide JSON Schema serialization snippets in addition to the JSON serialization example snippets. We have not had time to pull them together yet. Assistance would be appreciated.
 
-The STIX 2.0 Round 1 Strawman draft UML model is available in the ?? branch of the specifications repository.
+The STIX 2.0 Round 1 Strawman draft UML model is available in the [stix-2.0-Round-1-Strawman](https://github.com/STIXProject/specifications/tree/stix-2.0-Round-1-Strawman/uml%20model%20serialization/MagicDraw%20Model) branch of the specifications repository.
 
 We will tackle these proposals in discussions on the cti-stix list but also please feel free to register your thoughts and feedback within the relevant issues within the [STIXProject/Schemas tracker](https://github.com/STIXProject/schemas/issues) on github.
 
