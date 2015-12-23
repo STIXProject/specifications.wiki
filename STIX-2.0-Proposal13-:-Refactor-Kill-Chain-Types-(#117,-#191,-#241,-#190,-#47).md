@@ -60,49 +60,49 @@ Example #1:
         "id": "example:ttp-af1016d6-a744-4ed7-ac91-00fe2272185a",
         "type": "killchain-phase",
         "timestamp": {"value": "2014-12-21T18:49:08.000167+00:00"},
-        "name": "Reconnaissance"
+        "title": "Reconnaissance"
     }
 
     {
         "id": "example:ttp-445b4827-3cca-42bd-8421-f2e947133c16",
         "type": "killchain-phase",
         "timestamp": {"value": "2014-12-21T18:49:08.000245+00:00"},
-        "name": "Weaponization"
+        "title": "Weaponization"
     }
 
     {
         "id": "example:ttp-79a0e041-9d5f-49bb-ada4-8322622b162d",
         "type": "killchain-phase",
         "timestamp": {"value": "2014-12-21T18:49:08.000355+00:00"},
-        "name": "Delivery"
+        "title": "Delivery"
     }
 
     {
         "id": "example:ttp-f706e4e7-53d8-44ef-967f-81535c9db7d0",
         "type": "killchain-phase",
         "timestamp": {"value": "2014-12-21T18:49:08.000578+00:00"},
-        "name": "Exploitation"
+        "title": "Exploitation"
     }
 
     {
         "id": "example:ttp-e1e4e3f7-be3b-4b39-b80a-a593cfd99a4f",
         "type": "killchain-phase",
         "timestamp": {"value": "2014-12-21T18:49:08.000601+00:00"},
-        "name": "Installation"
+        "title": "Installation"
     }
 
     {
         "id": "example:ttp-d6dc32b9-2538-4951-8733-3cb9ef1daae2",
         "type": "killchain-phase",
         "timestamp": {"value": "2014-12-21T18:49:08.000734+00:00"},
-        "name": "Command and Control"
+        "title": "Command and Control"
     }
 
     {
         "id": "example:ttp-786ca8f9-2d9a-4213-b38e-399af4a2e5d6",
         "type": "killchain-phase",
         "timestamp": {"value": "2014-12-21T18:49:08.000811+00:00"},
-        "name": "Actions on Objectives"
+        "title": "Actions on Objectives"
     }
 
     {
