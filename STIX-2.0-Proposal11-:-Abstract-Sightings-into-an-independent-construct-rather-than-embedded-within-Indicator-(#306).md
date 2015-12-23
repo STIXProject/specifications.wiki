@@ -41,7 +41,7 @@ Those arguing for the tighter definition feel that enabling the assertions of su
 ### Actions
 
 * Remove the Sighting structure from IndicatorType
-* Create a new SightingType as a specialization of AssertionType (presumes approval of [#291](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal9-:--Abstract-relationships-as-top-level-constructs-rather-than-embedded-within-other-constructs-(%23291))) with two native properties:
+* Create a new SightingType as a specialization of AssertionType (presumes approval of [#291](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal9-:--Abstract-relationships-as-top-level-constructs-rather-than-embedded-within-other-constructs-(%23291))) with two native properties:
   * To : IndicatorType [1] (referencing the identifier for the Indicator being sighted)
   * Count : NonNegativeInteger [0..1]
 * Create a new QuickSightingType (supporting the very simple +1 use case) as a specialization of SightingType with the following constraints applied to the existing properties:
@@ -49,7 +49,7 @@ Those arguing for the tighter definition feel that enabling the assertions of su
   * Description is prohibited ([0])
   * Confidence is prohibited ([0])
   * Count is prohibited ([0])
-* Create a new RelatedSightingType (presumes approval of [#291](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal9-:--Abstract-relationships-as-top-level-constructs-rather-than-embedded-within-other-constructs-(%23291))) with its To property constrained to only SightingType constructs
+* Create a new RelatedSightingType (presumes approval of [#291](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal9-:--Abstract-relationships-as-top-level-constructs-rather-than-embedded-within-other-constructs-(%23291))) with its To property constrained to only SightingType constructs
 
 
 Non-sighting observations will still be handled according to the current model intent described in the "Observations vs Sightings: Common Confusions with the Current Model" section above.
@@ -77,7 +77,7 @@ Example #3: simple Sighting
 Example #4: simple sighting with simple associated Observation 
 
 
-### JSON Schema Serialization snippets
+### JSON Serialization example snippets
 
 Example #1:
 
@@ -187,7 +187,7 @@ Example #4:
 }
 ```
 
-### JSON Serialization example snippets
+### JSON Schema Serialization snippets
 
 
 ## Open Questions
