@@ -13,6 +13,8 @@ This is the same issue as "[#187](https://github.com/STIXProject/schemas/issues/
 
 This proposal presumes the approval of the proposal to "[Extend core constructs from a single base type (#148)](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal1-:--Extend-core-constructs-from-a-single-base-class-(%23148))".
 
+Create a new AlternativeIDType and add it as a property to the base IDableConstructType that all IDable constructs derive from.
+
 ### Actions
 
 * Create a new AlternativeIDType datatype in stixCommon that is a specialization of BasicString and has the following property:
