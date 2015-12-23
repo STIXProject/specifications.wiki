@@ -5,7 +5,7 @@ In some cases the Information Source property on IDable content is called Inform
 
 ## Proposed
 
-This issue is resolved through approval of [#291](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal9-:--Abstract-relationships-as-top-level-constructs-rather-than-embedded-within-other-constructs-(%23291)) and [#233](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal5-:-Abstract-Source-to-top-level-construct-rather-than-embedded-only-within-other-constructs-(%23233)).
+This issue is resolved through approval of [#291](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal9-:--Abstract-relationships-as-top-level-constructs-rather-than-embedded-within-other-constructs-(%23291)) and [#233](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal5-:-Abstract-Source-to-top-level-construct-rather-than-embedded-only-within-other-constructs-(%23233)).
 
 With Source broken out as a separate IDable construct and a defined Related_Source relationship type used to specify the source for content there will no longer be separate property fields (with potentially different names) for specifying source.
 
@@ -17,7 +17,7 @@ With Source broken out as a separate IDable construct and a defined Related_Sour
 
 Example #1: simple indicator with attributed source for the information
 
-### JSON Schema Serialization snippets
+### JSON Serialization example snippets
 
 Example #1:
 
@@ -55,7 +55,7 @@ Example #1:
 }
 ```
 
-### JSON Serialization example snippets
+### JSON Schema Serialization snippets
 
 
 ## Open Questions
