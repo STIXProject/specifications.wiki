@@ -16,7 +16,7 @@ Include the following properties on the new Source class:
 * Tools: ToolInformationType [0..*]
 * References: URI [0..*]
 
-Presuming approval of [#291](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal9-:--Abstract-relationships-as-top-level-constructs-rather-than-embedded-within-other-constructs-(%23291)), create a new Related_Source relationship type that can be asserted from any STIX IDable construct instance to a Source instance to specify it as the source of that content.
+Presuming approval of [#291](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal9-:--Abstract-relationships-as-top-level-constructs-rather-than-embedded-within-other-constructs-(%23291)), create a new Related_Source relationship type that can be asserted from any STIX IDable construct instance to a Source instance to specify it as the source of that content.
 
 ## Proposed Model
 
@@ -28,7 +28,7 @@ Note that field name differences for information source are no longer relevant w
 
 Example #1: simple indicator with attributed source for the information
 
-### JSON Schema Serialization snippets
+### JSON Serialization example snippets
 
 Example #1:
 
@@ -66,7 +66,7 @@ Example #1:
 }
 ```
 
-### JSON Serialization example snippets
+### JSON Schema Serialization snippets
 
 
 ## Open Questions
