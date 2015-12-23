@@ -21,12 +21,12 @@ This lends simplicity and maintainability to the data model but would not be vis
 
 ### List of properties explicitly not shared on the base class
 
-* Idref (this solution presumes that issue [#201](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal-:-Remove-either-embedded-or-referenced-relationships-(%23201)) will be resolved to deprecate embedded nesting of IDable constructs within each other thus eliminating the need for the idref property)
+* Idref (this solution presumes that issue [#201](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal8-:-Remove-either-embedded-or-referenced-relationships-(%23201)) will be resolved to deprecate embedded nesting of IDable constructs within each other thus eliminating the need for the idref property)
 * Confidence (not applicable to all IDable constructs and so will be added only to those appropriate)
-* Information_Source (presumes that issue [#233](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal:-Abstract-Source-to-top-level-construct-rather-than-embedded-only-within-other-constructs-(%23233)) will be resolved to abstract Source to its own IDable construct level, that issue [#291](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal-:--Abstract-relationships-as-top-level-constructs-rather-than-embedded-within-other-constructs-(%23291)) will be resolved to abstract relationships to their own IDable construct level and that issue [#201](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal-:-Remove-either-embedded-or-referenced-relationships-(%23201)) will be resolved to deprecate embedded nesting of IDable constructs within each other. Thus information source for each IDable construct will be asserted via a relationship to a Source instance rather than as a direct property of the IDable construct.)
+* Information_Source (presumes that issue [#233](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal5-:-Abstract-Source-to-top-level-construct-rather-than-embedded-only-within-other-constructs-(%23233)) will be resolved to abstract Source to its own IDable construct level, that issue [#291](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal9-:--Abstract-relationships-as-top-level-constructs-rather-than-embedded-within-other-constructs-(%23291)) will be resolved to abstract relationships to their own IDable construct level and that issue [#201](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal8-:-Remove-either-embedded-or-referenced-relationships-(%23201)) will be resolved to deprecate embedded nesting of IDable constructs within each other. Thus information source for each IDable construct will be asserted via a relationship to a Source instance rather than as a direct property of the IDable construct.)
 
 ### List of core "IDable" constructs 
-The below list presumes that issue [#386](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal15-:-Remove-abstract-base-types-for-%22top-level%22-objects-(%23386)) will be resolved to remove the abstract base types for current "top-level" objects obviating them being included in this list.
+The below list presumes that issue [#386](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal15-:-Remove-abstract-base-types-for-%22top-level%22-objects-(%23386)) will be resolved to remove the abstract base types for current "top-level" objects obviating them being included in this list.
 
 (**bold** entries are currently existing "IDable constructs"; _italic_ entries are new "IDable constructs" depending on acceptance of other issue proposals)
 
@@ -34,31 +34,31 @@ The below list presumes that issue [#386](https://github.com/StrategicCTI/stix-2
 * **IndicatorType**
 * **IncidentType**
 * **TTPType**
-  * _AttackPatternType_ (Presumes approval of [proposal for issue #360](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
-  * _MalwareInstanceType_ (Presumes approval of [proposal for issue #360](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
-  * _ExploitType_ (Presumes approval of [proposal for issue #360](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
-  * _InfrastructureType_ (Presumes approval of [proposal for issue #360](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
-  * _AttackToolInformationType_ (Presumes approval of [proposal for issue #360](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
-  * _PersonaType_ (Presumes approval of [proposal for issue #360](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
-  * _VictimTargetingType_ (Presumes approval of [proposal for issue #360](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
-  * _KillChainType_ (Presumes approval of [proposal for issue #360](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
-  * _KillChainPhaseType_ (Presumes approval of [proposal for issue #360](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
+  * _AttackPatternType_ (Presumes approval of [proposal for issue #360](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
+  * _MalwareInstanceType_ (Presumes approval of [proposal for issue #360](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
+  * _ExploitType_ (Presumes approval of [proposal for issue #360](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
+  * _InfrastructureType_ (Presumes approval of [proposal for issue #360](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
+  * _AttackToolInformationType_ (Presumes approval of [proposal for issue #360](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
+  * _PersonaType_ (Presumes approval of [proposal for issue #360](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
+  * _VictimTargetingType_ (Presumes approval of [proposal for issue #360](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
+  * _KillChainType_ (Presumes approval of [proposal for issue #360](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
+  * _KillChainPhaseType_ (Presumes approval of [proposal for issue #360](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
 * **ThreatActorType**
 * **CampaignType**
 * **ExploitTargetType**
-  * _VulnerabilityType_ (Presumes approval of [proposal for issue #387](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal17:-Clarify-semantics-of-different-types-of-Exploit-Targets-as-expressed-in-the-Exploit-Target-construct-(%23387)))
-  * _WeaknessType_ (Presumes approval of [proposal for issue #387](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal17:-Clarify-semantics-of-different-types-of-Exploit-Targets-as-expressed-in-the-Exploit-Target-construct-(%23387)))
-  * _ConfigurationType_ (Presumes approval of [proposal for issue #387](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal17:-Clarify-semantics-of-different-types-of-Exploit-Targets-as-expressed-in-the-Exploit-Target-construct-(%23387)))
+  * _VulnerabilityType_ (Presumes approval of [proposal for issue #387](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal17:-Clarify-semantics-of-different-types-of-Exploit-Targets-as-expressed-in-the-Exploit-Target-construct-(%23387)))
+  * _WeaknessType_ (Presumes approval of [proposal for issue #387](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal17:-Clarify-semantics-of-different-types-of-Exploit-Targets-as-expressed-in-the-Exploit-Target-construct-(%23387)))
+  * _ConfigurationType_ (Presumes approval of [proposal for issue #387](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal17:-Clarify-semantics-of-different-types-of-Exploit-Targets-as-expressed-in-the-Exploit-Target-construct-(%23387)))
 * **CourseOfActionType**
 * **ReportType**
-* _cyboxObservationType_ (Presumes approval of [proposal for issue #160](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal7-:-Make-Observable-structure-align-with-other-components-(%23160)))
+* _cyboxObservationType_ (Presumes approval of [proposal for issue #160](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal7-:-Make-Observable-structure-align-with-other-components-(%23160)))
 * **IdentityType**
-* _AssertionType_ (Presumes approval of [proposal for issue #291](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal9-:--Abstract-relationships-as-top-level-constructs-rather-than-embedded-within-other-constructs-(%23291)))
-* _RelationshipBaseType_ (Presumes approval of [proposal for issue #291](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal9-:--Abstract-relationships-as-top-level-constructs-rather-than-embedded-within-other-constructs-(%23291)))
+* _AssertionType_ (Presumes approval of [proposal for issue #291](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal9-:--Abstract-relationships-as-top-level-constructs-rather-than-embedded-within-other-constructs-(%23291)))
+* _RelationshipBaseType_ (Presumes approval of [proposal for issue #291](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal9-:--Abstract-relationships-as-top-level-constructs-rather-than-embedded-within-other-constructs-(%23291)))
   * There will be various specific relationship types derived from the base type
-* _SightingType_ (Presumes approval of [proposal for issue #306](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal11-:-Abstract-Sightings-into-an-independent-construct-rather-than-embedded-within-Indicator-(%23306)))
-* _VictimType_ (Presumes approval of [proposal for issue #149](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal18:-Abstract-Victim-to-top-level-construct-rather-than-embedded-only-within-Incident-and-TTP-(%23149)))
-* _SourceType_ (Presumes approval of [proposal for issue #233](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal5-:-Abstract-Source-to-top-level-construct-rather-than-embedded-only-within-other-constructs-(%23233)))
+* _SightingType_ (Presumes approval of [proposal for issue #306](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal11-:-Abstract-Sightings-into-an-independent-construct-rather-than-embedded-within-Indicator-(%23306)))
+* _VictimType_ (Presumes approval of [proposal for issue #149](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal18:-Abstract-Victim-to-top-level-construct-rather-than-embedded-only-within-Incident-and-TTP-(%23149)))
+* _SourceType_ (Presumes approval of [proposal for issue #233](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal5-:-Abstract-Source-to-top-level-construct-rather-than-embedded-only-within-other-constructs-(%23233)))
 
 CybOX IDable constructs (this list is not asserted as complete):
 
