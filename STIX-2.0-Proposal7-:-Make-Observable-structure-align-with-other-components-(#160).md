@@ -19,7 +19,7 @@ The Observable "top-level" construct is unique in that it is based directly on a
 
 Example #1: simple observation of a file with a particular hash
 
-### JSON Schema Serialization snippets
+### JSON Serialization example snippets
 
 Example #1:
 
@@ -40,7 +40,7 @@ _The below example snippet envisions numerous refactoring changes to CybOX simil
 }
 ```
 
-### JSON Serialization example snippets
+### JSON Schema Serialization snippets
 
 
 ## Open Questions
