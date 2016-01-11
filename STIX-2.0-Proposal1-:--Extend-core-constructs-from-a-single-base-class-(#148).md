@@ -14,14 +14,16 @@ This lends simplicity and maintainability to the data model but would not be vis
 * Id
 * Timestamp
 * Version
-* Title
-* Description
+* Revision
 * Alternative_ID
-* Data_Markings
+* Marking_Definitions
+* Marking_Refs
+* Structured_Markings
 
 ### List of properties explicitly not shared on the base class
 
 * Idref (this solution presumes that issue [#201](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal8-:-Remove-either-embedded-or-referenced-relationships-(%23201)) will be resolved to deprecate embedded nesting of IDable constructs within each other thus eliminating the need for the idref property)
+* Title and Description (not applicable to all IDable constructs and so will be captured in a DescribableProperties class that describable constructs will derive from in addition to from the IDableConstruct class.
 * Confidence (not applicable to all IDable constructs and so will be added only to those appropriate)
 * Information_Source (presumes that issue [#233](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal5-:-Abstract-Source-to-top-level-construct-rather-than-embedded-only-within-other-constructs-(%23233)) will be resolved to abstract Source to its own IDable construct level, that issue [#291](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal9-:--Abstract-relationships-as-top-level-constructs-rather-than-embedded-within-other-constructs-(%23291)) will be resolved to abstract relationships to their own IDable construct level and that issue [#201](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal8-:-Remove-either-embedded-or-referenced-relationships-(%23201)) will be resolved to deprecate embedded nesting of IDable constructs within each other. Thus information source for each IDable construct will be asserted via a relationship to a Source instance rather than as a direct property of the IDable construct.)
 
