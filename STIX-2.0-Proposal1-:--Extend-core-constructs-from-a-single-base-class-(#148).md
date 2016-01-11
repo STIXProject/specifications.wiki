@@ -13,9 +13,9 @@ This lends simplicity and maintainability to the data model but would not be vis
 
 * Id
 * Timestamp
-* Version
+* Language_Version
 * Revision
-* Alternative_ID
+* External_IDs
 * Marking_Definitions
 * Marking_Refs
 * Structured_Markings
@@ -32,58 +32,67 @@ The below list presumes that issue [#386](https://github.com/STIXProject/specifi
 
 (**bold** entries are currently existing "IDable constructs"; _italic_ entries are new "IDable constructs" depending on acceptance of other issue proposals)
 
-* **PackageType** (Presumes approval and resolution of [issue #383](https://github.com/STIXProject/schemas/issues/383))
-* **IndicatorType**
-* **IncidentType**
-* **TTPType**
-  * _AttackPatternType_ (Presumes approval of [proposal for issue #360](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
-  * _MalwareInstanceType_ (Presumes approval of [proposal for issue #360](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
-  * _ExploitType_ (Presumes approval of [proposal for issue #360](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
-  * _InfrastructureType_ (Presumes approval of [proposal for issue #360](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
-  * _AttackToolInformationType_ (Presumes approval of [proposal for issue #360](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
-  * _PersonaType_ (Presumes approval of [proposal for issue #360](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
-  * _VictimTargetingType_ (Presumes approval of [proposal for issue #360](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
-  * _KillChainType_ (Presumes approval of [proposal for issue #360](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
-  * _KillChainPhaseType_ (Presumes approval of [proposal for issue #360](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
-* **ThreatActorType**
-* **CampaignType**
-* **ExploitTargetType**
-  * _VulnerabilityType_ (Presumes approval of [proposal for issue #387](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal17:-Clarify-semantics-of-different-types-of-Exploit-Targets-as-expressed-in-the-Exploit-Target-construct-(%23387)))
-  * _WeaknessType_ (Presumes approval of [proposal for issue #387](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal17:-Clarify-semantics-of-different-types-of-Exploit-Targets-as-expressed-in-the-Exploit-Target-construct-(%23387)))
-  * _ConfigurationType_ (Presumes approval of [proposal for issue #387](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal17:-Clarify-semantics-of-different-types-of-Exploit-Targets-as-expressed-in-the-Exploit-Target-construct-(%23387)))
-* **CourseOfActionType**
-* **ReportType**
-* _cyboxObservationType_ (Presumes approval of [proposal for issue #160](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal7-:-Make-Observable-structure-align-with-other-components-(%23160)))
-* **IdentityType**
-* _AssertionType_ (Presumes approval of [proposal for issue #291](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal9-:--Abstract-relationships-as-top-level-constructs-rather-than-embedded-within-other-constructs-(%23291)))
-* _RelationshipBaseType_ (Presumes approval of [proposal for issue #291](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal9-:--Abstract-relationships-as-top-level-constructs-rather-than-embedded-within-other-constructs-(%23291)))
+* **Package** (Presumes approval and resolution of [issue #383](https://github.com/STIXProject/schemas/issues/383))
+* **Indicator**
+* **Incident**
+* **TTP**
+  * _AttackPattern_ (Presumes approval of [proposal for issue #360](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
+  * _MalwareInstance_ (Presumes approval of [proposal for issue #360](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
+  * _Exploit_ (Presumes approval of [proposal for issue #360](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
+  * _Infrastructure_ (Presumes approval of [proposal for issue #360](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
+  * _AttackToolInformation_ (Presumes approval of [proposal for issue #360](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
+  * _Persona_ (Presumes approval of [proposal for issue #360](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
+  * _VictimTargeting_ (Presumes approval of [proposal for issue #360](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
+  * _KillChain_ (Presumes approval of [proposal for issue #360](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
+  * _KillChainPhase_ (Presumes approval of [proposal for issue #360](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
+* **ThreatActor**
+* **Campaign**
+* **ExploitTarget**
+  * _Vulnerability_ (Presumes approval of [proposal for issue #387](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal17:-Clarify-semantics-of-different-types-of-Exploit-Targets-as-expressed-in-the-Exploit-Target-construct-(%23387)))
+  * _Weakness_ (Presumes approval of [proposal for issue #387](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal17:-Clarify-semantics-of-different-types-of-Exploit-Targets-as-expressed-in-the-Exploit-Target-construct-(%23387)))
+  * _Configuration_ (Presumes approval of [proposal for issue #387](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal17:-Clarify-semantics-of-different-types-of-Exploit-Targets-as-expressed-in-the-Exploit-Target-construct-(%23387)))
+* **CourseOfAction**
+* **Report**
+* _cyboxObservation_ (Presumes approval of [proposal for issue #160](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal7-:-Make-Observable-structure-align-with-other-components-(%23160)))
+* **Identity**
+* _Assertion_ (Presumes approval of [proposal for issue #291](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal9-:--Abstract-relationships-as-top-level-constructs-rather-than-embedded-within-other-constructs-(%23291)))
+* _RelationshipBase_ (Presumes approval of [proposal for issue #291](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal9-:--Abstract-relationships-as-top-level-constructs-rather-than-embedded-within-other-constructs-(%23291)))
   * There will be various specific relationship types derived from the base type
-* _SightingType_ (Presumes approval of [proposal for issue #306](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal11-:-Abstract-Sightings-into-an-independent-construct-rather-than-embedded-within-Indicator-(%23306)))
-* _VictimType_ (Presumes approval of [proposal for issue #149](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal18:-Abstract-Victim-to-top-level-construct-rather-than-embedded-only-within-Incident-and-TTP-(%23149)))
-* _SourceType_ (Presumes approval of [proposal for issue #233](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal5-:-Abstract-Source-to-top-level-construct-rather-than-embedded-only-within-other-constructs-(%23233)))
+* _Sighting_ (Presumes approval of [proposal for issue #306](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal11-:-Abstract-Sightings-into-an-independent-construct-rather-than-embedded-within-Indicator-(%23306)))
+* _Victim_ (Presumes approval of [proposal for issue #149](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal18:-Abstract-Victim-to-top-level-construct-rather-than-embedded-only-within-Incident-and-TTP-(%23149)))
+* _Source_ (Presumes approval of [proposal for issue #233](https://github.com/STIXProject/specifications/wiki/STIX-2.0-Proposal5-:-Abstract-Source-to-top-level-construct-rather-than-embedded-only-within-other-constructs-(%23233)))
+* _ActionImpact_
+* _ActorType_
+* _Cost_
+* _Efficacy_
+* _IntendedEffect_
+* _LikelyImpact_
+* _Motivation_
+* _PlanningAndOperationalSupport_
+* _Sophistication_
 
-CybOX IDable constructs (this list is not asserted as complete):
+CybOX IDable constructs as envisioned by applying this set of proposals to CybOX for 3.0 (this list is not asserted as complete):
 
-* EventType
-* ActionType
-* ObjectType
-* ToolInformationType
-* BaseObjectPropertyGroup
-* LocationType
-* DataSegmentType
+* Package
+* Observation
+* Event
+* Action
+* Object
+* Relationship (and a set of sub-class relationships)
+* Location
 
 
 Actions:
 
 * Create a new IDableConstruct class in stixCommon with properties for the shared properties listed above
 * Create new VersionType enumeration in stixCommon with a single literal of "stix-2.0"
-* Modify each IDableConstruct type (e.g. IndicatorType) identified above by making them specializations of the IDableConstructType class or contextual specialization thereof (e.g. IdentityType) and removing any property definitions that are redundant with the shared properties defined on the IDableConstruct class
+* Modify each IDableConstruct class (e.g. Indicator) identified above by making them specializations of the IDableConstruct class or contextual specialization thereof (e.g. Identity) and removing any property definitions that are redundant with the shared properties defined on the IDableConstruct class
 
 Significantly simplifies the model, yields much greater consistency and removes a TON of redundant property specifications.
 
 ## Proposed Model
 
-IDableConstructType class with shared properties
+IDableConstruct class with shared properties
 
 ![](https://github.com/StrategicCTI/stix-2.0/raw/master/IDableConstructType.jpg)
 
@@ -102,7 +111,7 @@ Example #3: simple Related_TTP relationship from the Indicator to the TTP
 
 ### JSON Schema Serialization snippets
 
-Example #1:
+Example #1: simple TTP
 
 ```json
 {
@@ -113,7 +122,7 @@ Example #1:
 }
 ```
 
-Example #2:
+Example #2: simple Indicator
 
 ```json
 {
@@ -131,7 +140,7 @@ Example #2:
 }
 ```
 
-Example #3:
+Example #3: simple Related_TTP relationship from the Indicator to the TTP 
 
 ```json
 {
@@ -159,5 +168,5 @@ Example #3:
 ## Open Questions
 
 * Should Timestamp be required?
-* Should Version be required?
-* Should Data Markings be applicable for all IDable constructs or only at STIX "top-level" core constructs (Indicator, TTP, etc.)?
+* Should Language_Version be required?
+* Should data markings be applicable for all IDable constructs or only at STIX "top-level" core constructs (Indicator, TTP, etc.)?
