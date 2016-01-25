@@ -10,7 +10,7 @@ As an example:
 
 `indicator-847cfd58-9dcf-4174-86d3-ca9f256e1a35`
 
-### Specification Language
+## Specification Language
 
 *In the specification, the following language (per review and likely editing) would be placed into the "Data Types" section of CTI Common under the heading "ID"*
 
@@ -23,7 +23,7 @@ Format: `[construct-type]::[uuid]`
 * **construct-type**: Construct type is the exact value from the `type` field of the construct being identified or referenced.
 * **uuid**: UUID is an RFC4122-compliant Version 4 UUID. This field MUST be generated according to the algorithm(s) defined in RFC 4122, Section 4.4 (Version 4 UUID). Many software libraries exist that can facilitate UUID creation.
 
-#### ABNF
+### ABNF
 
 ```
 stix-id = object-type “::“ uuid
@@ -31,7 +31,7 @@ object-type = “indicator” / “observable” / ... / ...
 uuid = RFC 4122 UUID Version 4 ABNF
 ```
 
-### JSON Schema
+## JSON Schema
 
 The JSON Schema bundle for CTI common would include this schema as a string datatype. All ID and ID reference fields would use it.
 
@@ -45,7 +45,7 @@ The JSON Schema bundle for CTI common would include this schema as a string data
 }
 ```
 
-### Examples
+## Examples
 
 `indicator::08e6e1da-facb-4c7d-87ed-424b67f49fbf`  
 `attack-pattern::847cfd58-9dcf-4174-86d3-ca9f256e1a35`
