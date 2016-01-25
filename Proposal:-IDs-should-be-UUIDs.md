@@ -52,8 +52,16 @@ The combination of construct type plus UUID is simple to generate and parse. It 
 
 ### Consistency
 
-Even if the URI field is explicitly called a URI, if the intent is to allow some sharing communities to use it as a URL this will create inconsistency in the ecosystem. Some communities will use a URI that does not resolve, and others will use a URL that does. This means that consumers can't depend on the behavior (unless they are written to only operate in a single community).
+Even if the URI field is explicitly called a URI, if the intent is to allow some sharing communities to use it as a URL this will create inconsistency in the ecosystem. Some communities will use a URI that does not resolve, and others will use a URL that does. This means that consumers can't depend on the behavior (unless they are written to only operate in a single community). One more complex approach is preferable to two approaches.
+
+### Rehosting Content
+
+Consider also that the usage of URL as an identifier complicates building URLs. For example:
+
+If I host my own content and use a URL, it could look like: `http://my-cti-store.com/indicators/UUID`. However, if I then re-host your content, I need to create an inconsistent URL. Because the ID is the entire URL, I must host your content at an inconsistent `http://my-cti-store.com/indicators/http%3A%2F%2Fyour-cti-store.com%2Findicators%2FUUID`. In one case, I look up the construct by the full URL, in others I must look inside a single field. Consumers building URLs must also understand this distinction.
+
+Though rehosting content publicly might be rare, rehosting content privately in your organization (or in situations such as the ecosystem proposed by DHS) may be more common.
 
 ### Anonymity by default
 
-By removing any semblance of the producer or source from the ID, we can retain full control in all cases over sharing the producer name. Anonymizers do not have to generate a new ID for the URI, they can use it as-is.
+By removing any semblance of the producer or source from the ID, we can retain full control in all cases over sharing the producer name. Anonymizers do not have to generate a new ID for the URI (involving parsing the URI, extracting a UUID, and regenerating it), they can use it as-is.
