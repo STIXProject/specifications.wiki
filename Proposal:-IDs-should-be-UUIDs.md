@@ -75,3 +75,7 @@ Though rehosting content publicly might be rare, rehosting content privately in 
 ### Anonymity by default
 
 By removing any semblance of the producer or source from the ID, we can retain full control in all cases over sharing the producer name. Anonymizers do not have to generate a new ID for the URI (involving parsing the URI, extracting a UUID, and regenerating it), they can use it as-is. If they want to regenerate the ID, however, they're still free to do that.
+
+### Protocol-Neutral
+
+A non-URI ID format doesn't tie the object to a single protocol in a single location. A separate field could provide many locations over many protocols where the object can be retrieved.
