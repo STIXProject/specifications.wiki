@@ -2,7 +2,13 @@
 
 **Scope: TC (STIX, TAXII, CybOX)**
 
-Many top-level constructs across STIX, CybOX, and TAXII will include IDs. We propose that the format for the IDs be ```[construct-type]::[UUIDv4]```, such as `indicator-847cfd58-9dcf-4174-86d3-ca9f256e1a35`.
+Many top-level constructs across STIX, CybOX, and TAXII will include IDs. We propose that the format for the IDs be:
+
+`[construct-type]::[UUIDv4]`
+
+As an example:
+
+`indicator-847cfd58-9dcf-4174-86d3-ca9f256e1a35`
 
 ### Specification Language
 
