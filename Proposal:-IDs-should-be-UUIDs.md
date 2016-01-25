@@ -8,7 +8,7 @@ Many top-level constructs across STIX, CybOX, and TAXII will include IDs. We pro
 
 As an example:
 
-`indicator-847cfd58-9dcf-4174-86d3-ca9f256e1a35`
+`indicator::847cfd58-9dcf-4174-86d3-ca9f256e1a35`
 
 ## Specification Language
 
