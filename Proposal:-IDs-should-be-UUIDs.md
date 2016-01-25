@@ -2,11 +2,11 @@
 
 **Scope: TC (STIX, TAXII, CybOX)**
 
-Many top-level constructs across STIX, CybOX, and TAXII will include IDs. We propose that the format for the IDs be ```[construct-type]::[UUIDv4]```.
+Many top-level constructs across STIX, CybOX, and TAXII will include IDs. We propose that the format for the IDs be ```[construct-type]::[UUIDv4]```, such as `indicator-847cfd58-9dcf-4174-86d3-ca9f256e1a35`.
 
 ### Specification Language
 
-*This language would be placed into the "Data Types" section of CTI Common under the heading "ID"*
+*In the specification, the following language (per review and likely editing) would be placed into the "Data Types" section of CTI Common under the heading "ID"*
 
 Within STIX and CybOX, many objects have identifiers (IDs) that uniquely identify them among all objects. Each object defines whether an ID is required; all top-level objects in STIX (e.g., Indicator, Observable) require IDs.
 
@@ -27,7 +27,7 @@ uuid = RFC 4122 UUID Version 4 ABNF
 
 ### JSON Schema
 
-This would be defined as a regex data type in JSON schema. Any fields of type ID or ID reference would conform to this schema.
+The JSON Schema bundle for CTI common would include this schema as a string datatype. All ID and ID reference fields would use it.
 
 ```json
 {
