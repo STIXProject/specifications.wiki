@@ -19,9 +19,11 @@ Format: `[construct-type]:[uuid]`
 
 #### ABNF
 
+```
 stix-id = object-type “-“ uuid
 object-type = “indicator” / “observable” / ... / ...
 uuid = RFC 4122 UUID Version 4 ABNF
+```
 
 ### JSON Schema
 
