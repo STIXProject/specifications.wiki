@@ -12,7 +12,7 @@ Within STIX and CybOX, many objects have identifiers (IDs) that uniquely identif
 
 STIX identifiers MUST conform to the STIX Identifier production defined in this section.
 
-Format: `[construct-type]:[uuid]`
+Format: `[construct-type]::[uuid]`
 
 * **construct-type**: Construct type is the exact value from the `type` field of the construct being identified or referenced.
 * **uuid**: UUID is an RFC4122-compliant Version 4 UUID. This field MUST be generated according to the algorithm(s) defined in RFC 4122, Section 4.4 (Version 4 UUID). Many software libraries exist that can facilitate UUID creation.
@@ -20,7 +20,7 @@ Format: `[construct-type]:[uuid]`
 #### ABNF
 
 ```
-stix-id = object-type “-“ uuid
+stix-id = object-type “::“ uuid
 object-type = “indicator” / “observable” / ... / ...
 uuid = RFC 4122 UUID Version 4 ABNF
 ```
