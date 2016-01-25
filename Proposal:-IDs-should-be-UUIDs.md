@@ -39,4 +39,21 @@ This would be defined as a regex data type in JSON schema. Any fields of type ID
 }
 ```
 
+### Examples
 
+`indicator::08e6e1da-facb-4c7d-87ed-424b67f49fbf`  
+`attack-pattern::847cfd58-9dcf-4174-86d3-ca9f256e1a35`
+
+## Reasoning
+
+### Simplicity
+
+The combination of construct type plus UUID is simple to generate and parse. It does not require URI parsing and is easily broken up into the two components (object type and UUID).
+
+### Consistency
+
+Even if the URI field is explicitly called a URI, if the intent is to allow some sharing communities to use it as a URL this will create inconsistency in the ecosystem. Some communities will use a URI that does not resolve, and others will use a URL that does. This means that consumers can't depend on the behavior (unless they are written to only operate in a single community).
+
+### Anonymity by default
+
+By removing any semblance of the producer or source from the ID, we can retain full control in all cases over sharing the producer name. Anonymizers do not have to generate a new ID for the URI, they can use it as-is.
