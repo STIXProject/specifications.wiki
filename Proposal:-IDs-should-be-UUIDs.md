@@ -4,11 +4,11 @@
 
 Many top-level constructs across STIX, CybOX, and TAXII will include IDs. We propose that the format for the IDs be:
 
-`[construct-type]::[UUIDv4]`
+`[construct-type]--[UUIDv4]`
 
 As an example:
 
-`indicator::847cfd58-9dcf-4174-86d3-ca9f256e1a35`
+`indicator--847cfd58-9dcf-4174-86d3-ca9f256e1a35`
 
 ## Specification Language
 
@@ -18,7 +18,7 @@ Within STIX and CybOX, many objects have identifiers (IDs) that uniquely identif
 
 Identifiers MUST conform to the production algorithm and format defined in this section.
 
-Format: `[construct-type]::[uuid]`
+Format: `[construct-type]--[uuid]`
 
 * **construct-type**: Construct type is the exact value from the `type` field of the construct being identified or referenced.
 * **uuid**: UUID is an RFC4122-compliant Version 4 UUID. This field MUST be generated according to the algorithm(s) defined in RFC 4122, Section 4.4 (Version 4 UUID). Many software libraries exist that can facilitate UUID creation.
@@ -26,7 +26,7 @@ Format: `[construct-type]::[uuid]`
 ### ABNF
 
 ```
-stix-id = object-type “::“ uuid
+stix-id = object-type “--“ uuid
 object-type = “indicator” / “observable” / ... / ...
 uuid = RFC 4122 UUID Version 4 ABNF
 ```
@@ -41,14 +41,14 @@ The JSON Schema bundle for CTI common would include this schema as a string data
   "title": "id",
   "description": "The format used for all IDs and references to IDs",
   "type": "string",
-  "pattern": "^[a-z-]+::[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+  "pattern": "^[a-z-]+--[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
 }
 ```
 
 ## Examples
 
-`indicator::08e6e1da-facb-4c7d-87ed-424b67f49fbf`  
-`attack-pattern::847cfd58-9dcf-4174-86d3-ca9f256e1a35`
+`indicator--08e6e1da-facb-4c7d-87ed-424b67f49fbf`  
+`attack-pattern--847cfd58-9dcf-4174-86d3-ca9f256e1a35`
 
 ## Reasoning
 
