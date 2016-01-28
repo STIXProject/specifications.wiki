@@ -1,3 +1,5 @@
+**Note: This proposal has achieved sufficient consensus and was moved to the [CTI Common Specification Document](https://docs.google.com/document/d/1FM-ojdKeaC-3mhf2v1FfXY0Q-s0uCiSDG80tDh23k3E/edit). Please provide comments there**
+
 ## Summary
 
 **Scope: TC (STIX, TAXII, CybOX)**
