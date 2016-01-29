@@ -2,9 +2,11 @@
 
 ### ID Format
 
-`[construct-type]--[UUIDv4]`
+This was discussed at the face to face and subsequently achieved good consensus. A complete writeup is available in the [CTI Common Pre-Draft Specification](https://docs.google.com/document/d/1FM-ojdKeaC-3mhf2v1FfXY0Q-s0uCiSDG80tDh23k3E/edit), but the agreed-upon format is:
 
-This was discussed at the face to face and subsequently achieved good consensus. A complete writeup is available in the [CTI Common Pre-Draft Specification](https://docs.google.com/document/d/1FM-ojdKeaC-3mhf2v1FfXY0Q-s0uCiSDG80tDh23k3E/edit).
+```
+[construct-type]--[UUIDv4]
+```
 
 IDs were also made required for all top-level objects.
 
