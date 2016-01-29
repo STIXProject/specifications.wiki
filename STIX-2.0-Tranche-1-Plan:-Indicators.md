@@ -1,6 +1,6 @@
 
 
-# Proposed prioritization/plan for dealing with Indicator tranche issues:
+# Proposed prioritization/plan for dealing with Indicator tranche issues (as laid out below):
 * Week 1 (2/1 - 2/5)
   1. Very brief comment window (1 week) on all “Consensus asserted” items and then tie them off
   2. Tackle CTI Common “Partial consensus asserted” items
