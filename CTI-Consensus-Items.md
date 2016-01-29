@@ -18,7 +18,7 @@ The timestamp format will be RFC3339 where the timezone specification is require
 
 There is general agreement that top-level objects across CTI (STIX and CybOX) should extend from a common base class (have a common set of properties). This was agreed to at the face to face and has not been challenged.
 
-**As a sub-issue, one of the fields that was agreed to is External_IDs, which is a list of identifiers to the object in external databases.**
+**As a sub-issue, one of the fields that was agreed to is External_IDs, which is a list of identifiers to the content in external resources.**
 
 A proposed set of fields is available in the [CTI Common Pre-Draft Specification](https://docs.google.com/document/d/1FM-ojdKeaC-3mhf2v1FfXY0Q-s0uCiSDG80tDh23k3E/edit).
 
