@@ -113,3 +113,16 @@ This was agreed to at the face to face and there have not been further objection
 ### Remove/Refactor Base Datatypes
 
 In CybOX 2.x, objects properties used types defined as data type-specific constraints on string in order to support patterning. At the face to face, it was proposed and generally agreed upon that with the splitting of patterns out of instances these pattern-focused string types would be removed. It still remains to be discussed what sort of primitive types will be leveraged for object properties and how they will be defined.
+
+### Address Object Refactoring
+
+There is consensus on splitting up the existing Object into multiple "atomic" Objects. At the face-to-face, we also discussed the required use of CIDR notation for IP addresses and decided to ease the restriction for non-range specifications; accordingly, single IP addresses are also allowed to be specified (with implicit /32 or /128 CIDR blocks).
+
+### Object Hierarchy 
+
+As discussed at the face-to-face, we seemed to reach consensus on the approach of using extensions versus subclasses in structuring the CybOX Object hierarchy. However, there are still some open questions, such as how we should handle extensions that may overlap in their properties (if this is a likelihood).
+
+### File Object
+
+There is consensus on the overall approach of having a File Object with a "base" set of properties and then various context-specific extensions. At the face-to-face, we also briefly discussed the concept of merging other "file-like" Objects into the File, such as the Socket and Pipe, but the consensus seemed to be that this wasn't critical for the 3.0 release and something we should consider at a later date.
+ 
