@@ -16,7 +16,7 @@ The discrete timestamp format will be RFC3339 where the timezone specification i
 
 ### Core IDable Objects
 
-There is general agreement that top-level objects across CTI (STIX and CybOX) should extend from a common base class (have a common set of properties). This was agreed to at the face to face and has not been challenged.
+There is general agreement that top-level objects across CTI (STIX and CybOX) should extend from a common base class (have a common set of properties). This was agreed to at the face to face and has not been challenged. Discussion still remains to reach consensus on the common set of properties that should be on this common base class and what they should be named.
 
 **As a sub-issue, one of the fields that was agreed to is External_IDs, which is a list of identifiers to the content in external resources.**
 
