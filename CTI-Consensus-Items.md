@@ -10,9 +10,9 @@ This was discussed at the face to face and subsequently achieved good consensus.
 
 IDs were also made required for all top-level objects.
 
-### Timestamp Format
+### Timestamp Format for Discrete Timestamps
 
-The timestamp format will be RFC3339 where the timezone specification is required and the timezone MUST be UTC. A precision field will accompany many timestamp fields that will indicate whether the precision is second, minute, hour, day, month, year. A complete writeup is available in the [CTI Common Pre-Draft Specification](https://docs.google.com/document/d/1FM-ojdKeaC-3mhf2v1FfXY0Q-s0uCiSDG80tDh23k3E/edit).
+The discrete timestamp format will be RFC3339 where the timezone specification is required and the timezone MUST be UTC. A precision field will accompany many timestamp fields that will indicate whether the precision is second, minute, hour, day, month, year. A complete writeup is available in the [CTI Common Pre-Draft Specification](https://docs.google.com/document/d/1FM-ojdKeaC-3mhf2v1FfXY0Q-s0uCiSDG80tDh23k3E/edit).
 
 ### Core IDable Objects
 
