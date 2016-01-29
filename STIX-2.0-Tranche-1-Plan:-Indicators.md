@@ -25,7 +25,7 @@
 
 ## Issues:
 * CTI Common
-  * Consensus asserted
+  * [Consensus asserted](https://github.com/STIXProject/specifications/wiki/CTI-Consensus-Items)
     * Object ID format and requirement (STIX #301, 221)
     * Remove abstract base types for “top-level” objects (STIX #311, 386) (F2F consensus)
     * Remove Short_Description (STIX #194) (F2F consensus)
@@ -35,7 +35,7 @@
     * Refactor report object (STIX #385) (F2F consensus)
     * Data Markings (STIX #8, 231, 379, 378, 185)
     * Discrete Timestamp format (STIX #294)
-  * Partial consensus asserted (some open questions remain)
+  * [Partial consensus asserted (some open questions remain)](https://github.com/STIXProject/specifications/wiki/CTI-Consensus-Items)
     * Key constructs all extend from a common IDable construct base type (STIX #148)
       * Consensus on approach
       * Open questions on which fields and names of fields
@@ -62,17 +62,17 @@
     * Versioning
 * CybOX-specific
   * Consensus asserted
-  * Partial consensus asserted (some open questions remain)
+  * [Partial consensus asserted (some open questions remain)](https://github.com/STIXProject/specifications/wiki/CTI-Consensus-Items)
     * Refactor/Deprecate Base DataTypes (CybOX #416)
     * Issues around Object Subclassing (CybOX #411)
     * Common object refactoring complete
   * Open topics
 * General STIX
-  * Consensus asserted
+  * [Consensus asserted](https://github.com/STIXProject/specifications/wiki/CTI-Consensus-Items)
     * Flatten all aggregating list layers (STIX #262)
     * Flatten all the list types in STIXType STIX #382)
     * Refactor TTP (STIX #360) (F2F consensus)
-  * Partial consensus asserted (some open questions remain)
+  * [Partial consensus asserted (some open questions remain)](https://github.com/STIXProject/specifications/wiki/CTI-Consensus-Items)
     * Kill Chains (STIX #47, 117, 241, 208, 190, 191)
   * Open topics
 * Indicator-specific
