@@ -9,13 +9,13 @@
 
 ## Proposed prioritization/plan for dealing with Indicator tranche issues (as laid out below):
 * Week 1 (2/1 - 2/5)
-  1. Very brief comment window (1 week) on all [“Consensus asserted”](https://github.com/STIXProject/specifications/wiki/CTI-Consensus-Items) items and then tie them off
-  2. Tackle CTI Common [“Partial consensus asserted”](https://github.com/STIXProject/specifications/wiki/CTI-Consensus-Items) items
+  1. Very brief comment window (1 week) on all [“Consensus asserted”](https://github.com/STIXProject/specifications/wiki/CTI-Consensus-Items) items below and then tie them off
+  2. Tackle CTI Common [“Partial consensus asserted”](https://github.com/STIXProject/specifications/wiki/CTI-Consensus-Items) items below
     1. IDable construct fields
     2. Source reference approach and fields
     3. Relationships
 * Week 2 (2/8 - 2/12)
-  1. Tackle General STIX & CybOX [“Partial consensus asserted”](https://github.com/STIXProject/specifications/wiki/CTI-Consensus-Items) items
+  1. Tackle General STIX & CybOX [“Partial consensus asserted”](https://github.com/STIXProject/specifications/wiki/CTI-Consensus-Items) items below
   2. Tackle Sightings and Indicator structure
 * Week 3 & 4 (2/15 - 2/26)
   1. Tackle Patterning (Thinking on this is currently occurring and will not stop. This is only a time set aside for focused discussion.)
