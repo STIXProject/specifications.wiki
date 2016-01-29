@@ -112,4 +112,4 @@ This was agreed to at the face to face and there have not been further objection
 
 ### Remove/Refactor Base Datatypes
 
-In CybOX 2.x, objects primarily used extensions to primary data types that had additional fields for patterning. At the face to face, it was proposed and generally agreed upon that with the splitting of patterns out of instances this could be re-thought.
+In CybOX 2.x, objects properties used types defined as data type-specific constraints on string in order to support patterning. At the face to face, it was proposed and generally agreed upon that with the splitting of patterns out of instances these pattern-focused string types would be removed. It still remains to be discussed what sort of primitive types will be leveraged for object properties and how they will be defined.
