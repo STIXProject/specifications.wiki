@@ -50,9 +50,9 @@ This field is a part of the relationship object in the [CTI Common Pre-Draft Spe
 
 A simpler approach to controlled vocabularies was proposed and generally accepted at the face to face. Each vocabulary will be "open" or "closed".
 
-For "closed" vocabularies, the default field (e.g. "status") will be restricted via an enumeration. An additional "extension" field (e.g. "status_ext") will allow for the use of custom vocabularies.
+For "closed" vocabularies, the default field (e.g. "status") will be restricted to a default vocabulary. An additional "extension" field (e.g. "status_ext") will allow for the use of custom vocabularies or single custom values.
 
-For "open" vocabularies, the default field will be an unrestricted string. Those using custom vocabularies will use the "extension" field as they do for closed vocabularies.
+For "open" vocabularies, the default field will be an unrestricted string allowing single custom values. Those using custom vocabularies will use the "extension" field as they do for closed vocabularies.
 
 This writeup will be included in the [CTI Common Pre-Draft Specification](https://docs.google.com/document/d/1FM-ojdKeaC-3mhf2v1FfXY0Q-s0uCiSDG80tDh23k3E/edit).
 
