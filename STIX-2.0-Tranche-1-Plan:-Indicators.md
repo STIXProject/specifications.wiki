@@ -1,5 +1,5 @@
 # Indicator tranche
-### Objective:
+### Objective: To discuss and reach consensus on all in-scope issues for STIX 2.0 that are required to support common indicator use cases.
 ### Target completion date: February 29, 2016
 
 
