@@ -38,7 +38,7 @@ The full writeup and a proposed set of fields is available in the [CTI Common Pr
 
 ### Relationship Directionality
 
-At the face to face, there was general consensus that a `is_directional` flag on relationships was important. There was also a note that this flag may be hardcoded by certain relationship values ("indicated-ttp" is always uni-directional). It was also agreed that the field should be required.
+At the face to face, there was general consensus that an `is_directional` flag on relationships was important. There was also a note that this flag may be hardcoded by certain relationship values ("indicated-ttp" is always uni-directional). It was also agreed that the field should be required.
 
 [JW: I have heard from one person that they have questions about this field and, in particular, whether it should be required.]
 
