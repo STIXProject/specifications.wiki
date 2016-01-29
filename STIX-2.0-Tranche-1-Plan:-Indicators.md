@@ -1,6 +1,8 @@
+# Indicator tranche
+### Objective:
+### Target completion date: February 29, 2016
 
-
-# Proposed prioritization/plan for dealing with Indicator tranche issues (as laid out below):
+## Proposed prioritization/plan for dealing with Indicator tranche issues (as laid out below):
 * Week 1 (2/1 - 2/5)
   1. Very brief comment window (1 week) on all “Consensus asserted” items and then tie them off
   2. Tackle CTI Common “Partial consensus asserted” items
@@ -16,7 +18,7 @@
   3. Tackle Time range format, Indicator_Type vocab and ability to assert indicator as false positive
 
 
-# Issues:
+## Issues:
 * CTI Common
   * Consensus asserted
     * Object ID format and requirement (STIX #301, 221)
