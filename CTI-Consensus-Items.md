@@ -24,7 +24,7 @@ A proposed set of fields is available in the [CTI Common Pre-Draft Specification
 
 ### Relationships as Top-Level Objects
 
-Relationships will be split out of the other top-level objects and will become a new top-level object. This was discussed at the face to face, encountered no objections, and has had no objections since.
+Relationships will be split out of the other top-level objects and will become a new top-level object. This was discussed at the face to face, encountered no objections, and has had no objections since. Relationships would default to being open such that any IDable construct could be related to any other IDable construct.
 
 The full writeup and a proposed set of fields is available in the [CTI Common Pre-Draft Specification](https://docs.google.com/document/d/1FM-ojdKeaC-3mhf2v1FfXY0Q-s0uCiSDG80tDh23k3E/edit).
 
