@@ -92,7 +92,7 @@ This will be reflected in the [STIX Pre-Draft Specification](https://docs.google
 
 ### Split apart TTP
 
-TTP as an independent top-level object will be deprecated and split into its various pieces, each of which represents a type of TTP and will become a new top-level object derived from a common abstract base type (to enable relationships to any type of TTP). These may inherit a core set of TTP properties, though that has not been discussed. The new objects are: malware, attack pattern, exploit, victim targeting, infrastructure, personas, and tools.
+TTP as an independent top-level object will be deprecated and split into its various pieces, each of which represents a type of TTP and will become a new top-level object derived from a common abstract base type (to enable relationships to any type of TTP). These may inherit a core set of TTP properties, though that has not been discussed. The new objects are: malware, attack pattern, exploit, victim targeting, malicious_infrastructure, persona, and malicious_tool.
 
 This was agreed to at the face to face and has not been challenged. It will be reflected in the [STIX Pre-Draft Specification](https://docs.google.com/document/d/1U48DOJzh2qELOEhhVWz_G6hL0Bazx1Y52wpOeR8jaVk/edit).
 
