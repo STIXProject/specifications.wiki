@@ -2,6 +2,8 @@
 ### Objective:
 ### Target completion date: February 29, 2016
 
+
+
 ## Proposed prioritization/plan for dealing with Indicator tranche issues (as laid out below):
 * Week 1 (2/1 - 2/5)
   1. Very brief comment window (1 week) on all “Consensus asserted” items and then tie them off
