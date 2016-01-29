@@ -1,9 +1,22 @@
 
 
+# Proposed prioritization/plan for dealing with Indicator tranche issues:
+* Week 1 (2/1 - 2/5)
+  1. Very brief comment window (1 week) on all “Consensus asserted” items and then tie them off
+  2. Tackle CTI Common “Partial consensus asserted” items
+    1. IDable construct fields
+    2. Source reference approach and fields
+    3. Relationships
+* Week 2 (2/8 - 2/12)
+  1. Tackle General STIX & CybOX “Partial consensus asserted” items
+  2. Tackle Sightings and Indicator structure
+* Week 3 & 4 (2/15 - 2/26)
+  1. Tackle Patterning (Thinking on this is currently occurring and will not stop. This is only a time set aside for focused discussion.)
+  2. Tackle Versioning (Likely okay if we don’t completely tie this one off)
+  3. Tackle Time range format, Indicator_Type vocab and ability to assert indicator as false positive
 
 
-
-Issues:
+# Issues:
 * CTI Common
   * Consensus asserted
     * Object ID format and requirement (STIX #301, 221)
@@ -65,18 +78,3 @@ Issues:
       * Indicator structure simplification (STIX #376)
     * Indicator_Type vocab (STIX #243)
     * Ability to assert that an indicator is a false positive (STIX #307)
-
-Proposed prioritization
-* Week 1 (2/1 - 2/5)
-  1. Very brief comment window (1 week) on all “Consensus asserted” items and then tie them off
-  2. Tackle CTI Common “Partial consensus asserted” items
-    1. IDable construct fields
-    2. Source reference approach and fields
-    3. Relationships
-* Week 2 (2/8 - 2/12)
-  1. Tackle General STIX & CybOX “Partial consensus asserted” items
-  2. Tackle Sightings and Indicator structure
-* Week 3 & 4 (2/15 - 2/26)
-  1. Tackle Patterning (Thinking on this is currently occurring and will not stop. This is only a time set aside for focused discussion.)
-  2. Tackle Versioning (Likely okay if we don’t completely tie this one off)
-  3. Tackle Time range format, Indicator_Type vocab and ability to assert indicator as false positive
