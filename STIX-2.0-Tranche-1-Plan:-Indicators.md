@@ -68,8 +68,8 @@ Issues:
 
 Proposed prioritization
 * Week 1 (2/1 - 2/5)
-  1 Very brief comment window (1 week) on all “Consensus asserted” items and then tie them off
-  2 Tackle CTI Common “Partial consensus asserted” items
+  1. Very brief comment window (1 week) on all “Consensus asserted” items and then tie them off
+  2. Tackle CTI Common “Partial consensus asserted” items
     1 IDable construct fields
     2 Source reference approach and fields
     3 Relationships
