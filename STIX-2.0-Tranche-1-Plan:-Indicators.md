@@ -1,4 +1,4 @@
-# Indicator tranche
+# Indicator tranche plan
 ### Objective: 
 **To discuss and reach consensus on all in-scope tracker issues for STIX 2.0 that are required to support common indicator use cases.**
 ### Target completion date: 
