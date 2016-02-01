@@ -15,7 +15,7 @@
   * Mark issue tracker as “Consensus Achieved"
 * If consensus not achieved (strong objection exists) within allowed time window:
   * Decide to either hold formal vote to decide (more likely for core critical issues)
-  OR
+  * OR
   * Capture current consensus status in issue tracker, mark as “Consensus Stalled”, move on to other issues and revisit the issue during last week of tranche
 
 
