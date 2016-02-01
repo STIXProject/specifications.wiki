@@ -4,7 +4,19 @@
 ### Target completion date: 
 **February 29, 2016**
 ### Proposed workflow:
-
+* Raise and describe the issue with a brief wiki writeup
+* Discuss issue on list. Anyone with proposed solution may add details of their proposal (prose, examples, diagrams, schema,etc clearly marked as a proposal) to the wiki and announce it to the list.
+* Discuss, debate, review proposals, comment as appropriate within defined time window to work towards consensus. 
+* Discuss key issues on weekly working call.
+* If consensus (unanimous or at least no strong objections) reached:
+  * Capture normative language in pre-draft spec document
+  * Capture consensus changes in UML model
+  * Capture statement of consensus in issue tracker
+  * Mark issue tracker as “Consensus Achieved"
+* If consensus not achieved (strong objection exists) within allowed time window:
+  * Decide to either hold formal vote to decide (more likely for core critical issues)
+  OR
+  * Capture current consensus status in issue tracker, mark as “Consensus Stalled”, move on to other issues and revisit the issue during last week of tranche
 
 
 ## Proposed prioritization/plan for dealing with Indicator tranche issues (as laid out below):
