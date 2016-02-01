@@ -12,6 +12,8 @@ This should cover the existing in-scope issues in a coherent and dependency-awar
 
 For CybOX, the Indicator tranche is likely to cover patterning and key object support decisions with remaining tranches focused on key object refactoring based on decisions from the Indicator tranche.
 
+### Detailed monthly tranche plans
+Each month a detailed tranche plan will be pulled together and released detailing which particular issues will be addressed and a timeline for when they will be tackled.
 
 ### Proposed workflow for addressing issues:
 * Raise and describe the issue with a brief wiki writeup
