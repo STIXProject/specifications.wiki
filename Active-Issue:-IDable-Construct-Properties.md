@@ -47,8 +47,8 @@ There is general agreement that top-level objects across CTI (STIX and CybOX) sh
 
 
 ## Proposal #2 (John)
-* `language_version` : I would omit this from TLOs. These should be transport formats and the transport will tell you what version it is. If it's there, it should be on the package level, not each individual object...combining objects from multiple versions in the same package should be prohibited (just use multiple packages).
-* `created_at` : Only question I have here is...what is it used for, and do we need "modified_at"?
+* `language_version` : I would not include this. If we include it in STIX, it should be at the package level...mixing versions of STIX in the same package seems awful to me. Debatably, it could just be removed from STIX and represented by the transport, though I'm not really sure on that one.
+* `created_at` : Only question I have here is...what is it used for, and do we need "modified_at"? If we can not include it, let's not include it.
 * `created_by_ref`: Per the source proposal, I feel this is necessary to say who created this STIX construct.
 * `revision` : Discuss when we discuss versioning.
 * `revoked` : Discuss when we discuss versioning.
