@@ -30,4 +30,4 @@ There is general agreement that top-level objects across CTI (STIX and CybOX) sh
 |----(other fields to represent marking data)|Various|Used to represent the marking itself.|Open question whether this property only exists on Package or on any IDable construct|
 |----marking_refs (required)|Array<IDFormat>|The list of markings that apply to the fields selected by controlled_structures.|
 |external_ids (optional)|Array<ExternalID>|A list of IDs from external contexts/systems|The below sub-property is the only non-consensus item for external_ids|
-|----source_tool_ref (optional)|String|An embedded reference to a Tool Object identifyingier for the system that the external ID is defined in.|It is an open question exactly what this property needs to be able to refer to: organization? context? tool?|
+|----source_tool_ref (optional)|String|An embedded reference to a Tool Object identifier for the system that the external ID is defined in.|It is an open question exactly what this property needs to be able to refer to: organization? context? tool?|
