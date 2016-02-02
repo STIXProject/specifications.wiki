@@ -78,23 +78,47 @@ Example #1: simple indicator with attributed source for the information
 
 Consider the "producer" or "creator" of the STIX representation of a construct as distinct and tracked separately from the sources of information behind that analysis. We believe that there's value in understanding *which STIX producer* created a construct in addition to understanding where it came from.
 
-Thus, we propose having `created_by_ref` field (name is certainly debatable, it could be `information_source_ref`) that defines which STIX producer created the entity. This field serves several purposes:
+### Approach
 
-1. It's a non-ambiguous way of saying **who is responsible** for publishing and updating that STIX construct. With the relationship approach, that immediately becomes ambiguous and complicated. While the **real** source of information may be ambiguous and complicated, the STIX producer should not be.
-2. If we end up using **digital signatures**, it provides a field within the object that can be a part of the signature content to ensure that the producer is accurate.
-3. It **avoids creating extra relationship objects** that must be separately tracked for each construct.
-4. It **avoids endless relationship chains** to assert who the source is for a relationship. For example, if I issue an indicator and then issue a relationship saying that I created it, how do I indicate that it's me saying that I created it? Do I just add a "source" relationship to that relationship? Or do we assume that "source" relationships have a source of whoever they point to?
-5. It maintains relationship not as a generic "this data is related to this data" but as a specific "there's a cyber threat intel domain relationship here".
-6. It's not easy for another party to claim ownership of an existing construct. For example, if I issue an indicator I would say that I created it via issuing a relationship. What if you issue another relationship saying that you actually created that indicator? How should a consumer evaluate that? Having the source directly embedded in the object mitigates this by requiring an object update to change the source which, as we've discussed previously, may only be done by the object owner.
-7. It simplifies the description of *who* is asserting that they created the content. For example, 
+We propose having `created_by_ref` field (name is certainly debatable, it could be `information_source_ref`) that defines which STIX producer created the entity.
 
-This field would align with the `Information_Source` indicated by the information source in STIX 1.2.
+We do recognize the need to track the source of the information itself. Our feeling is that if that source is the same as the STIX producer, that can already be covered. If it isn't, or there are derived sources, that could be tracked in a few different ways:
+- Using a list of references, if the very common use case is "we got it from this PDF and we know FireEye made that PDF"
+- Via the relationship object, if there are commonly more complex sources with varying confidences
 
-There are several potential approaches for tracking the source of the information itself (which, many times, is multiple sources):
-- Using the relationship object, if confidence is desired
-- Using a list of ID references, if the very common use case is "we got it from this PDF"
+The exact approach would still need to be discussed, though we do have a proposal there: https://docs.google.com/drawings/d/1IfU0u_5y2ZbyEbmrLIo5nXgcBX-wSP3ssQjAB8-9iks/edit?usp=sharing
 
-### Example
+*Yes, that looks complicated. We tried to represent: who created the STIX content, the original source for that content, and the evidence that the original source used to compile that content.*
+
+For this proposal though, we feel that in any sharing ecosystem we need producers to take responsibility for and ownership of the STIX representation of that objects that they create in a non-ambiguous, simple way.
+
+### Goals
+
+#### Assure non-ambiguity
+
+Using an embedded `created_by_ref` field is a non-ambiguous way of saying **who is responsible** for publishing and updating that STIX construct. With the relationship approach, that immediately becomes ambiguous and complicated. While the **real** source of information may be ambiguous and complicated, the STIX producer should not be. This way we can do things like mandate that only information producers can update content...if we allow multiple producers, and confidence on producers, that becomes more difficult.
+
+#### More compatible with digital signatures
+
+Using the embedded field also ensures that the producer of a construct is a part of the signature block for that top-level content. That way when the content is passed around as a block you can understand who created it and be assured that it's accurate (assuming it was signed by the producer).
+
+#### Avoids superfluous relationship objects
+
+We feel that relationship object should be reserved to represent relationships between objects in the cyber threat domain. You *can* use relationships to represent everything, it doesn't mean you should. Using it to represent who created a given STIX construct is beyond that purpose.
+
+It also simply avoids either a high volume of extra relationships (an additional one for each TLO) or having a relationship with multiple target nodes. While a relationship with multiple targets is easy to represent in a serialization, handling that in code can become very tricky and should be avoided.
+
+#### Simplifies information source for relationships
+
+An embedded reference also avoids chains of "source" relationships. For example, if I issue an indicator and then issue a relationship saying that I created it, how do I indicate that it's me saying that I created it? Do I need to have another "source" relationship saying that I'm the source of the first source relationship? Or do we assume that "source" relationships have a source of whoever they point to, which is inconsistent?
+
+Having it embedded in the TLO ensures there's a single, concise, way to do that across all TLOs.
+
+#### Helps prevent false ownership claims
+
+This approach also makes it harder for another party to claim ownership of an existing construct. For example, if I issue an indicator I would say that I created it via issuing a relationship. What if you issue another relationship saying that you actually created that indicator? How should a consumer evaluate that? Having the source directly embedded in the object mitigates this by requiring an object update to change the source in the object itself, which can more easily be detected and evaluated.
+
+#### Example
 
 ```json
 {
