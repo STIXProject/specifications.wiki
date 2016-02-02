@@ -31,3 +31,14 @@ There is general agreement that top-level objects across CTI (STIX and CybOX) sh
 |----marking_refs (required)|Array<IDFormat>|The list of markings that apply to the fields selected by controlled_structures.|
 |external_ids (optional)|Array<ExternalID>|A list of IDs from external contexts/systems|The below sub-property is the only non-consensus item for external_ids|
 |----source_tool_ref (optional)|String|An embedded reference to a Tool Object identifier for the system that the external ID is defined in.|It is an open question exactly what this property needs to be able to refer to: organization? context? tool?|
+
+## Proposal #1 (Sean)
+* “created_at” : I am fine with “created_at” property name
+* “created_by_ref”: I do not agree that this property should be present. See Active Issue: Relating Source
+* “revision” : I do not believe this field should be considered until the issue of Versioning has been fully discussed.
+* “revoked” :  I do not believe this field should be considered until the issue of Versioning has been fully discussed.
+* “marking_definitions” : I believe that this property (and its sub-properties) must be present at both the Package and other IDable construct levels to support practical use of content where IDable construct instances may move about between Packages.
+* “external_ids”/“source_tool_ref” : I do not agree that IDs are always defined within a system context. Sometimes they might be from a system but other times may be from an organization or a registry context (e.g. CVE, OSVDB, CWE, etc.). I propose that a more general property name such as “defining_context” makes much more sense.
+  * Example:
+    * “external_ids” : [{“id”: “CVE-2014-0160”, “defining_context”: “cve”, “url”: "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2014-0160”}]
+    * “external_ids” : [{“id”: “2015051100987”, “defining_context”: “ACME Incident Tracker”}]
