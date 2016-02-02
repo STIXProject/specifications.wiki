@@ -34,6 +34,7 @@ There is general agreement that top-level objects across CTI (STIX and CybOX) sh
 |----source_tool_ref (optional)|String|An embedded reference to a Tool Object identifier for the system that the external ID is defined in.|It is an open question exactly what this property needs to be able to refer to: organization? context? tool?|
 
 ## Proposal #1 (Sean)
+* “language_version” : I propose that this property should be on all IDable constructs to ensure that consumers know how to interpret it. It is very possible that a given Package could contain mixed-version content of either STIX or CybOX.
 * “created_at” : I am fine with “created_at” property name
 * “created_by_ref”: I do not agree that this property should be present. See Active Issue: Relating Source
 * “revision” : I do not believe this field should be considered until the issue of Versioning has been fully discussed.
