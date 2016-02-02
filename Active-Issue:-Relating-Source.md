@@ -3,7 +3,7 @@
 Information identifying and characterizing sources of CTI information should be broken out into a separate "top level" Source construct rather than embedded within each "top level" construct.
 
 ## Open Questions
-1. How should the relationship between a "top level" construct instance and its Source be asserted?
+**How should the relationship between a "top level" construct instance and its Source be asserted?**
 
 
 ### Questions to consider
