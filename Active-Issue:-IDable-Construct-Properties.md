@@ -44,3 +44,19 @@ There is general agreement that top-level objects across CTI (STIX and CybOX) sh
   * Example:
     * “external_ids” : [{“id”: “CVE-2014-0160”, “defining_context”: “cve”, “url”: "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2014-0160”}]
     * “external_ids” : [{“id”: “2015051100987”, “defining_context”: “ACME Incident Tracker”}]
+
+
+## Proposal #2 (John)
+* “language_version” : I would omit this from TLOs. These should be transport formats and the transport will tell you what version it is. If it's there, it should be on the package level, not each individual object...combining objects from multiple versions in the same package should be prohibited (just use multiple packages).
+* “created_at” : Only question I have here is...what is it used for, and do we need "modified_at"?
+* “created_by_ref”: Per the source proposal, I feel this is necessary to say who created this STIX construct.
+* “revision” : Discuss when we discuss versioning.
+* “revoked” : Discuss when we discuss versioning.
+* “marking_definitions” : I don't think we need to have marking definitions at both the package level and the object level. If you need to mark an object you should send it in a package. If you want to move it around, move the marking definitions around with it. This type of duplication should be avoided.
+* “external_ids”/“source_tool_ref” : My proposal on this is actually totally different. I think we should rename `external_ids` to `references`. It would be used to represent any other representation of this construct: paper PDFs information was pulled from, the construct in an external system, etc. Each reference would consist of:
+  * `type`: The type of reference. Either: "external-representation" or "derived-source".
+  * `created_by_ref`: Pointing to the identity of the source for this reference
+  * `url` (optional, unless name is omitted): URL for the reference
+  * `name` (optional, unless url is omitted): Name of the reference.
+
+It would essentially be a bibliography.
