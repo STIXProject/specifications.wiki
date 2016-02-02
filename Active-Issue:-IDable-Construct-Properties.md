@@ -19,6 +19,7 @@ There is general agreement that top-level objects across CTI (STIX and CybOX) sh
 ## Non-consensus Properties
 |Property Name|Type|Description|Consensus gap|
 |---|---|---|---|
+|language_version|VersionEnum|The release version of the language used to represent this construct|Their is not yet consensus on whether this property should be here.|
 |created_at (required)|Timestamp|The time that the object with this ID was created|Specific name of property field|
 |created_by_ref (optional)|String|The ID of the Identity Object that describes who created this Object. Please note this is not who produced the analysis of information referred to contained within the Object, but who actually created the Object itself.|Open question of whether this should be embedded here as an exception to the "one way of doing things" for relationships or if it should be captured as separate relationship|
 |revision (optional - although required in some circumstances)| Integer|This field is ONLY used if the object is a revision of an original object. The original version of the object is not allowed to contain a revision field.| Open question that must be resolved by full discussion and consensus on the broader topic of Versioning|
