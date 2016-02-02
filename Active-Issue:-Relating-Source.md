@@ -86,9 +86,9 @@ We do recognize the need to track the source of the information itself. Our feel
 - Using a list of references, if the very common use case is "we got it from this PDF and we know FireEye made that PDF"
 - Via the relationship object, if there are commonly more complex sources with varying confidences
 
-The exact approach would still need to be discussed, though we do have a proposal there: https://docs.google.com/drawings/d/1IfU0u_5y2ZbyEbmrLIo5nXgcBX-wSP3ssQjAB8-9iks/edit?usp=sharing
+The exact approach would still need to be discussed, though we do have a ROUGH proposal there: https://docs.google.com/drawings/d/1IfU0u_5y2ZbyEbmrLIo5nXgcBX-wSP3ssQjAB8-9iks/edit?usp=sharing
 
-*Yes, that looks complicated. We tried to represent: who created the STIX content, the original source for that content, and the evidence that the original source used to compile that content.*
+*Yes, that looks complicated. We tried to represent: who created the STIX content, the original source for that content, and the evidence that the original source used to compile that content. This is a work in progress.*
 
 For this proposal though, we feel that in any sharing ecosystem we need producers to take responsibility for and ownership of the STIX representation of that objects that they create in a non-ambiguous, simple way.
 
