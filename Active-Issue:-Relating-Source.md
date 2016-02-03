@@ -122,6 +122,8 @@ In the example above, we can see that this Indicator Object has a url pointing t
 
 The exact approach of how to store references would still need to be discussed and confirmed, though we do have a ROUGH diagram showing how the relationships would work when tracking who made the object, where the information used in the object came from: https://docs.google.com/drawings/d/1IfU0u_5y2ZbyEbmrLIo5nXgcBX-wSP3ssQjAB8-9iks/edit?usp=sharing
 
+![created_by_ref and analsis_by_ref direct references](https://docs.google.com/drawings/d/1IfU0u_5y2ZbyEbmrLIo5nXgcBX-wSP3ssQjAB8-9iks/pub?w=746&h=117)
+
 We are open to the idea that the reference producers could be done via a relationship if the community felt that was better.
 
 ### Goals
