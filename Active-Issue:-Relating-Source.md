@@ -133,7 +133,7 @@ This approach also makes it harder for another party to claim ownership of an ex
   * Can be mitigated by replacing the references array with relationship based model if the community decides it requires the confidence.
 
 
-#### Example
+#### Full Example
 
 ```json
   "identities": [
@@ -166,6 +166,7 @@ This approach also makes it harder for another party to claim ownership of an ex
     }  
   ]  
 }
+```
 
 ### Related TWIGS Proposals
 
