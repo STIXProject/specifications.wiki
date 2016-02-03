@@ -100,7 +100,7 @@ In the example above, if this indicator were created by MITRE, then the `created
 
 #### Assured non-ambiguity
 
-Using a `created_by_ref` direct reference is a non-ambiguous way of saying **who is responsible** for publishing and updating that STIX object. With the relationship approach, that immediately becomes ambiguous and complicated. While the **real** source of information may be ambiguous and complicated, the STIX object creator should not be. This way we can do things like mandate that only STIX Object creators can update content.
+Using a `created_by_ref` direct reference is a non-ambiguous way of saying **who is responsible** for publishing and updating that STIX object. With the relationship approach, that immediately becomes ambiguous and complicated due to the potential for multiple producers and low confidence producers. While the **real** source of information may be ambiguous and complicated, the STIX object creator should not be. This allows us to do things like mandate that only STIX Object creators can update content and better track *responsibility* in the ecosystem.
 
 #### Object Creator can be anonymous if they want
 
