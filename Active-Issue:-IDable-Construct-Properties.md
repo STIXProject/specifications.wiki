@@ -46,7 +46,7 @@ There is general agreement that top-level objects across CTI (STIX and CybOX) sh
     * “external_ids” : [{“id”: “2015051100987”, “defining_context”: “ACME Incident Tracker”}]
 
 
-## Proposal #2 (John)
+## Proposal #2 (John and Terry)
 * `language_version` : I would not include this. If we include it in STIX, it should be at the package level...mixing versions of STIX in the same package seems awful to me. Debatably, it could just be removed from STIX and represented by the transport, though I'm not really sure on that one.
 * `created_at` : Only question I have here is...what is it used for, and do we need "modified_at"? If we can not include it, let's not include it.
 * `created_by_ref`: Per the source proposal, I feel this is necessary to say who created this STIX construct.
