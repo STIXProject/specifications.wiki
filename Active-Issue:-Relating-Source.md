@@ -76,15 +76,13 @@ Example #1: simple indicator with attributed source for the information
 
 ## Proposal #2 (from TWIGS proposal)
 
-We propose considering the "producer" of a STIX object as a distinct and important data point that is tracked separately from the sources of information used for the analysis. We believe that there's value in understanding *which single STIX producer* created an object and is responsible for it as a distinct data point from understanding the sources that the producer used in creating it.
+We propose considering the "producer" of a STIX object as a distinct data point from the sources of information used for the analysis. We believe that there's value in understanding *which single STIX producer* created an object and is responsible for it separately from understanding the sources that the producer used in creating it.
 
-In our approach, the producer is tracked via a direct reference from every top-level object. This reference would be included as an optional field from all objects, including `relationship`.
+In our approach, the producer is tracked via a direct reference from every top-level object. This reference would be included as an optional field from all objects, including `relationship`. We've tentatively named this field `created_by_ref`.
 
-We've tentatively named this field `created_by_ref`.
+We're open to various options for how to capture bibliography-style information (sources used to generate the STIX object), but do have a proposal as listed in "Other Proposals" below.
 
-We're open to multiple options for how to capture bibliography-style information (sources used to generate the STIX object), but have a proposal as listed in "Other Proposals" below.
-
-As an example:
+Short example:
 
 ```json
     {
