@@ -96,7 +96,7 @@ e.g.
     }  
 ```
 
-In the example above, if this Indicator object was created by MITRE, then the created_by_ref field would point to the Identity Object with object ID 'identity--8ae20dde-83d4-4218-88fd-41ef0dabf9d1', which would represent MITRE.
+In the example above, if this Indicator object was created by MITRE, then the `created_by_ref` field would point to the Identity Object with object ID `identity--8ae20dde-83d4-4218-88fd-41ef0dabf9d1`, which would represent MITRE.
 
 * To record the underlying sources of information used within the STIX Object, we propose having an embedded list of references, that the object creator uses to describe the references they used while creating the STIX Object.
 
@@ -118,7 +118,7 @@ e.g.
     }  
 ```
 
-In the example above, we can see that this Indicator Object has a url pointing to the location of the document, and an analysis_by_ref field that points directly to the Identity Object of 'identity--18d129bb-71f5-4d58-a8c0-19c1976c2f56', which would be the Identity ID of Fireeye.
+In the example above, we can see that this Indicator Object has a url pointing to the location of the document, and an `analysis_by_ref` field that points directly to the Identity Object of `identity--18d129bb-71f5-4d58-a8c0-19c1976c2f56`, which would be the Identity ID of Fireeye.
 
 The exact approach of how to store references would still need to be discussed and confirmed, though we do have a ROUGH diagram showing how the relationships would work when tracking who made the object, where the information used in the object came from: https://docs.google.com/drawings/d/1IfU0u_5y2ZbyEbmrLIo5nXgcBX-wSP3ssQjAB8-9iks/edit?usp=sharing
 
@@ -134,7 +134,7 @@ Using a `created_by_ref` direct reference is a non-ambiguous way of saying **who
 
 #### Object Creator can be anonymous if they want
 
-The created_by_ref field is optional. This was done on purpose to allow Organizations or Individuals to be anonymous if they wish. This was an important use case requested by governmental organizations and some more secretive groups who wished to be able to provide information, but didnt want the general populace to know who they are.
+The `created_by_ref` field is optional. This was done on purpose to allow Organizations or Individuals to be anonymous if they wish. This was an important use case requested by governmental organizations and some more secretive groups who wish to be able to provide information, but don't want the general populace to know who they are.
 
 #### Easier to record who created relationships
 
@@ -146,11 +146,11 @@ Having it as a direct reference in the TLO ensures there's a single, concise, wa
 
 Having one identity representing an Organization or Individual and reusing that throughout STIX allows analysts to quickly and easily find objects and information associated with that entity. 
 
-In addition, if the company that creates the STIX Objects moves, or is bought by another larger company, then all they need to do is simply reissue their single Indentity Object out to the community. At that point all past, present and future STIX Objects that they have created are still pointing to the latest information about the Organization. 
+In addition, if the company that creates the STIX Objects moves, or is bought by another larger company, then all they need to do is simply reissue their single Identity Object out to the community. At that point all past, present and future STIX Objects that they have created are still pointing to the latest information about the Organization. 
 
 #### Allows for lookup by Object ID
 
-A single Identity object for each Organization or Individual also allows us to store lookup information into their Identity object, so that it can tell us how to contact them for more information about objects they've created. As an example, we can potentially put information about the Organizations TAXII server into their Identity object, meaning that consumers who only have an Object ID will know how to contat the Organization to ask for a copy of the object.
+A single Identity object for each Organization or Individual also allows us to store lookup information into their Identity object, so that it can tell us how to contact them for more information about objects they've created. As an example, we can potentially put information about the Organizations TAXII server into their Identity object, meaning that consumers who only have an Object ID will know how to contact the Organization to ask for a copy of the object.
 
 #### More compatible with future digital signatures
 
@@ -169,7 +169,7 @@ This approach also makes it harder for another party to claim ownership of an ex
 ### Advantages:
 * Simpler
 * Direct
-* Only uses relationships when there is a requirement to asert a confidence level.
+* Only uses relationships when there is a requirement to assert a confidence level.
 * Avoids the need for messy many-to-one relationships
 * Treats Identity as a key CTI object and allows its characterization and correlation like any other CTI object
 * Enables assertions for both producer of the STIX object itself and the creator of the content the object is based on
@@ -180,7 +180,7 @@ This approach also makes it harder for another party to claim ownership of an ex
 * Supports more flexible pivoting on Identity.
 
 ### Disadvantages:
-* Less flexbility with confidence for the references to the sources of information used within the STIX object with the current proposal.
+* Less flexibility with confidence for the references to the sources of information used within the STIX object with the current proposal.
   * Can be mitigated by replacing the references array with relationship based model if the community decides it requires the confidence.
 
 
