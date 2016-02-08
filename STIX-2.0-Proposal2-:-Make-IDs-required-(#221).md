@@ -1,3 +1,4 @@
+# Consensus has been achieved on this issue. The relevant issues trackers have been marked as such. Any future treatment of this issue will occur within the pre-draft, draft and final specifications.
 
 ## Issue Summary
 
