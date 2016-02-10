@@ -16,21 +16,3 @@ There is general agreement that top-level objects across CTI (STIX and CybOX) sh
 |----id (required)|IDFormat|The external ID itself|
 |----url (optional)|URL|A link to the construct in the external context/system.|
 
-
-## Proposal #1 (Sean)(revised)
-* “language_version” : While "all new" content from a single producer is likely to all be the same version in a Package I believe the real world of reshaping and asserting new content based on old content will very often involve a desire/need to share mixed-version content. This field seems to be a good way to deal with this but I could also see a possibility of defining this field only on Package and requiring sharers to split mixed-version content up into separate homogenous Packages. If we go with this latter approach then I am fine with not including this field on TLOs but believe we should explicitly describe this issue in the specs.
-* “created_at” : I strongly assert that some sort of creation timestamp like this is required for all TLOs. I am fine with “created_at” property name.
-* “created_by_ref”: I am fine with this field being present as characterized in the current "source" refactoring proposal.
-* “revision” : Discuss when we discuss versioning.
-* “revoked” :  Discuss when we discuss versioning.
-* “marking_definitions” : I am fine with marking definitions only existing at the Package level if we treat them as TLOs.
-* `external_ids`/`source_tool_ref` : I believe this is now in scope for the `source` relationship.
-
-## Proposal #2 (John and Terry)
-* `language_version` : I would not include this. If we include it in STIX, it should be at the package level...mixing versions of STIX in the same package seems awful to me. Debatably, it could just be removed from STIX and represented by the transport, though I'm not really sure on that one.
-* `created_at` : Only question I have here is...what is it used for, and do we need "modified_at"? If we can not include it, let's not include it.
-* `created_by_ref`: Per the source proposal, I feel this is necessary to say who created this STIX construct.
-* `revision` : Discuss when we discuss versioning.
-* `revoked` : Discuss when we discuss versioning.
-* `marking_definitions` : I don't think we need to have marking definitions at both the package level and the object level. If you need to mark an object you should send it in a package. If you want to move it around, move the marking definitions around with it. This type of duplication should be avoided.
-* `external_ids`/`source_tool_ref` : I believe this is now in scope for the `source` relationship.
