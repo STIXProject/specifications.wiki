@@ -1,5 +1,5 @@
 ## Consensus
-There is general agreement that top-level objects across CTI (STIX and CybOX) should extend from a common base class (have a common set of properties). This was agreed to at the face to face and has not been challenged. Discussion still remains to reach consensus on the common set of properties that should be on this common base class and what they should be named.
+There is general agreement that top-level objects across CTI (STIX and CybOX) should extend from a common base class (have a common set of properties). This was agreed to at the face to face and has not been challenged. The following table outlines the current consensus on the this common set of properties.
 
 ## Consensus Properties
 |Property Name|Type|Description|
@@ -19,16 +19,6 @@ There is general agreement that top-level objects across CTI (STIX and CybOX) sh
 
 *jordan* I do not believe we have consensus on this.  I believe that external_ids should only be an Array of Strings.  Further I do not believe that every TLO should have these. So this should not be in the base class. 
 
-
-## Non-consensus Properties
-|Property Name|Type|Description|Consensus gap|
-|---|---|---|---|
-|marking_definitions (optional)|Array<MarkingDefinition>|An array of 1 or more marking definitions. Each definition contains two fields used to apply markings (id and marking_type) and additional fields to define the marking itself.|Open question whether this property only exists on Package or on any IDable construct|
-|----id (required)|IDFormat|A globally unique identifier for this marking definition.|Open question whether this property only exists on Package or on any IDable construct|
-|----type (required)|data-marking|The type of construct this is.|Open question whether this property only exists on Package or on any IDable construct|
-| ----marking_type (required)|String|The type of marking this represents.|Open question whether this property only exists on Package or on any IDable construct|
-|----(other fields to represent marking data)|Various|Used to represent the marking itself.|Open question whether this property only exists on Package or on any IDable construct|
-|----marking_refs (required)|Array<IDFormat>|The list of markings that apply to the fields selected by controlled_structures.|
 
 
 ## Proposal #1 (Sean)(revised)
