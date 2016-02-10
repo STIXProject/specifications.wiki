@@ -23,8 +23,6 @@ There is general agreement that top-level objects across CTI (STIX and CybOX) sh
 ## Non-consensus Properties
 |Property Name|Type|Description|Consensus gap|
 |---|---|---|---|
-|revision (optional - although required in some circumstances)| Integer|This field is ONLY used if the object is a revision of an original object. The original version of the object is not allowed to contain a revision field.| Open question that must be resolved by full discussion and consensus on the broader topic of Versioning|
-|revoked (optional)|Boolean|This field identifies that all versions of the Object identified by the id field are ‘revoked’ and should be considered invalid. Only the producer of the information can revoke the object. The revoked field MUST only be used when a producer wishes to revoke some information they have shared previously. The revoked field MUST be accompanied by a revision field indicating this as the newest version. A revoked object cannot be ‘unprovoked’.| Open question that must be resolved by full discussion and consensus on the broader topic of Versioning|
 |marking_definitions (optional)|Array<MarkingDefinition>|An array of 1 or more marking definitions. Each definition contains two fields used to apply markings (id and marking_type) and additional fields to define the marking itself.|Open question whether this property only exists on Package or on any IDable construct|
 |----id (required)|IDFormat|A globally unique identifier for this marking definition.|Open question whether this property only exists on Package or on any IDable construct|
 |----type (required)|data-marking|The type of construct this is.|Open question whether this property only exists on Package or on any IDable construct|
