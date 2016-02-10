@@ -54,13 +54,7 @@ There is general agreement that top-level objects across CTI (STIX and CybOX) sh
 * `revision` : Discuss when we discuss versioning.
 * `revoked` : Discuss when we discuss versioning.
 * `marking_definitions` : I don't think we need to have marking definitions at both the package level and the object level. If you need to mark an object you should send it in a package. If you want to move it around, move the marking definitions around with it. This type of duplication should be avoided.
-* `external_ids`/`source_tool_ref` : My proposal on this is actually totally different. I think we should rename `external_ids` to `references`. It would be used to represent any other representation of this construct: paper PDFs information was pulled from, the construct in an external system, etc. Each reference would consist of:
-  * `type`: The type of reference. Either: "external-representation" or "derived-source".
-  * `created_by_ref`: Pointing to the identity of the source for this reference
-  * `url` (optional, unless name is omitted): URL for the reference
-  * `name` (optional, unless url is omitted): Name of the reference.
-
-It would essentially be a bibliography.
+* `external_ids`/`source_tool_ref` : I believe this is now in scope for the `source` relationship.
 
 ## Notes
 
