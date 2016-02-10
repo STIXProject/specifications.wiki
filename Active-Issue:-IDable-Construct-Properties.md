@@ -16,9 +16,6 @@ There is general agreement that top-level objects across CTI (STIX and CybOX) sh
 |----id (required)|IDFormat|The external ID itself|
 |----url (optional)|URL|A link to the construct in the external context/system.|
 
-*jordan* I do not believe we have consensus on this.  I believe that external_ids should only be an Array of Strings.  Further I do not believe that every TLO should have these. So this should not be in the base class. 
-
-
 
 ## Proposal #1 (Sean)(revised)
 * “language_version” : While "all new" content from a single producer is likely to all be the same version in a Package I believe the real world of reshaping and asserting new content based on old content will very often involve a desire/need to share mixed-version content. This field seems to be a good way to deal with this but I could also see a possibility of defining this field only on Package and requiring sharers to split mixed-version content up into separate homogenous Packages. If we go with this latter approach then I am fine with not including this field on TLOs but believe we should explicitly describe this issue in the specs.
@@ -37,7 +34,3 @@ There is general agreement that top-level objects across CTI (STIX and CybOX) sh
 * `revoked` : Discuss when we discuss versioning.
 * `marking_definitions` : I don't think we need to have marking definitions at both the package level and the object level. If you need to mark an object you should send it in a package. If you want to move it around, move the marking definitions around with it. This type of duplication should be avoided.
 * `external_ids`/`source_tool_ref` : I believe this is now in scope for the `source` relationship.
-
-## Notes
-
-(Bret)I think we should be doing this AFTER we figure out what each TLO should be.  Doing this first is inside-out.  
