@@ -12,7 +12,5 @@ There is general agreement that top-level objects across CTI (STIX and CybOX) sh
 |structured_markings (optional)|Array<StructuredMarking>|The set of “Level 2” markings (see STIX specification) applied to this object.|
 |----controlled_structures (required)|Array<String>|A list of path selection statements (e.g. JSONPath), rooted at the top-level object that structured_markings is contained in, that the marking_refs apply to.|
 |----marking_refs (required)|Array<IDFormat>|The list of markings that apply to the fields selected by controlled_structures.|
-|external_ids (optional)|Array<ExternalID>|A list of IDs from external contexts/systems|
-|----id (required)|IDFormat|The external ID itself|
-|----url (optional)|URL|A link to the construct in the external context/system.|
+
 
