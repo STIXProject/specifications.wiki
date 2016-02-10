@@ -34,18 +34,14 @@ There is general agreement that top-level objects across CTI (STIX and CybOX) sh
 |external_ids (optional)|Array<ExternalID>|A list of IDs from external contexts/systems|The below sub-property is the only non-consensus item for external_ids|
 |----source_tool_ref (optional)|String|An embedded reference to a Tool Object identifier for the system that the external ID is defined in.|It is an open question exactly what this property needs to be able to refer to: organization? context? tool?|
 
-## Proposal #1 (Sean)
-* “language_version” : I propose that this property should be on all IDable constructs to ensure that consumers know how to interpret it. It is very possible that a given Package could contain mixed-version content of either STIX or CybOX.
-* “created_at” : I am fine with “created_at” property name
-* “created_by_ref”: I do not agree that this property should be present. See Active Issue: Relating Source
-* “revision” : I do not believe this field should be considered until the issue of Versioning has been fully discussed.
-* “revoked” :  I do not believe this field should be considered until the issue of Versioning has been fully discussed.
-* “marking_definitions” : I believe that this property (and its sub-properties) must be present at both the Package and other IDable construct levels to support practical use of content where IDable construct instances may move about between Packages.
-* “external_ids”/“source_tool_ref” : I do not agree that IDs are always defined within a system context. Sometimes they might be from a system but other times may be from an organization or a registry context (e.g. CVE, OSVDB, CWE, etc.). I propose that a more general property name such as “defining_context” makes much more sense.
-  * Example:
-    * “external_ids” : [{“id”: “CVE-2014-0160”, “defining_context”: “cve”, “url”: "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2014-0160”}]
-    * “external_ids” : [{“id”: “2015051100987”, “defining_context”: “ACME Incident Tracker”}]
-
+## Proposal #1 (Sean)(revised)
+* “language_version” : While "all new" content from a single producer is likely to all be the same version in a Package I believe the real world of reshaping and asserting new content based on old content will very often involve a desire/need to share mixed-version content. This field seems to be a good way to deal with this but I could also see a possibility of defining this field only on Package and requiring sharers to split mixed-version content up into separate homogenous Packages. If we go with this latter approach then I am fine with not including this field on TLOs but believe we should explicitly describe this issue in the specs.
+* “created_at” : I strongly assert that some sort of creation timestamp like this is required for all TLOs. I am fine with “created_at” property name.
+* “created_by_ref”: I am fine with this field being present as characterized in the current "source" refactoring proposal.
+* “revision” : Discuss when we discuss versioning.
+* “revoked” :  Discuss when we discuss versioning.
+* “marking_definitions” : I am fine with marking definitions only existing at the Package level if we treat them as TLOs.
+* `external_ids`/`source_tool_ref` : I believe this is now in scope for the `source` relationship.
 
 ## Proposal #2 (John and Terry)
 * `language_version` : I would not include this. If we include it in STIX, it should be at the package level...mixing versions of STIX in the same package seems awful to me. Debatably, it could just be removed from STIX and represented by the transport, though I'm not really sure on that one.
@@ -58,4 +54,4 @@ There is general agreement that top-level objects across CTI (STIX and CybOX) sh
 
 ## Notes
 
-I think we should be doing this AFTER we figure out what each TLO should be.  Doing this first is inside-out.  
+(Bret)I think we should be doing this AFTER we figure out what each TLO should be.  Doing this first is inside-out.  
