@@ -2,10 +2,10 @@
 
 |Issue|Github Issues|TWIGS reference|Overall Status|Normative Text Status|Target Date|
 |---|---|---|---|---|---|---|
-|Flatten Package lists|[stix-301](https://github.com/CybOXProject/schemas/issues/301), [stix-221](https://github.com/CybOXProject/schemas/issues/221)||consensus achieved|[available for review](https://docs.google.com/document/d/1U48DOJzh2qELOEhhVWz_G6hL0Bazx1Y52wpOeR8jaVk/edit#heading=h.c9oxowopqs2)|Feb 15|
-|Refactor Report Object|[stix-385](https://github.com/CybOXProject/schemas/issues/385)||consensus achieved|[available for review](https://docs.google.com/document/d/1U48DOJzh2qELOEhhVWz_G6hL0Bazx1Y52wpOeR8jaVk/edit#heading=h.tmlyjpfh5924)|Feb 15|
-|CTI Core Properties|[stix-148](https://github.com/CybOXProject/schemas/issues/148)||consensus achieved|[available for review](https://docs.google.com/document/d/1FM-ojdKeaC-3mhf2v1FfXY0Q-s0uCiSDG80tDh23k3E/edit#heading=h.3bec5xfq4vn1)|Feb 15|
-|Sourcing|[stix-233](https://github.com/CybOXProject/schemas/issues/233), [stix-262](https://github.com/CybOXProject/schemas/issues/262)||a few open questions| under development (Sean, Rich P)|Feb 19|
+|Flatten Package lists|[cybox-301](https://github.com/CybOXProject/schemas/issues/301), [cybox-221](https://github.com/CybOXProject/schemas/issues/221)||consensus achieved|[available for review](https://docs.google.com/document/d/1U48DOJzh2qELOEhhVWz_G6hL0Bazx1Y52wpOeR8jaVk/edit#heading=h.c9oxowopqs2)|Feb 15|
+|Refactor Report Object|[cybox-385](https://github.com/CybOXProject/schemas/issues/385)||consensus achieved|[available for review](https://docs.google.com/document/d/1U48DOJzh2qELOEhhVWz_G6hL0Bazx1Y52wpOeR8jaVk/edit#heading=h.tmlyjpfh5924)|Feb 15|
+|CTI Core Properties|[cybox-148](https://github.com/CybOXProject/schemas/issues/148)||consensus achieved|[available for review](https://docs.google.com/document/d/1FM-ojdKeaC-3mhf2v1FfXY0Q-s0uCiSDG80tDh23k3E/edit#heading=h.3bec5xfq4vn1)|Feb 15|
+|Sourcing|[cybox-233](https://github.com/CybOXProject/schemas/issues/233), [cybox-262](https://github.com/CybOXProject/schemas/issues/262)||a few open questions| under development (Sean, Rich P)|Feb 19|
 |Indicator structure/properties|||a few open questions| under development|Feb 19|
 |Sightings structure|||need someone to write proposal|none|Feb 19|
 |Refactor/deprecate CybOX base data types|[cybox-416](https://github.com/CybOXProject/schemas/issues/416)||under discussion| none |Feb 19|
