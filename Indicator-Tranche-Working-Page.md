@@ -8,7 +8,7 @@
 |Sourcing|a few open questions| under development (Sean, Rich P)|Feb 19|
 |Indicator structure/properties|a few open questions| under development|Feb 19|
 |Sightings structure|need someone to write proposal|none|Feb 19|
-|Refactor/deprecate CybOX base data types||[Active Discussion](https://github.com/CybOXProject/schemas/issues/416#issuecomment-181916815)|Feb 19|
+|Refactor/deprecate CybOX base data types|under discussion|[cybox-416](https://github.com/CybOXProject/schemas/issues/416#issuecomment-181916815)|Feb 19|
 |CybOX Object subclassing|under discussion|[available for review](https://docs.google.com/document/d/1DdS-NrVTjGJ3wvCJ7dbSlhYeiaWS6G6dOXu2F3POpUs/edit#heading=h.tc7vf38q6vbn)|Feb 19|
 |CybOX common object refactoring||Status/Plan update posted to list||
 |Indicator Type vocab update||Proposals wanted|Feb 19|
