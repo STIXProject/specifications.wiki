@@ -37,7 +37,7 @@
 * Review, discuss and reach consensus on TTP refactoring
 * Review, discuss and reach consensus on Sightings structure
 * Active discussion and reach consensus on Indicator Type vocab update
-** https://github.com/STIXProject/specifications/issues/35
+ * https://github.com/STIXProject/specifications/issues/35
 * Active discussion and reach consensus on Indicator-relevant Relationship type vocab update
 * Initiate active discussion on patterning and begin capturing draft normative text
 * Initiate active discussion on versioning and begin capturing draft normative text
