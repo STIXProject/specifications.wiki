@@ -1,7 +1,7 @@
 ## Active issues being worked for the Indicator tranche
 
-|Issue|Status|Target Date|
-|---|---|---|
+|Issue|Overall Status|Normative Text Status|Target Date|
+|---|---|---|---|---|
 |Flatten Package lists|[Normative text review](https://docs.google.com/document/d/1U48DOJzh2qELOEhhVWz_G6hL0Bazx1Y52wpOeR8jaVk/edit#heading=h.c9oxowopqs2)|Feb 15|
 |Refactor Report Object|[Normative text review](https://docs.google.com/document/d/1U48DOJzh2qELOEhhVWz_G6hL0Bazx1Y52wpOeR8jaVk/edit#heading=h.tmlyjpfh5924)|Feb 15|
 |CTI Core Properties|[Normative text review](https://docs.google.com/document/d/1FM-ojdKeaC-3mhf2v1FfXY0Q-s0uCiSDG80tDh23k3E/edit#heading=h.3bec5xfq4vn1)|Feb 15|
