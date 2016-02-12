@@ -1,20 +1,20 @@
 ## Active issues being worked for the Indicator tranche
 
-|Issue|Overall Status|Normative Text Status|Target Date|
-|---|---|---|---|---|
-|Flatten Package lists|consensus achieved|[available for review](https://docs.google.com/document/d/1U48DOJzh2qELOEhhVWz_G6hL0Bazx1Y52wpOeR8jaVk/edit#heading=h.c9oxowopqs2)|Feb 15|
-|Refactor Report Object|consensus achieved|[available for review](https://docs.google.com/document/d/1U48DOJzh2qELOEhhVWz_G6hL0Bazx1Y52wpOeR8jaVk/edit#heading=h.tmlyjpfh5924)|Feb 15|
-|CTI Core Properties|consensus achieved|[available for review](https://docs.google.com/document/d/1FM-ojdKeaC-3mhf2v1FfXY0Q-s0uCiSDG80tDh23k3E/edit#heading=h.3bec5xfq4vn1)|Feb 15|
-|Sourcing|a few open questions| under development (Sean, Rich P)|Feb 19|
-|Indicator structure/properties|a few open questions| under development|Feb 19|
-|Sightings structure|need someone to write proposal|none|Feb 19|
-|Refactor/deprecate CybOX base data types|under discussion|[cybox-416](https://github.com/CybOXProject/schemas/issues/416#issuecomment-181916815)|Feb 19|
-|CybOX Object subclassing|under discussion|[available for review](https://docs.google.com/document/d/1DdS-NrVTjGJ3wvCJ7dbSlhYeiaWS6G6dOXu2F3POpUs/edit#heading=h.tc7vf38q6vbn)|Feb 19|
-|CybOX common object refactoring||Status/Plan update posted to list||
-|Indicator Type vocab update||Proposals wanted|Feb 19|
-|Indicator-relevant Relationship vocab entries||Proposals wanted|Feb 19|
-|Patterning||Proposals wanted|Feb 26|
-|Versioning||Proposals wanted|Feb 26|
+|Issue|Github Issues|TWIGS reference|Overall Status|Normative Text Status|Target Date|
+|---|---|---|---|---|---|---|
+|Flatten Package lists|||consensus achieved|[available for review](https://docs.google.com/document/d/1U48DOJzh2qELOEhhVWz_G6hL0Bazx1Y52wpOeR8jaVk/edit#heading=h.c9oxowopqs2)|Feb 15|
+|Refactor Report Object|||consensus achieved|[available for review](https://docs.google.com/document/d/1U48DOJzh2qELOEhhVWz_G6hL0Bazx1Y52wpOeR8jaVk/edit#heading=h.tmlyjpfh5924)|Feb 15|
+|CTI Core Properties|||consensus achieved|[available for review](https://docs.google.com/document/d/1FM-ojdKeaC-3mhf2v1FfXY0Q-s0uCiSDG80tDh23k3E/edit#heading=h.3bec5xfq4vn1)|Feb 15|
+|Sourcing|||a few open questions| under development (Sean, Rich P)|Feb 19|
+|Indicator structure/properties|||a few open questions| under development|Feb 19|
+|Sightings structure|||need someone to write proposal|none|Feb 19|
+|Refactor/deprecate CybOX base data types|[cybox-416](https://github.com/CybOXProject/schemas/issues/416#issuecomment-181916815)||under discussion| none |Feb 19|
+|CybOX Object subclassing|under discussion|||[available for review](https://docs.google.com/document/d/1DdS-NrVTjGJ3wvCJ7dbSlhYeiaWS6G6dOXu2F3POpUs/edit#heading=h.tc7vf38q6vbn)|Feb 19|
+|CybOX common object refactoring||||Status/Plan update posted to list||
+|Indicator Type vocab update||||Proposals wanted|Feb 19|
+|Indicator-relevant Relationship vocab entries||||Proposals wanted|Feb 19|
+|Patterning||||Proposals wanted|Feb 26|
+|Versioning||||Proposals wanted|Feb 26|
 
 
 ## Focus this week
