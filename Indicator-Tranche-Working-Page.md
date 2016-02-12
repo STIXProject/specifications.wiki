@@ -27,6 +27,6 @@
 * Finalize draft normative text for TTP refactor and initiate review (**will slide to next week**)
 * Create proposals and draft normative text for Sightings structure question (**will slide to next week**)
 * Pre-draft spec doc issues
-  * settle on naming conventions
-  * settle on document conventions
+  * settle on naming conventions (consensus reached I believe)
+  * settle on document conventions (consensus reached I believe)
   * reorganize and refactor document structure
