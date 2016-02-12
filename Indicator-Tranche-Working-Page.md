@@ -30,3 +30,13 @@
   * settle on naming conventions ([consensus reached I believe](https://docs.google.com/document/d/1FM-ojdKeaC-3mhf2v1FfXY0Q-s0uCiSDG80tDh23k3E/edit#heading=h.jlynnqtuha5z))
   * settle on document conventions ([consensus reached I believe](https://docs.google.com/document/d/1FM-ojdKeaC-3mhf2v1FfXY0Q-s0uCiSDG80tDh23k3E/edit#heading=h.jlynnqtuha5z))
   * reorganize and refactor the layout of the documents
+
+## Planned focus next week
+* Review, discuss and reach consensus on Sourcing
+* Review, discuss and reach consensus on Indicator structure/properties
+* Review, discuss and reach consensus on TTP refactoring
+* Review, discuss and reach consensus on Sightings structure
+* Active discussion and reach consensus on Indicator Type vocab update
+* Active discussion and reach consensus on Indicator-relevant Relationship type vocab update
+* Initiate active discussion on patterning and begin capturing draft normative text
+* Initiate active discussion on versioning and begin capturing draft normative text
