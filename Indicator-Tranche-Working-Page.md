@@ -2,8 +2,8 @@
 
 |Issue|Status|Target Date|
 |---|---|---|
-|Flatten Package lists|[Normative text review]()|Feb 15|
-|Refactor Report Object|[Normative text review]()|Feb 15|
+|Flatten Package lists|[Normative text review](https://docs.google.com/document/d/1U48DOJzh2qELOEhhVWz_G6hL0Bazx1Y52wpOeR8jaVk/edit#heading=h.c9oxowopqs2)|Feb 15|
+|Refactor Report Object|[Normative text review](https://docs.google.com/document/d/1U48DOJzh2qELOEhhVWz_G6hL0Bazx1Y52wpOeR8jaVk/edit#heading=h.tmlyjpfh5924)|Feb 15|
 |CTI Core Properties|[Normative text review]()|Feb 15|
 |Sourcing|General consensus/[Normative text in development]()|Feb 19|
 |Indicator structure/properties|General consensus/[Normative text in development]()|Feb 19|
