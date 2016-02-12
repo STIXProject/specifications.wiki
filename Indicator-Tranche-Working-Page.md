@@ -11,7 +11,7 @@
 |Refactor/deprecate CybOX base data types|[cybox-416](https://github.com/CybOXProject/schemas/issues/416)||under discussion| none |Feb 19|
 |CybOX Object subclassing|under discussion|||[available for review](https://docs.google.com/document/d/1DdS-NrVTjGJ3wvCJ7dbSlhYeiaWS6G6dOXu2F3POpUs/edit#heading=h.tc7vf38q6vbn)|Feb 19|
 |CybOX common object refactoring||||Status/Plan update posted to list||
-|Indicator Type vocab update||||Proposals wanted|Feb 19|
+|Indicator Type vocab update||[stix-35](https://github.com/STIXProject/specifications/issues/35)||Proposals wanted|Feb 19|
 |Indicator-relevant Relationship vocab entries||||Proposals wanted|Feb 19|
 |Patterning||||Proposals wanted|Feb 26|
 |Versioning||||Proposals wanted|Feb 26|
