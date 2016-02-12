@@ -8,7 +8,7 @@
 |Sourcing||General consensus/Normative text in development|Feb 19|
 |Indicator structure/properties||General consensus/Normative text in development|Feb 19|
 |Sightings structure||Proposal & Normative text needed|Feb 19|
-|[Refactor/deprecate CybOX base data types](https://github.com/CybOXProject/schemas/issues/416#issuecomment-181916815)|Active Discussion|Feb 19|
+|Refactor/deprecate CybOX base data types||[Active Discussion](https://github.com/CybOXProject/schemas/issues/416#issuecomment-181916815)|Feb 19|
 |CybOX Object subclassing||Active Discussion/[Normative text review](https://docs.google.com/document/d/1DdS-NrVTjGJ3wvCJ7dbSlhYeiaWS6G6dOXu2F3POpUs/edit#heading=h.tc7vf38q6vbn)|Feb 19|
 |CybOX common object refactoring||Status/Plan update posted to list||
 |Indicator Type vocab update||Proposals wanted|Feb 19|
