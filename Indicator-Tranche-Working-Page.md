@@ -15,3 +15,18 @@
 |Indicator-relevant Relationship vocab entries|Proposals wanted|Feb 19|
 |Patterning|Proposals wanted|Feb 26|
 |Versioning|Proposals wanted|Feb 26|
+
+
+## Focus this week
+* Wrapping up
+  * Flatten Package lists
+  * Refactor Report object
+  * CTI Core Properties
+* Discuss Sourcing further and codify in draft normative text
+* Resolve draft normative text for Indicator structure/properties and initiate review
+* Create proposals and draft normative text for Sightings structure question (**will slide to next week**
+
+* Pre-draft spec doc issues
+  * settle on naming conventions
+  * settle on document conventions
+  * reorganize and refactor document structure
