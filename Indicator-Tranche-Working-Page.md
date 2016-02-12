@@ -7,7 +7,7 @@
 |CTI Core Properties|[Normative text review](https://docs.google.com/document/d/1FM-ojdKeaC-3mhf2v1FfXY0Q-s0uCiSDG80tDh23k3E/edit#heading=h.3bec5xfq4vn1)|Feb 15|
 |Sourcing|General consensus/Normative text in development|Feb 19|
 |Indicator structure/properties|General consensus/Normative text in development|Feb 19|
-|Sightings structure|[Proposal & Normative text needed]()|Feb 19|
+|Sightings structure|Proposal & Normative text needed|Feb 19|
 |Refactor/deprecate CybOX base data types|
 |CybOX Object subclassing|
 |CybOX common object refactoring|Status/Plan update posted to list||
