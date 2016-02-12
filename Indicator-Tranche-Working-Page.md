@@ -1,6 +1,6 @@
 ## Active issues being worked for the Indicator tranche
 
-|Issue|Github Issues|TWIGS reference|Overall Status|Normative Text Status|Target Date|
+|Issue|Github Issues|Other refs|Overall Status|Normative Text Status|Target Date|
 |---|---|---|---|---|---|---|
 |Flatten Package lists|[stix-262](https://github.com/STIXProject/schemas/issues/262), [stix-382](https://github.com/STIXProject/schemas/issues/382)||consensus achieved|[available for review](https://docs.google.com/document/d/1U48DOJzh2qELOEhhVWz_G6hL0Bazx1Y52wpOeR8jaVk/edit#heading=h.c9oxowopqs2)|Feb 15|
 |Refactor Report Object|[stix-385](https://github.com/STIXProject/schemas/issues/385)||consensus achieved|[available for review](https://docs.google.com/document/d/1U48DOJzh2qELOEhhVWz_G6hL0Bazx1Y52wpOeR8jaVk/edit#heading=h.tmlyjpfh5924)|Feb 15|
@@ -10,8 +10,8 @@
 |Indicator structure/properties|||a few open questions| under development|Feb 19|
 |Sightings structure|||needs discussion|none|Feb 19|
 |Refactor/deprecate CybOX base data types|[cybox-416](https://github.com/CybOXProject/schemas/issues/416)||a few open questions| none |Feb 19|
-|CybOX Object subclassing|[proposal](https://github.com/CybOXProject/schemas/wiki/CybOX-Design:-Object-Hierarchy-Structuring)||a few open questions|[available for review](https://docs.google.com/document/d/1DdS-NrVTjGJ3wvCJ7dbSlhYeiaWS6G6dOXu2F3POpUs/edit#heading=h.tc7vf38q6vbn)|Feb 19|
-|CybOX common object refactoring|[File proposal](https://github.com/CybOXProject/schemas/wiki/CybOX-3.0:-File-Object-Refactoring), [Address proposal](https://github.com/CybOXProject/schemas/wiki/CybOX-3.0:-Address-Object-Refactoring),[Network connection proposal](https://github.com/CybOXProject/schemas/wiki/CybOX-3.0:-Network-Connection-Object-Refactoring)||under discussion|||
+|CybOX Object subclassing||[proposal](https://github.com/CybOXProject/schemas/wiki/CybOX-Design:-Object-Hierarchy-Structuring)|a few open questions|[available for review](https://docs.google.com/document/d/1DdS-NrVTjGJ3wvCJ7dbSlhYeiaWS6G6dOXu2F3POpUs/edit#heading=h.tc7vf38q6vbn)|Feb 19|
+|CybOX common object refactoring||[File proposal](https://github.com/CybOXProject/schemas/wiki/CybOX-3.0:-File-Object-Refactoring), [Address proposal](https://github.com/CybOXProject/schemas/wiki/CybOX-3.0:-Address-Object-Refactoring),[Network connection proposal](https://github.com/CybOXProject/schemas/wiki/CybOX-3.0:-Network-Connection-Object-Refactoring)|under discussion|||
 |Indicator Type vocab update|[stix-35](https://github.com/STIXProject/specifications/issues/35)||needs discussion|volunteer(s) wanted|Feb 19|
 |Indicator-relevant Relationship vocab entries|||needs discussion|volunteer(s) wanted|Feb 19|
 |Patterning|||needs discussion|volunteer(s) wanted|Feb 26|
