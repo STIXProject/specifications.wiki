@@ -29,4 +29,4 @@
 * Pre-draft spec doc issues
   * settle on naming conventions ([consensus reached I believe](https://docs.google.com/document/d/1FM-ojdKeaC-3mhf2v1FfXY0Q-s0uCiSDG80tDh23k3E/edit#heading=h.jlynnqtuha5z))
   * settle on document conventions ([consensus reached I believe](https://docs.google.com/document/d/1FM-ojdKeaC-3mhf2v1FfXY0Q-s0uCiSDG80tDh23k3E/edit#heading=h.jlynnqtuha5z))
-  * reorganize and refactor document structure
+  * reorganize and refactor the layout of the documents
