@@ -3,7 +3,7 @@
 |Issue|Github Issues|Other refs|Overall Status|Normative Text Status|Target Date|
 |---|---|---|---|---|---|---|
 |Flatten Package lists|[stix-262](https://github.com/STIXProject/schemas/issues/262), [stix-382](https://github.com/STIXProject/schemas/issues/382)||consensus achieved|[available for review](https://docs.google.com/document/d/1U48DOJzh2qELOEhhVWz_G6hL0Bazx1Y52wpOeR8jaVk/edit#heading=h.c9oxowopqs2)|Feb 15|
-|Refactor Report Object|[stix-385](https://github.com/STIXProject/schemas/issues/385)||consensus achieved|[available for review](https://docs.google.com/document/d/1U48DOJzh2qELOEhhVWz_G6hL0Bazx1Y52wpOeR8jaVk/edit#heading=h.tmlyjpfh5924)|Feb 15|
+|Refactor Report Object|[stix-385](https://github.com/STIXProject/schemas/issues/385)||under discussion|[available for review](https://docs.google.com/document/d/1U48DOJzh2qELOEhhVWz_G6hL0Bazx1Y52wpOeR8jaVk/edit#heading=h.tmlyjpfh5924)|Feb 15|
 |CTI Core Properties|[stix-148](https://github.com/STIXProject/schemas/issues/148)||consensus achieved|[available for review](https://docs.google.com/document/d/1FM-ojdKeaC-3mhf2v1FfXY0Q-s0uCiSDG80tDh23k3E/edit#heading=h.3bec5xfq4vn1)|Feb 15|
 |Refactor TTP |[stix-360](https://github.com/STIXProject/schemas/issues/360)||consensus achieved|under development (Sean, Rich P)|Feb 19|
 |Sourcing|[stix-233](https://github.com/STIXProject/schemas/issues/233), [stix-262](https://github.com/STIXProject/schemas/issues/262)||a few open questions| under development (Sean, Rich P)|Feb 19|
