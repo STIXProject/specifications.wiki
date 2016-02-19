@@ -15,7 +15,7 @@
 |Indicator Type vocab update|[stix-35](https://github.com/STIXProject/specifications/issues/35)||needs discussion|volunteer(s) wanted|Feb 19|
 |Indicator-relevant Relationship vocab entries|[stix-4](https://github.com/STIXProject/schemas/issues/4)||needs discussion|volunteer(s) wanted|Feb 19|
 |Patterning|||needs discussion|volunteer(s) wanted|Feb 26|
-|Versioning|||needs discussion|volunteer(s) wanted|Feb 26|
+|Versioning|||needs discussion|[needs discussion](https://docs.google.com/document/d/1TOQQWOy5E7i9GPderTmSzzZG0RdynbRpYHWjPTtiEcs/edit#bookmark=id.fkozsnmehu6)|Feb 26|
 
 
 ## Focus this week
