@@ -6,7 +6,7 @@
 |Refactor Report Object|[stix-385](https://github.com/STIXProject/schemas/issues/385)||under discussion|[under discussion](https://lists.oasis-open.org/archives/cti-stix/201602/msg00002.html)|Feb 15|
 |CTI Core Properties|[stix-148](https://github.com/STIXProject/schemas/issues/148)||consensus achieved|[available for review](https://docs.google.com/document/d/1FM-ojdKeaC-3mhf2v1FfXY0Q-s0uCiSDG80tDh23k3E/edit#heading=h.3bec5xfq4vn1)|Feb 15|
 |Refactor TTP |[stix-360](https://github.com/STIXProject/schemas/issues/360)||consensus achieved|under development (Sean, Rich P)|Feb 19|
-|Sourcing|[stix-233](https://github.com/STIXProject/schemas/issues/233), [stix-262](https://github.com/STIXProject/schemas/issues/262)||a few open questions| under development (Sean, Rich P)|Feb 19|
+|Sourcing|[stix-233](https://github.com/STIXProject/schemas/issues/233)||a few open questions| under development (Sean, Rich P)|Feb 19|
 |Indicator structure/properties|||a few open questions| under development|Feb 19|
 |Sightings structure|[stix-306](https://github.com/STIXProject/schemas/issues/306)||needs discussion|none|Feb 19|
 |Refactor/deprecate CybOX base data types|[cybox-416](https://github.com/CybOXProject/schemas/issues/416)||a few open questions| none |Feb 19|
